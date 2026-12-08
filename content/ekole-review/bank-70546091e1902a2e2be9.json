@@ -1,0 +1,620 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-us-015-import",
+  "title": "Import à qualifier · qc-pri-us-015",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-us-015",
+    "family_id": "qc-pri-us-015-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-us-015-q-001",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ordonne les trois dates citées du plus ancien au plus récent et encadre la période observée.",
+      "stimulus": "Trois dates isolées sur un carton : 1984, 1924, 1954. Aucune histoire réelle associée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les dates sont inversées, déplacer trois étiquettes sur une frise puis recommencer avec un autre triplet."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Ordonne les trois dates citées du plus ancien au plus récent et encadre la période observée.",
+        "stimulus": "Trois dates isolées sur un carton : 1984, 1924, 1954. Aucune histoire réelle associée.",
+        "reponse_attendue": "1924 → 1954 → 1984; période de 1924 à 1984. Le critère consiste à ordonner correctement et à ne pas ajouter un événement inexistant.",
+        "criteres": [
+          "Trois dates placées en ordre croissant.",
+          "Période bornée exactement par 1924 et 1984.",
+          "Aucun événement inventé pour combler les années."
+        ],
+        "feedback": "Si les dates sont inversées, déplacer trois étiquettes sur une frise puis recommencer avec un autre triplet.",
+        "difficulte": "initial",
+        "representation": "frise/textes/étiquettes; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Étiquettes tactiles, lecteur vocal, dictée neutre; dates inchangées. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-002",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "À partir de ces deux extraits fictifs, décris précisément ce qui change en citant les codes et les dates.",
+      "stimulus": "### Lecture en groupe — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1915, pièce E1 :** école fictive du Cap-Vert : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi.\n- **1955, pièce E2 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi et le jeudi.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse évoque toute l’école au lieu des jours de lecture, cibler la colonne décrivant les séances."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "À partir de ces deux extraits fictifs, décris précisément ce qui change en citant les codes et les dates.",
+        "stimulus": "### Lecture en groupe — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1915, pièce E1 :** école fictive du Cap-Vert : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi.\n- **1955, pièce E2 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi et le jeudi.",
+        "reponse_attendue": "Selon E1 (1915), la lecture collective a lieu le mardi; selon E2 (1955), elle a lieu le mardi et le jeudi. Le jeudi est ajouté aux jours de lecture décrits.",
+        "criteres": [
+          "Critère comparé identique : jours de lecture collective.",
+          "Codes E1/E2 et dates 1915/1955 exacts.",
+          "Conclut seulement à l’ajout du jeudi dans ce dossier fictif."
+        ],
+        "feedback": "Si la réponse évoque toute l’école au lieu des jours de lecture, cibler la colonne décrivant les séances.",
+        "difficulte": "initial",
+        "representation": "deux pièces datées + phrase argumentée; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Lecture audio/visuelle autorisée; rien n’est ajouté aux deux pièces. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-003",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Repère une continuité attestée aux deux dates; précise sa limite.",
+      "stimulus": "### Atelier de jardinage — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1924, pièce J1 :** registre fictif du jardin collectif : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels.\n- **1954, pièce J2 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels et tuyau disponible.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "« Toujours depuis 1924 » dépasse les pièces; préciser « mentionnée en 1924 et en 1954 »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Repère une continuité attestée aux deux dates; précise sa limite.",
+        "stimulus": "### Atelier de jardinage — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1924, pièce J1 :** registre fictif du jardin collectif : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels.\n- **1954, pièce J2 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels et tuyau disponible.",
+        "reponse_attendue": "J1 (1924) et J2 (1954) décrivent des bénévoles qui plantent des semis en plates-bandes. Cette pratique est attestée à deux dates; la preuve ne décrit pas chaque année intermédiaire.",
+        "criteres": [
+          "Même pratique relevée aux deux dates.",
+          "J1/1924 et J2/1954 correctement cités.",
+          "Absence de permanence entre les dates reconnue."
+        ],
+        "feedback": "« Toujours depuis 1924 » dépasse les pièces; préciser « mentionnée en 1924 et en 1954 ».",
+        "difficulte": "initial",
+        "representation": "tableau de continuité + limite; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Réponse orale/écrite/synthèse en pictogrammes avec codes identiques. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-004",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rédige un constat de changement et un de continuité entre les deux pièces, avec leurs dates.",
+      "stimulus": "### Premiers relevés de Rivemousse — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1906, pièce L1 :** cahier de la bibliothèque imaginaire de Rivemousse : prêts de livres imprimés, ouverture le mercredi, consignation dans un cahier papier.\n- **1936, pièce L2 :** avis de Rivemousse : prêts de livres imprimés, ouverture le mercredi et le samedi, consignation dans un cahier papier.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le prêt de livres est présenté comme changement, distinguer « même service » de « horaires différents »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Rédige un constat de changement et un de continuité entre les deux pièces, avec leurs dates.",
+        "stimulus": "### Premiers relevés de Rivemousse — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1906, pièce L1 :** cahier de la bibliothèque imaginaire de Rivemousse : prêts de livres imprimés, ouverture le mercredi, consignation dans un cahier papier.\n- **1936, pièce L2 :** avis de Rivemousse : prêts de livres imprimés, ouverture le mercredi et le samedi, consignation dans un cahier papier.",
+        "reponse_attendue": "Changement : L1 (1906) cite une ouverture le mercredi, L2 (1936) cite mercredi et samedi; le samedi est ajouté. Continuité : les prêts de livres imprimés sont mentionnés dans L1 et L2. Le tableau reste propre à Rivemousse fictive.",
+        "criteres": [
+          "Un constat de changement exact et daté.",
+          "Un constat de continuité distinct et daté.",
+          "Pas d’extrapolation à toutes les bibliothèques."
+        ],
+        "feedback": "Si le prêt de livres est présenté comme changement, distinguer « même service » de « horaires différents ».",
+        "difficulte": "intermediaire",
+        "representation": "comparaison de deux pièces + argumentation; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Modalité de lecture et réponse adaptée, corpus fixe. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-005",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décide si cette affirmation est démontrée : « Les arrosoirs ont disparu complètement du jardin en 1984. » Justifie avec les pièces.",
+      "stimulus": "### Arrosage — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1924, pièce J1 :** registre fictif du jardin collectif : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels.\n- **1954, pièce J2 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels et tuyau disponible.\n- **1984, pièce J3 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; tuyau disponible.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "« Non mentionné » ne signifie pas « jamais présent » : écrire une conclusion avec la portée du relevé."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Décide si cette affirmation est démontrée : « Les arrosoirs ont disparu complètement du jardin en 1984. » Justifie avec les pièces.",
+        "stimulus": "### Arrosage — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1924, pièce J1 :** registre fictif du jardin collectif : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels.\n- **1954, pièce J2 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; arrosoirs manuels et tuyau disponible.\n- **1984, pièce J3 :** registre fictif du jardin : des bénévoles plantent des semis en plates-bandes; tuyau disponible.",
+        "reponse_attendue": "Affirmation NON établie : J1 (1924) et J2 (1954) citent les arrosoirs, J3 (1984) ne cite qu’un tuyau; l’absence de mention ne prouve pas l’absence réelle. On peut conclure à une évolution des équipements mentionnés, pas à la disparition universelle.",
+        "criteres": [
+          "Énonce que disparition complète est non démontrée.",
+          "Cite J2 (1954) et J3 (1984), ou autre comparaison datée pertinente.",
+          "Sépare silence de document et observation de la réalité."
+        ],
+        "feedback": "« Non mentionné » ne signifie pas « jamais présent » : écrire une conclusion avec la portée du relevé.",
+        "difficulte": "intermediaire",
+        "representation": "critique de source + tableau; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Aucune modification des dates ou phrases; dictée/reformulation de consigne permis. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-006",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare deux informations sans mélanger leurs critères : une variation de propulsion et une pratique de transport attestée.",
+      "stimulus": "### Traversée fictive — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1912, pièce B1 :** registre fictif d’Anse-aux-Bouleaux : un bac à rames traverse la rivière l’été; il transporte des personnes et leurs sacs.\n- **1942, pièce B2 :** registre fictif : un bac à moteur traverse la rivière l’été; il transporte des personnes et leurs sacs.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La vitesse et la capacité ne figurent pas dans les pièces; se limiter à propulsion et service attestés."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare deux informations sans mélanger leurs critères : une variation de propulsion et une pratique de transport attestée.",
+        "stimulus": "### Traversée fictive — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1912, pièce B1 :** registre fictif d’Anse-aux-Bouleaux : un bac à rames traverse la rivière l’été; il transporte des personnes et leurs sacs.\n- **1942, pièce B2 :** registre fictif : un bac à moteur traverse la rivière l’été; il transporte des personnes et leurs sacs.",
+        "reponse_attendue": "Changement : B1 (1912) mentionne bac à rames, B2 (1942) bac à moteur. Continuité : les deux pièces mentionnent une traversée estivale transportant des personnes et leurs sacs. Les causes ne sont pas établies.",
+        "criteres": [
+          "Différence de propulsion attestée par les dates.",
+          "Caractéristiques conservées liées au transport.",
+          "Codes B1/B2 et dates utilisés correctement.",
+          "Aucune cause inventée."
+        ],
+        "feedback": "La vitesse et la capacité ne figurent pas dans les pièces; se limiter à propulsion et service attestés.",
+        "difficulte": "intermediaire",
+        "representation": "deux constats + limites; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Lecture orale ou tableau accessible; aucun détail additionnel admis. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-007",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Corrige la conclusion « Les jours de lecture n’ont jamais changé à l’école » en utilisant les trois pièces datées.",
+      "stimulus": "### École fictive — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1915, pièce E1 :** école fictive du Cap-Vert : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi.\n- **1955, pièce E2 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi et le jeudi.\n- **1985, pièce E3 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le jeudi.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une continuité de l’écriture ne prouve pas la permanence des jours de lecture : comparer chaque caractéristique séparément."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Corrige la conclusion « Les jours de lecture n’ont jamais changé à l’école » en utilisant les trois pièces datées.",
+        "stimulus": "### École fictive — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1915, pièce E1 :** école fictive du Cap-Vert : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi.\n- **1955, pièce E2 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le mardi et le jeudi.\n- **1985, pièce E3 :** même école fictive : les élèves écrivent au crayon dans des cahiers; la lecture en groupe a lieu le jeudi.",
+        "reponse_attendue": "E1 (1915) mentionne mardi, E2 (1955) mardi et jeudi, E3 (1985) jeudi. Les jours déclarés changent; l’écriture au crayon dans les cahiers est mentionnée aux trois dates. Rien ne prouve l’absence de changements intermédiaires.",
+        "criteres": [
+          "Identifie l’ajout du jeudi en 1955 puis la non-mention du mardi en 1985.",
+          "Appuie sur E1/1915, E2/1955, E3/1985.",
+          "Évite la généralisation absolue."
+        ],
+        "feedback": "Une continuité de l’écriture ne prouve pas la permanence des jours de lecture : comparer chaque caractéristique séparément.",
+        "difficulte": "intermediaire",
+        "representation": "chronologie à trois pièces + rectification; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Réponse en tableau ou texte, dates et sources inchangées. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-008",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Une personne affirme : « Le bac à moteur a remplacé le bac à rames parce que les traversées étaient trop longues. » Distingue ce que les deux pièces montrent de la cause non prouvée.",
+      "stimulus": "### Traversée fictive : critique de causalité — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1912, pièce B1 :** registre fictif d’Anse-aux-Bouleaux : un bac à rames traverse la rivière l’été; il transporte des personnes et leurs sacs.\n- **1942, pièce B2 :** registre fictif : un bac à moteur traverse la rivière l’été; il transporte des personnes et leurs sacs.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Les pièces décrivent la propulsion du bac, pas la durée ou les raisons; remplacer « parce que » par « entre les deux dates décrites ». "
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "Une personne affirme : « Le bac à moteur a remplacé le bac à rames parce que les traversées étaient trop longues. » Distingue ce que les deux pièces montrent de la cause non prouvée.",
+        "stimulus": "### Traversée fictive : critique de causalité — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1912, pièce B1 :** registre fictif d’Anse-aux-Bouleaux : un bac à rames traverse la rivière l’été; il transporte des personnes et leurs sacs.\n- **1942, pièce B2 :** registre fictif : un bac à moteur traverse la rivière l’été; il transporte des personnes et leurs sacs.",
+        "reponse_attendue": "Fait attesté dans ce dossier fictif : B1 (1912) décrit un bac à rames et B2 (1942) un bac à moteur; la cause alléguée (durée des trajets) est inconnue : aucune durée n’est donnée. Le service de traversée estivale de personnes et sacs est attesté aux deux dates.",
+        "criteres": [
+          "Différencie changement de propulsion et cause non établie.",
+          "Appuie la comparaison sur B1/1912 et B2/1942.",
+          "Rejette explicitement la durée comme cause prouvée.",
+          "N’invente aucun horaire ni durée de traversée."
+        ],
+        "feedback": "Les pièces décrivent la propulsion du bac, pas la durée ou les raisons; remplacer « parce que » par « entre les deux dates décrites ». ",
+        "difficulte": "transfert",
+        "representation": "évaluation d’une hypothèse + sources; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Lecture assistée et réponse multimodale; les preuves finales demanderont une nouvelle composition autonome. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-009",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Épreuve autonome A (atelier de reliure inédit)**. Produis deux constats distincts : un changement et une continuité entre les dates pertinentes. Pour chacun, indique au moins deux pièces **et leurs dates**, explique le fait précis et formule une limite de ce que tu peux prouver. Aucun exemple modèle n’est fourni pendant la prestation.",
+      "stimulus": "### Dossier inédit de l’atelier des Rives — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1910, pièce R1 :** fiche pédagogique de l’atelier fictif des Rives : des artisans réparent des livres avec de la colle et une presse manuelle; consignation dans un registre papier.\n- **1940, pièce R2 :** fiche pédagogique de cet atelier : des artisans réparent des livres avec de la colle et une presse mécanique; consignation dans un registre papier.\n- **1970, pièce R3 :** fiche pédagogique de cet atelier : des artisans réparent des livres avec de la colle et une presse mécanique; consignation dans un registre papier.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la presse n’est pas comparée à critère constant, retravailler le tableau « type de presse » puis proposer ultérieurement une autre épreuve validée humainement. Si la continuité devient « toujours », limiter aux dates écrites."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "**Épreuve autonome A (atelier de reliure inédit)**. Produis deux constats distincts : un changement et une continuité entre les dates pertinentes. Pour chacun, indique au moins deux pièces **et leurs dates**, explique le fait précis et formule une limite de ce que tu peux prouver. Aucun exemple modèle n’est fourni pendant la prestation.",
+        "stimulus": "### Dossier inédit de l’atelier des Rives — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1910, pièce R1 :** fiche pédagogique de l’atelier fictif des Rives : des artisans réparent des livres avec de la colle et une presse manuelle; consignation dans un registre papier.\n- **1940, pièce R2 :** fiche pédagogique de cet atelier : des artisans réparent des livres avec de la colle et une presse mécanique; consignation dans un registre papier.\n- **1970, pièce R3 :** fiche pédagogique de cet atelier : des artisans réparent des livres avec de la colle et une presse mécanique; consignation dans un registre papier.",
+        "reponse_attendue": "Constat changement : R1 (1910) décrit une presse manuelle; R2 (1940) une presse mécanique (également R3 en 1970), donc type de presse différent entre 1910 et 1940. Constat continuité : les réparations de livres avec de la colle et un registre papier sont attestées en R1 (1910), R2 (1940), R3 (1970). Limite : ces trois états fictifs ne prouvent ni la date précise du remplacement ni une activité ininterrompue. Toute formulation sémantiquement équivalente est recevable.",
+        "criteres": [
+          "M1 Chronologie et période correctement bornées par des dates du dossier.",
+          "M2 Changement dans un même critère démontré par R1/1910 et R2/1940.",
+          "M3 Continuité démontrée par deux pièces datées pertinentes, p. ex. R1/1910 et R3/1970.",
+          "M4 Chaque constat comporte codes, dates et détails vérifiables; pas de cause inventée.",
+          "M5 Limite documentaire explicitée; analyse créée sans indice directif."
+        ],
+        "feedback": "Si la presse n’est pas comparée à critère constant, retravailler le tableau « type de presse » puis proposer ultérieurement une autre épreuve validée humainement. Si la continuité devient « toujours », limiter aux dates écrites.",
+        "difficulte": "transfert",
+        "representation": "dossier documentaire inédit + deux paragraphes argumentés ou équivalent oral accessible; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Préparation autonome, lecture du dossier autorisée mais aucun choix des constats/codes par l’adulte; aucun remplacement libre du corpus. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "Preuve A de maîtrise sur nouveau contexte « atelier de reliure »; coter indépendamment de B."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-015-q-010",
+      "course_ref": "qc-pri-us-015",
+      "objective_ref": "qc-pri-us-015/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Épreuve autonome B (marché fictif)**. Sans reprendre les constats ni le thème de l’atelier, formule un constat de changement et un de continuité sur le marché. Cite deux pièces datées pour chaque constat et précise au moins une limite d’interprétation, de façon autonome.",
+      "stimulus": "### Dossier complet du marché des Saules — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1920, pièce M1 :** note inventée du marché des Saules : les provisions arrivent en charrette à cheval; les étals proposent des légumes et du pain.\n- **1950, pièce M2 :** note inventée du même marché : les provisions arrivent en camion motorisé; les étals proposent des légumes et du pain.\n- **1980, pièce M3 :** note inventée du même marché : les provisions arrivent en camion motorisé; les étals proposent des légumes et du pain.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse extrapole à tous les marchés, reformuler « selon les notes du marché fictif ». Si elle ne fait que raconter la chronologie, réentraîner à formuler séparément un changement et une continuité avant une autre tâche indépendante."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-015/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77a8f42ff5206b1b9227a4ce1cca8a1476a16b30de5b97fe1b7a1aaf9069c82e",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-015-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-015-ev-01",
+        "mode": "fixe",
+        "consigne": "**Épreuve autonome B (marché fictif)**. Sans reprendre les constats ni le thème de l’atelier, formule un constat de changement et un de continuité sur le marché. Cite deux pièces datées pour chaque constat et précise au moins une limite d’interprétation, de façon autonome.",
+        "stimulus": "### Dossier complet du marché des Saules — corpus pédagogique fictif, sans lien avec un lieu réel\n\n- **1920, pièce M1 :** note inventée du marché des Saules : les provisions arrivent en charrette à cheval; les étals proposent des légumes et du pain.\n- **1950, pièce M2 :** note inventée du même marché : les provisions arrivent en camion motorisé; les étals proposent des légumes et du pain.\n- **1980, pièce M3 :** note inventée du même marché : les provisions arrivent en camion motorisé; les étals proposent des légumes et du pain.",
+        "reponse_attendue": "Changement : M1 (1920) consigne des provisions apportées en charrette à cheval; M2 (1950) et M3 (1980) évoquent un camion motorisé. Continuité : la vente de légumes et de pain est indiquée dans M1 (1920), M2 (1950), M3 (1980). Limite : aucune pièce n’établit la cause, la régularité des livraisons ni ce qui a lieu dans les années non documentées. Les assertions doivent être limitées au marché fictif.",
+        "criteres": [
+          "M1 Chronologie et période correctement bornées par des dates du dossier.",
+          "M2 Changement de moyen de transport justifié par M1/1920 et M2/1950.",
+          "M3 Continuité des produits vendus attestée par au moins deux pièces datées, p. ex. M1/1920 et M3/1980.",
+          "M4 Chaque constat mentionne dates, codes et faits précis, sans généralisation au commerce réel.",
+          "M5 Une limite de la preuve est nommée; nouvelle composition autonome sans aide directive."
+        ],
+        "feedback": "Si la réponse extrapole à tous les marchés, reformuler « selon les notes du marché fictif ». Si elle ne fait que raconter la chronologie, réentraîner à formuler séparément un changement et une continuité avant une autre tâche indépendante.",
+        "difficulte": "transfert",
+        "representation": "corpus marchand inédit + comparaison de deux constats avec références et limite; pièces datées et codes à comparer avec une justification traçable, à l’oral, en tableau ou à l’écrit.",
+        "variations_permises": "Texte, oral, dictée ou communication assistée sans modifier les faits; pas de copie d’un modèle de l’atelier ni d’aide sur les réponses. Les exigences de justification restent identiques, quelle que soit la modalité accessible de réponse.",
+        "limites_variation": "Enoncé, codes et dates du corpus verrouillés; adaptations de lecture/dictée uniquement, sans fournir les constats ni changer le corrigé. Aucune production IA libre du dossier.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "Preuve B de maîtrise différente d’A, contexte commercial et preuves indépendantes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,640 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-us-004-import",
+  "title": "Import à qualifier · qc-pri-us-004",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-us-004",
+    "family_id": "qc-pri-us-004-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-us-004-q-001",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Identifie la population de Val-des-Cèdres et la source qui permet de le dire.",
+      "stimulus": "M2, note fictive du 12 mai 2024 dans la simulation : 120 personnes résident habituellement à Val-des-Cèdres; des bénévoles animent un jardin.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’effectif n’est pas accompagné d’une source, faire retrouver le document et dater la phrase; ne pas transformer une note fictive en statistique réelle."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Identifie la population de Val-des-Cèdres et la source qui permet de le dire.",
+        "stimulus": "M2, note fictive du 12 mai 2024 dans la simulation : 120 personnes résident habituellement à Val-des-Cèdres; des bénévoles animent un jardin.",
+        "reponse_attendue": "« Selon M2 (note fictive du 12 mai 2024), Val-des-Cèdres compte 120 personnes résidant habituellement sur le territoire. »",
+        "criteres": [
+          "Effectif 120 correctement repris.",
+          "Population définie comme résidents habituels, non visiteurs.",
+          "Source M2 et date de la fiction citées."
+        ],
+        "feedback": "Si l’effectif n’est pas accompagné d’une source, faire retrouver le document et dater la phrase; ne pas transformer une note fictive en statistique réelle.",
+        "difficulte": "initial",
+        "representation": "note de population, phrase sourcée",
+        "variations_permises": "Autre formulation verbale ou écrite, aucun changement de nombre/date/corpus.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-002",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Relie deux rôles à leur activité et à un lieu; distingue rôle et bâtiment.",
+      "stimulus": "M2 : des bénévoles animent le jardin; une bibliothécaire facilite le prêt de livres. M1 : jardin au nord; bibliothèque au centre. Documents fictifs de mai 2024.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la bibliothèque devient un rôle, demander « qui facilite le prêt? » puis redonner les trois colonnes personne-action-lieu."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Relie deux rôles à leur activité et à un lieu; distingue rôle et bâtiment.",
+        "stimulus": "M2 : des bénévoles animent le jardin; une bibliothécaire facilite le prêt de livres. M1 : jardin au nord; bibliothèque au centre. Documents fictifs de mai 2024.",
+        "reponse_attendue": "Bénévoles → animer le jardin → jardin au nord; bibliothécaire → faciliter le prêt → bibliothèque au centre. Les personnes/groupes exercent les rôles, les bâtiments sont des lieux.",
+        "criteres": [
+          "Deux acteurs ou groupes distincts nommés.",
+          "Deux activités attribuées aux bons acteurs.",
+          "Deux lieux précisés selon M1 sans confusion avec le rôle."
+        ],
+        "feedback": "Si la bibliothèque devient un rôle, demander « qui facilite le prêt? » puis redonner les trois colonnes personne-action-lieu.",
+        "difficulte": "initial",
+        "representation": "association acteur/action/lieu",
+        "variations_permises": "Mise en tableau ou réponse orale, données identiques.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-003",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Situe deux lieux et nomme la relation de circulation, sans inventer de mesure.",
+      "stimulus": "M1, plan textuel fictif du 10 mai 2024 : jardin au nord, place et bibliothèque au centre, atelier au sud; voie piétonne entre atelier, place et jardin.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève affirme une distance, signaler que M1 n’indique pas l’échelle ni la longueur du trajet."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Situe deux lieux et nomme la relation de circulation, sans inventer de mesure.",
+        "stimulus": "M1, plan textuel fictif du 10 mai 2024 : jardin au nord, place et bibliothèque au centre, atelier au sud; voie piétonne entre atelier, place et jardin.",
+        "reponse_attendue": "Le jardin est au nord de la place et l’atelier au sud; une voie piétonne relie atelier–place–jardin selon M1. Impossible d’en déduire les distances exactes.",
+        "criteres": [
+          "Nord et sud corrects relativement à la place.",
+          "Voie de liaison mentionnée.",
+          "Absence de distance chiffrée inventée."
+        ],
+        "feedback": "Si l’élève affirme une distance, signaler que M1 n’indique pas l’échelle ni la longueur du trajet.",
+        "difficulte": "initial",
+        "representation": "carte spatiale décrite en texte",
+        "variations_permises": "Lecture dans un format visuel ou textuel accessible, repères identiques.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-004",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Classe trois affirmations en fait indiqué, inférence plausible, ou conclusion non fondée et justifie.",
+      "stimulus": "M1 : une voie piétonne relie jardin, place et atelier. M2 : rencontres mensuelles à la place. Affirmations : A « Une voie relie les lieux. » B « La voie peut faciliter les déplacements. » C « Toute la population emprunte la voie chaque jour. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si B est présenté comme une preuve mesurée, distinguer existence de la voie et effet présumé."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Classe trois affirmations en fait indiqué, inférence plausible, ou conclusion non fondée et justifie.",
+        "stimulus": "M1 : une voie piétonne relie jardin, place et atelier. M2 : rencontres mensuelles à la place. Affirmations : A « Une voie relie les lieux. » B « La voie peut faciliter les déplacements. » C « Toute la population emprunte la voie chaque jour. »",
+        "reponse_attendue": "A = fait donné par M1. B = inférence prudente possible, non mesurée. C = conclusion sans preuve : ni nombre d’utilisateurs ni fréquence n’est donnée par M1/M2.",
+        "criteres": [
+          "A relié au document M1.",
+          "B explicitement formulé au conditionnel avec limite.",
+          "C rejeté faute de données de fréquentation."
+        ],
+        "feedback": "Si B est présenté comme une preuve mesurée, distinguer existence de la voie et effet présumé.",
+        "difficulte": "intermediaire",
+        "representation": "classification argumentée de trois énoncés",
+        "variations_permises": "Réponse numérotée ou orale, classifications et justifications inchangées.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-005",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décris l’organisation des activités en reliant deux sources et un lieu de rencontre.",
+      "stimulus": "M1 : bibliothèque au centre, jardin au nord, voie piétonne. M2 : bénévoles au jardin, bibliothécaire au prêt, réunions mensuelles à la place centrale. Fictions de 2024.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si seuls les bâtiments sont listés, demander quelle coordination ou règle relie les personnes à ces lieux."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Décris l’organisation des activités en reliant deux sources et un lieu de rencontre.",
+        "stimulus": "M1 : bibliothèque au centre, jardin au nord, voie piétonne. M2 : bénévoles au jardin, bibliothécaire au prêt, réunions mensuelles à la place centrale. Fictions de 2024.",
+        "reponse_attendue": "L’organisation inclut les rôles des bénévoles et de la bibliothécaire (M2), la position des lieux (M1), la voie de liaison (M1) et les réunions mensuelles à la place (M2). Cela ne prouve pas la participation de tous.",
+        "criteres": [
+          "Au moins deux rôles exacts et leur activité.",
+          "Une liaison entre lieu et organisation.",
+          "Deux sources distinctement citées, généralisation évitée."
+        ],
+        "feedback": "Si seuls les bâtiments sont listés, demander quelle coordination ou règle relie les personnes à ces lieux.",
+        "difficulte": "intermediaire",
+        "representation": "mini-paragraphe de synthèse de deux sources",
+        "variations_permises": "Style rédactionnel libre, mêmes relations factuelles exigées.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-006",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Complète P–R–L–O–S–I pour un petit scénario inédit, sans importer les données du modèle.",
+      "stimulus": "Fiche fermée F6, communauté entièrement fictive de Bois-Clair, datée dans la simulation du 2 mai 2026 : 75 résidents habituels; une équipe entretient les sentiers; au nord une place, au sud un atelier; un sentier relie les deux; réunion de coordination les premier et troisième mardis de chaque mois; pas de mesure de fréquentation.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le groupe ajoute une école, demander sa mention dans F6; si l’information est absente, la laisser inconnue."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Complète P–R–L–O–S–I pour un petit scénario inédit, sans importer les données du modèle.",
+        "stimulus": "Fiche fermée F6, communauté entièrement fictive de Bois-Clair, datée dans la simulation du 2 mai 2026 : 75 résidents habituels; une équipe entretient les sentiers; au nord une place, au sud un atelier; un sentier relie les deux; réunion de coordination les premier et troisième mardis de chaque mois; pas de mesure de fréquentation.",
+        "reponse_attendue": "P 75 (F6, 2026); R équipe/entretien des sentiers; L place nord et atelier sud; O sentier et réunions les premier et troisième mardis; S F6, fiche fictive du 2 mai 2026; I lien possible entre activités mais fréquentation inconnue. Aucune participation aux réunions n’est établie sans autre donnée.",
+        "criteres": [
+          "Six rubriques de la grille fournies.",
+          "Population, acteurs, lieu et coordination exacts.",
+          "Code/date et statut fictif explicités.",
+          "Inférence prudente et limite de fréquentation."
+        ],
+        "feedback": "Si le groupe ajoute une école, demander sa mention dans F6; si l’information est absente, la laisser inconnue.",
+        "difficulte": "intermediaire",
+        "representation": "grille synthétique en six rubriques",
+        "variations_permises": "Ordre d’exposition flexible, contenu du scénario et réponse de fond fixes.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-007",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Évalue une interprétation contestable et propose une correction qui respecte les documents.",
+      "stimulus": "M2 : « Des bénévoles animent le jardin » et « Les rencontres mensuelles se tiennent à la place ». Proposition : « Chaque habitant travaille au jardin et assiste chaque mois aux réunions. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si « tous » est maintenu, montrer que le document dit « des bénévoles » sans quantité exhaustive; pratiquer le remplacement."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Évalue une interprétation contestable et propose une correction qui respecte les documents.",
+        "stimulus": "M2 : « Des bénévoles animent le jardin » et « Les rencontres mensuelles se tiennent à la place ». Proposition : « Chaque habitant travaille au jardin et assiste chaque mois aux réunions. »",
+        "reponse_attendue": "Proposition non justifiée. Correction : « Selon M2, des bénévoles animent le jardin et des rencontres mensuelles ont lieu à la place; la note ne précise ni la participation de tous les habitants ni le nombre de bénévoles. »",
+        "criteres": [
+          "Deux généralisations abusives relevées.",
+          "Phrase corrigée conforme aux deux informations de M2.",
+          "Limite sur la participation ou l’effectif clairement exprimée."
+        ],
+        "feedback": "Si « tous » est maintenu, montrer que le document dit « des bénévoles » sans quantité exhaustive; pratiquer le remplacement.",
+        "difficulte": "intermediaire",
+        "representation": "critique et reformulation documentée",
+        "variations_permises": "Formulation libre dans la limite des deux faits, sans ajout de résultats présumés.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-008",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Complète les relations de territoire d’une autre société fictive et justifie ce qui reste inconnu.",
+      "stimulus": "Carte et note fictives X8 datées du 15 janvier 2026, communauté fictive des Saules : 140 résidents habituels; au nord un marché, au sud un centre de loisirs, route entre eux; une équipe organise le marché et un comité programme des ateliers au centre; un calendrier public coordonne les activités; aucune donnée sur le nombre de participants.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève suppose un revenu du marché ou la fréquentation du centre, revenir au silence du document."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Complète les relations de territoire d’une autre société fictive et justifie ce qui reste inconnu.",
+        "stimulus": "Carte et note fictives X8 datées du 15 janvier 2026, communauté fictive des Saules : 140 résidents habituels; au nord un marché, au sud un centre de loisirs, route entre eux; une équipe organise le marché et un comité programme des ateliers au centre; un calendrier public coordonne les activités; aucune donnée sur le nombre de participants.",
+        "reponse_attendue": "P = 140 (X8, 2026); R = équipe/marché, comité/ateliers; L = marché nord, centre de loisirs sud; O = route et calendrier public; S = carte-note X8 fictive datée 15 janvier 2026; I = coordination possible, participation exacte inconnue.",
+        "criteres": [
+          "Population et deux rôles exacts.",
+          "Position et route correctes.",
+          "Calendrier identifié comme coordination.",
+          "Code/date et limite donnés."
+        ],
+        "feedback": "Si l’élève suppose un revenu du marché ou la fréquentation du centre, revenir au silence du document.",
+        "difficulte": "transfert",
+        "representation": "grille de transfert sur corpus fixe X8",
+        "variations_permises": "Réponse tableau, oral ou paragraphe, même corps factuel contrôlé.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-009",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve A indépendante : présente la société fictive de Rivemoulin à l’aide de la grille P–R–L–O–S–I. Utilise A1 et A2 sans modèle de réponse ni indice pendant l’essai; motive au moins une relation entre activités et lieux et énonce une limite.",
+      "stimulus": "Document A1 — fiche municipale entièrement fictive, datée dans la simulation du 3 avril 2025. Rivemoulin compte 180 résidentes et résidents habituels. Une équipe entretient les chemins, des habitantes et habitants cultivent un jardin communautaire et un groupe gère une petite bibliothèque. Le conseil local organise une réunion ouverte chaque premier mardi du mois.\nDocument A2 — plan descriptif entièrement fictif, daté dans la simulation du 8 avril 2025. Au nord : jardin communautaire; au centre : place et bibliothèque; au sud : atelier d’entretien des chemins; un sentier relie le jardin à la place puis à l’atelier. Ce plan ne décrit pas la fréquentation de chaque lieu.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la population est confondue avec une fréquentation, revoir la notion puis reprogrammer une preuve nouvelle; si le lien d’organisation manque, entraîner la relation sentier-activités. Ne pas corriger la prestation pendant sa passation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Preuve A indépendante : présente la société fictive de Rivemoulin à l’aide de la grille P–R–L–O–S–I. Utilise A1 et A2 sans modèle de réponse ni indice pendant l’essai; motive au moins une relation entre activités et lieux et énonce une limite.",
+        "stimulus": "Document A1 — fiche municipale entièrement fictive, datée dans la simulation du 3 avril 2025. Rivemoulin compte 180 résidentes et résidents habituels. Une équipe entretient les chemins, des habitantes et habitants cultivent un jardin communautaire et un groupe gère une petite bibliothèque. Le conseil local organise une réunion ouverte chaque premier mardi du mois.\nDocument A2 — plan descriptif entièrement fictif, daté dans la simulation du 8 avril 2025. Au nord : jardin communautaire; au centre : place et bibliothèque; au sud : atelier d’entretien des chemins; un sentier relie le jardin à la place puis à l’atelier. Ce plan ne décrit pas la fréquentation de chaque lieu.",
+        "reponse_attendue": "P = 180 résidents habituels selon A1 (3 avril 2025, dans la fiction); R = équipe/entretien des chemins, habitants/jardin communautaire, groupe/bibliothèque (au moins deux); L = jardin nord, place/bibliothèque centre, atelier sud (A2), avec sentier reliant les trois; O = sentier A2 et réunion mensuelle du conseil local A1; S = A1 fiche municipale fictive du 3 avril 2025 et A2 plan fictif du 8 avril 2025; I = sentier peut faciliter la circulation entre activités, sans chiffre d’usage ni fréquentation mesurée selon A2. Aucune généralisation à une population réelle.",
+        "criteres": [
+          "M1 Population 180, source A1 et période 2025 exactes.",
+          "M2 Deux rôles et leurs activités conformes à A1 et deux lieux avec une direction conforme à A2.",
+          "M3 Mécanisme de coordination reliant activités et territoire, étayé par A1/A2.",
+          "M4 A1/A2 distingués par nature/date et une inférence clairement séparée d’une limite.",
+          "M5 Présentation autonome en six rubriques, sans aide directive ni faits extérieurs au corpus fictif."
+        ],
+        "feedback": "Si la population est confondue avec une fréquentation, revoir la notion puis reprogrammer une preuve nouvelle; si le lien d’organisation manque, entraîner la relation sentier-activités. Ne pas corriger la prestation pendant sa passation.",
+        "difficulte": "transfert",
+        "representation": "présentation argumentée écrite/orale + grille P-R-L-O-S-I",
+        "variations_permises": "Temps, lecture neutre, gros caractères et modalité de réponse adaptables; **sources A1/A2, année, six rubriques et critères immuables**.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "Preuve autonome A; nouvelle société, même grille P-R-L-O-S-I; indépendante des exercices de modelage."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-004-q-010",
+      "course_ref": "qc-pri-us-004",
+      "objective_ref": "qc-pri-us-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve B indépendante : présente Plateau-des-Pins avec la même grille P–R–L–O–S–I et les sources B1/B2. Décris comment les rôles, les lieux et la coordination s’articulent; expose une interprétation prudente et une limite. Ne transpose pas les faits de Rivemoulin.",
+      "stimulus": "Document B1 — registre communautaire entièrement fictif, daté dans la simulation du 6 février 2026. Plateau-des-Pins compte 260 personnes résidant habituellement sur son territoire. Une équipe coordonne une navette; des personnes tiennent un marché hebdomadaire; une association organise des ateliers à la salle commune. Les décisions relatives à la navette sont discutées lors de réunions publiques mensuelles.\nDocument B2 — plan descriptif entièrement fictif, daté dans la simulation du 9 février 2026. À l’ouest : arrêt de navette; au centre : salle commune; à l’est : halle du marché. Une route relie ces trois lieux. Le plan ne donne aucun chiffre sur les déplacements ni sur les revenus des habitants.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse mentionne le jardin et les 180 habitants de Rivemoulin, montrer **après** l’essai la confusion de corpus puis faire un nouvel exercice; si la fréquentation est inventée, entraîner une limite avant nouveau contexte."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b5a4e3357d9d2f095701079adb283511410bf4e5309af8c34516602e182dc02e",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-004-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-004-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Preuve B indépendante : présente Plateau-des-Pins avec la même grille P–R–L–O–S–I et les sources B1/B2. Décris comment les rôles, les lieux et la coordination s’articulent; expose une interprétation prudente et une limite. Ne transpose pas les faits de Rivemoulin.",
+        "stimulus": "Document B1 — registre communautaire entièrement fictif, daté dans la simulation du 6 février 2026. Plateau-des-Pins compte 260 personnes résidant habituellement sur son territoire. Une équipe coordonne une navette; des personnes tiennent un marché hebdomadaire; une association organise des ateliers à la salle commune. Les décisions relatives à la navette sont discutées lors de réunions publiques mensuelles.\nDocument B2 — plan descriptif entièrement fictif, daté dans la simulation du 9 février 2026. À l’ouest : arrêt de navette; au centre : salle commune; à l’est : halle du marché. Une route relie ces trois lieux. Le plan ne donne aucun chiffre sur les déplacements ni sur les revenus des habitants.",
+        "reponse_attendue": "P = 260 personnes résidant habituellement selon B1 (6 février 2026, fiction); R = équipe/navette, personnes/marché, association/ateliers (au moins deux); L = arrêt de navette ouest, salle commune centre, marché est, route reliant les trois (B2); O = navette et réunions mensuelles sur ses décisions (B1), route (B2); S = registre fictif B1 du 6 février 2026 et plan fictif B2 du 9 février 2026; I = route et navette peuvent aider à relier des activités, mais ni nombre de déplacements ni revenus ne sont connus. Ne pas affirmer qu’il s’agit d’une société réelle.",
+        "criteres": [
+          "M1 Population 260, source B1 et période 2026 exactes.",
+          "M2 Deux rôles et leurs activités conformes à B1 et deux lieux correctement orientés selon B2.",
+          "M3 Au moins un mécanisme de coordination lié aux lieux, fondé sur B1/B2.",
+          "M4 B1/B2 datés et caractérisés, une inférence prudente et une limite documentaire.",
+          "M5 Présentation autonome, six rubriques communes, sans contamination par le scénario A ni appui directif."
+        ],
+        "feedback": "Si la réponse mentionne le jardin et les 180 habitants de Rivemoulin, montrer **après** l’essai la confusion de corpus puis faire un nouvel exercice; si la fréquentation est inventée, entraîner une limite avant nouveau contexte.",
+        "difficulte": "transfert",
+        "representation": "présentation argumentée écrite/orale + grille P-R-L-O-S-I",
+        "variations_permises": "Temps et mode de réponse aménagés avant passation; **sources B1/B2, nouvelles données, six rubriques et critères verrouillés**.",
+        "contraintes_generation": "Cas fermé, texte et corrigé éditorialement figés; aucun générateur IA libre. Les faits doivent être extraits du document du scénario; aucune interprétation non sourcée n’est acceptée.",
+        "accessibilite": "Lecture neutre à voix haute, gros caractères, grille en texte linéaire, réponse orale/écrite/dictée; mêmes critères de fond.",
+        "source_statut": "Toutes les fiches des tâches sont des textes fictifs originaux, pas des sources historiques authentiques.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "Preuve autonome B; nouvelle société, même grille P-R-L-O-S-I; indépendante des exercices de modelage."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

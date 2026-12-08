@@ -1,0 +1,647 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-als-005-import",
+  "title": "Import à qualifier · qc-pri-als-005",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-als-005",
+    "family_id": "qc-pri-als-005-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-als-005-q-001",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute la formule de salut du partenaire et réponds en anglais en saluant à ton tour; aucun renseignement personnel réel requis.",
+      "stimulus": "Partenaire dit : “Hi!”; attendre une réponse, sans prononcer le modèle.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond “Bye”, opposer accueil et départ; faire rejouer avec “Hello”, puis saluer dans une autre situation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute la formule de salut du partenaire et réponds en anglais en saluant à ton tour; aucun renseignement personnel réel requis.",
+        "stimulus": "Partenaire dit : “Hi!”; attendre une réponse, sans prononcer le modèle.",
+        "reponse_attendue": "Réponse orale recevable : “Hi!” ou “Hello!”. “Bye!” serait inapproprié pour saluer quelqu’un qui vient de commencer la rencontre.",
+        "criteres": [
+          "Une salutation d’ouverture anglaise appropriée est produite.",
+          "Elle répond à la salutation réellement entendue.",
+          "L’énoncé est intelligible sans exigence d’accent natif."
+        ],
+        "feedback": "Si l’élève répond “Bye”, opposer accueil et départ; faire rejouer avec “Hello”, puis saluer dans une autre situation.",
+        "difficulte": "initial",
+        "representation": "salutation orale brève avec écoute; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "“Hi” et “Hello” équivalents; débit et volume adaptés.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-002",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute “What’s your name?” et réponds avec un prénom inventé. Ne donne pas ton vrai nom.",
+      "stimulus": "Partenaire : “Hello! What’s your name?”; le partenaire attend une réponse orale en anglais.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond oui/non, rappeler que “What’s your name?” demande une information, puis demander une réponse avec un autre nom fictif."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute “What’s your name?” et réponds avec un prénom inventé. Ne donne pas ton vrai nom.",
+        "stimulus": "Partenaire : “Hello! What’s your name?”; le partenaire attend une réponse orale en anglais.",
+        "reponse_attendue": "Production recevable : “I’m Alex.”, “My name is Alex.” ou autre prénom fictif. “Yes, I do” ne fournit pas le nom demandé.",
+        "criteres": [
+          "L’élève identifie que le partenaire demande un nom.",
+          "Une formule anglaise correcte “I’m …” ou “My name is …” est audible.",
+          "Le prénom est fictif et l’énoncé est intelligible."
+        ],
+        "feedback": "Si l’élève répond oui/non, rappeler que “What’s your name?” demande une information, puis demander une réponse avec un autre nom fictif.",
+        "difficulte": "initial",
+        "representation": "réponse orale à question de nom; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Prénoms inventés au choix, supports non directifs et délai permis.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-003",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Réponds en anglais à la question sur une activité. Choisis librement la préférence de ton personnage fictif.",
+      "stimulus": "Partenaire : “Do you like drawing?”; ne pas afficher les réponses correctes pendant la tentative.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse “Yes, I am” apparaît, corriger seulement l’auxiliaire “do” après avoir reconnu le sens, puis refaire avec une autre activité."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Réponds en anglais à la question sur une activité. Choisis librement la préférence de ton personnage fictif.",
+        "stimulus": "Partenaire : “Do you like drawing?”; ne pas afficher les réponses correctes pendant la tentative.",
+        "reponse_attendue": "Réponses recevables : “Yes, I do.”, “No, I don’t.”, “Yes, I like drawing.” ou “No, I don’t like drawing.”. “I’m seven” est hors sujet.",
+        "criteres": [
+          "La forme de question “Do you like…?” est comprise.",
+          "La réponse oui/non est congruente avec le personnage choisi.",
+          "Le message est intelligible pour le partenaire."
+        ],
+        "feedback": "Si la réponse “Yes, I am” apparaît, corriger seulement l’auxiliaire “do” après avoir reconnu le sens, puis refaire avec une autre activité.",
+        "difficulte": "initial",
+        "representation": "écoute + réponse orale oui/non; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Oui ou non valides selon personnage inventé; accent non noté.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-004",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Réponds à “What colour do you like?”, puis pose une question de retour demandant la couleur préférée du partenaire, dans le même tour de parole.",
+      "stimulus": "Partenaire : “What colour do you like?”; couleurs possibles : blue, green, red, purple. Le partenaire n’intervient pas pendant le tour de l’élève.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève ne pose pas de question, offrir après l’essai l’amorce “And you?”, la retirer lors du nouveau cas; si sa couleur n’est pas claire, proposer un débit plus posé."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Réponds à “What colour do you like?”, puis pose une question de retour demandant la couleur préférée du partenaire, dans le même tour de parole.",
+        "stimulus": "Partenaire : “What colour do you like?”; couleurs possibles : blue, green, red, purple. Le partenaire n’intervient pas pendant le tour de l’élève.",
+        "reponse_attendue": "Exemple recevable : “I like purple. What colour do you like?” ou “My favourite colour is green. And you?”. Il s’agit d’un tour avec réponse et question.",
+        "criteres": [
+          "Une couleur compréhensible répond à “What colour…?”.",
+          "L’élève adresse une question cohérente sur la couleur du partenaire.",
+          "Réponse et question sont produites dans un même tour oral autonome."
+        ],
+        "feedback": "Si l’élève ne pose pas de question, offrir après l’essai l’amorce “And you?”, la retirer lors du nouveau cas; si sa couleur n’est pas claire, proposer un débit plus posé.",
+        "difficulte": "intermediaire",
+        "representation": "réponse et question orales dans un tour; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Couleurs du petit corpus, “And you?” admis comme question de retour.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-005",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Complète un mini-dialogue de quatre tours sur les animaux imaginaires : aux tours 2 et 4 réponds au sens et au tour 2 demande si le partenaire aime les chats.",
+      "stimulus": "P1 “Hello! Do you like dogs?” ; P3 “Yes, I do. Do you like dogs?” ; l’élève occupe É2 et É4.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une prise de parole se transforme en récitation sans écoute, remettre quatre jetons de rôle avant un nouvel essai; si le sens de “Do you…?” n’est pas saisi, contraster les deux réponses admissibles."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Complète un mini-dialogue de quatre tours sur les animaux imaginaires : aux tours 2 et 4 réponds au sens et au tour 2 demande si le partenaire aime les chats.",
+        "stimulus": "P1 “Hello! Do you like dogs?” ; P3 “Yes, I do. Do you like dogs?” ; l’élève occupe É2 et É4.",
+        "reponse_attendue": "É2 attendu, par exemple “Yes, I do. Do you like cats?” ; É4 “No, I don’t.”. Le oui/non de chaque personnage est libre; les quatre tours doivent alterner P/É/P/É.",
+        "criteres": [
+          "La réponse de l’élève correspond à la question réellement entendue.",
+          "L’énoncé est intelligible pour le partenaire sans viser un accent natif.",
+          "La participation à la situation est respectueuse et ne révèle aucune donnée personnelle réelle.",
+          "Quatre prises de parole alternées P/É/P/É ont effectivement lieu.",
+          "L’élève pose “Do you like cats?” ou une variante intelligible équivalente."
+        ],
+        "feedback": "Si une prise de parole se transforme en récitation sans écoute, remettre quatre jetons de rôle avant un nouvel essai; si le sens de “Do you…?” n’est pas saisi, contraster les deux réponses admissibles.",
+        "difficulte": "intermediaire",
+        "representation": "quatre tours, goûts d’animaux fictifs; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Oui/non libres pour chaque question; thème et lignes du partenaire fixés.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-006",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Le partenaire te demande de quoi tu disposes en classe. Réponds et pose à ton tour une question sur une gomme en anglais, puis réponds à sa deuxième question.",
+      "stimulus": "P1 “Hi! Do you have a pencil?” ; P3 “Yes, I do. Do you have a ruler?” ; l’élève joue un personnage possédant crayon et règle.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond “I like a pencil”, distinguer possession et préférence; faire rejouer sans amorce, avec un autre objet fictif."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Le partenaire te demande de quoi tu disposes en classe. Réponds et pose à ton tour une question sur une gomme en anglais, puis réponds à sa deuxième question.",
+        "stimulus": "P1 “Hi! Do you have a pencil?” ; P3 “Yes, I do. Do you have a ruler?” ; l’élève joue un personnage possédant crayon et règle.",
+        "reponse_attendue": "É2 “Yes, I do. Do you have an eraser?” ; É4 “Yes, I do.”. “Do you have a rubber?” est admissible selon le vocabulaire connu et l’intelligibilité. P/É/P/É.",
+        "criteres": [
+          "La réponse de l’élève correspond à la question réellement entendue.",
+          "L’énoncé est intelligible pour le partenaire sans viser un accent natif.",
+          "La participation à la situation est respectueuse et ne révèle aucune donnée personnelle réelle.",
+          "L’élève forme une question intelligible avec “Do you have…?”.",
+          "Les quatre tours conservent leur ordre; l’élève n’est pas incité pendant ses prises de parole."
+        ],
+        "feedback": "Si l’élève répond “I like a pencil”, distinguer possession et préférence; faire rejouer sans amorce, avec un autre objet fictif.",
+        "difficulte": "intermediaire",
+        "representation": "échange à quatre tours sur objets familiers; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "“eraser” / “rubber” acceptés si intelligibles et compris, mais les objets et scripts évalués sont fixes.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-007",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Quand tu ne comprends pas immédiatement une question orale, demande poliment de la répéter; après répétition, réponds et formule une question de retour.",
+      "stimulus": "Partenaire dit une fois “What game do you like?”, attend; si l’élève demande une répétition, répète exactement “What game do you like?” sans donner la réponse.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève reste sans répondre, ne pas donner la réponse; répéter la question à débit calme, puis observer si la relance apparaît."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Quand tu ne comprends pas immédiatement une question orale, demande poliment de la répéter; après répétition, réponds et formule une question de retour.",
+        "stimulus": "Partenaire dit une fois “What game do you like?”, attend; si l’élève demande une répétition, répète exactement “What game do you like?” sans donner la réponse.",
+        "reponse_attendue": "Production recevable : “Sorry? Could you repeat, please?” puis après répétition “I like tag. What game do you like?”. La demande de clarification ne remplace pas la réponse attendue.",
+        "criteres": [
+          "Une réparation orale appropriée est formulée si nécessaire.",
+          "Après clarification, une réponse correspond à la question “What game…?”.",
+          "Une question de retour compréhensible est posée; le partenaire n’impose pas les mots."
+        ],
+        "feedback": "Si l’élève reste sans répondre, ne pas donner la réponse; répéter la question à débit calme, puis observer si la relance apparaît.",
+        "difficulte": "intermediaire",
+        "representation": "réparation de compréhension en interaction; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "“Sorry?” suffit si poli dans la situation; jeu inventé tag/chess/football, répétition non pénalisée.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-008",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Au coin des objets retrouvés, soutiens quatre tours : réponds à la demande de possession et pose une question sur le crayon; termine par une réponse pertinente.",
+      "stimulus": "P1 “Hello! Do you have a book?” ; P3 “Yes, I do. Do you like reading?” ; personnage de l’élève : il a un livre, goût pour la lecture inventé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la question manque, revenir à “Do you have…?” en entraînement avec images d’objets, puis refaire l’épreuve sur un autre objet."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "Au coin des objets retrouvés, soutiens quatre tours : réponds à la demande de possession et pose une question sur le crayon; termine par une réponse pertinente.",
+        "stimulus": "P1 “Hello! Do you have a book?” ; P3 “Yes, I do. Do you like reading?” ; personnage de l’élève : il a un livre, goût pour la lecture inventé.",
+        "reponse_attendue": "É2 exemple “Yes, I do. Do you have a pencil?” ; É4 “Yes, I do. Thank you!”. “No, I don’t” valable au tour 4 si son personnage n’aime pas lire; quatre tours alternés.",
+        "criteres": [
+          "La réponse de l’élève correspond à la question réellement entendue.",
+          "L’énoncé est intelligible pour le partenaire sans viser un accent natif.",
+          "La participation à la situation est respectueuse et ne révèle aucune donnée personnelle réelle.",
+          "Une question pertinente de possession est adressée au partenaire.",
+          "La reprise répond à “Do you like reading?” plutôt qu’à la première question.",
+          "Exactement quatre tours alternés, sans assistance directive de l’enseignant."
+        ],
+        "feedback": "Si la question manque, revenir à “Do you have…?” en entraînement avec images d’objets, puis refaire l’épreuve sur un autre objet.",
+        "difficulte": "transfert",
+        "representation": "scène de transfert, quatre tours; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Réponse finale oui/non libre; images non directives permises; question du partenaire fixe.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "formative",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-009",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME A — Coin lecture fictif. Converse oralement en anglais avec le partenaire pendant quatre tours alternés P/É/P/É. Au tour 2, réponds sur ton type de livre préféré inventé et demande si le partenaire aime les livres d’animaux; au tour 4, réponds à sa question sur les albums illustrés.",
+      "stimulus": "L’évaluateur présente le contexte sans fournir de répliques à copier. PARTENAIRE P1 : “Hello! What book do you like?” PARTENAIRE P3 : “Yes, I do. Do you like picture books?” Les P1 et P3 sont dits uniquement à leur tour; pas de soufflage en anglais pendant É2 et É4.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le tour 2 ne répond pas au livre demandé, retravailler “What book…?”; si le tour 2 ne pose aucune question, entraîner la relance; si le dernier tour répond au mauvais thème, écouter les deux questions. Réévaluer ultérieurement sur un nouveau script contrôlé plutôt que corriger pendant l’épreuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME A — Coin lecture fictif. Converse oralement en anglais avec le partenaire pendant quatre tours alternés P/É/P/É. Au tour 2, réponds sur ton type de livre préféré inventé et demande si le partenaire aime les livres d’animaux; au tour 4, réponds à sa question sur les albums illustrés.",
+        "stimulus": "L’évaluateur présente le contexte sans fournir de répliques à copier. PARTENAIRE P1 : “Hello! What book do you like?” PARTENAIRE P3 : “Yes, I do. Do you like picture books?” Les P1 et P3 sont dits uniquement à leur tour; pas de soufflage en anglais pendant É2 et É4.",
+        "reponse_attendue": "Exemple non prescriptif : É2 “I like space books. Do you like animal books?” ; É4 “Yes, I do. Thank you!”. Sont aussi recevables pour la 1re réponse “animal books”, “picture books” ou “story books”; É4 peut dire “No, I don’t” selon son personnage. É2 DOIT poser une question compréhensible sur les livres d’animaux afin que la réponse fixe P3 soit congruente. La performance est évaluée par la grille M1–M5, pas par récitation exacte de cet exemple.",
+        "criteres": [
+          "M1 : É2 répond à “What book do you like?” par un type de livre intelligible.",
+          "M2 : É2 pose une question claire sur les livres d’animaux au partenaire, qui peut répondre “Yes, I do”.",
+          "M3 : É4 répond à “Do you like picture books?” par une réponse cohérente de type oui/non.",
+          "M4 : la conversation comporte exactement quatre prises de parole alternées P/É/P/É, avec compréhension et intelligibilité.",
+          "M5 : les deux prises de parole de l’élève sont autonomes sans réplique fournie ni aide directive pendant l’épreuve."
+        ],
+        "feedback": "Si le tour 2 ne répond pas au livre demandé, retravailler “What book…?”; si le tour 2 ne pose aucune question, entraîner la relance; si le dernier tour répond au mauvais thème, écouter les deux questions. Réévaluer ultérieurement sur un nouveau script contrôlé plutôt que corriger pendant l’épreuve.",
+        "difficulte": "transfert",
+        "representation": "prestation orale A, observation directe des 4 tours et transcription par évaluateur; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Personnage et préférence de livre fictifs parmi space/animal/picture/story; oui/non libre au tour 4; posture, débit, temps de préparation, aides non directives autorisés. P1/P3 et critères immuables.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "preuve_maitrise_A",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte_maitrise": "coin_lecture",
+        "condition_autonomie": "Aucun modèle oral ni lecture d’un script de réponse pendant les deux tours de l’élève. Le partenaire respecte ses lignes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-005-q-010",
+      "course_ref": "qc-pri-als-005",
+      "objective_ref": "qc-pri-als-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME B — Organisation d’un jeu fictif de récréation. Avec un autre sujet que les livres, converse en anglais durant exactement quatre tours alternés P/É/P/É. Au tour 2, réponds au jeu demandé puis demande au partenaire s’il aime jouer à la tague; au tour 4, réponds à une question sur les échecs.",
+      "stimulus": "L’évaluateur présente une vignette de cour d’école sans phrases à recopier. PARTENAIRE P1 : “Hi! What game do you like?” PARTENAIRE P3 : “Yes, I do. Do you like chess?” Ses deux tours suivent les répliques fixes; aucune aide directive en anglais ne vient de l’adulte.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si B reproduit des formules de livres hors sujet, expliciter après l’épreuve les différences des questions et reprendre le transfert par un exercice sur jeux; si seuls les quatre tours manquent, utiliser les jetons à l’entraînement puis nouvelle preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6042ca5ab187a3c5604eb54574e7de694f803ab148f3c2148bf4c56c04963e81",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-005-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-005-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME B — Organisation d’un jeu fictif de récréation. Avec un autre sujet que les livres, converse en anglais durant exactement quatre tours alternés P/É/P/É. Au tour 2, réponds au jeu demandé puis demande au partenaire s’il aime jouer à la tague; au tour 4, réponds à une question sur les échecs.",
+        "stimulus": "L’évaluateur présente une vignette de cour d’école sans phrases à recopier. PARTENAIRE P1 : “Hi! What game do you like?” PARTENAIRE P3 : “Yes, I do. Do you like chess?” Ses deux tours suivent les répliques fixes; aucune aide directive en anglais ne vient de l’adulte.",
+        "reponse_attendue": "Exemple non prescriptif : É2 “I like tag. Do you like playing tag?” ; É4 “No, I don’t. Bye!”. “I like chess” est aussi un choix fictif valide pour É2, et “Yes, I do” pour É4. La question posée par É2 doit interroger le partenaire sur le jeu de la tague pour rendre P3 pertinent. Notation à partir de la performance et de la grille M1–M5, sans accent natif ni récitation unique exigée.",
+        "criteres": [
+          "M1 : É2 répond à “What game do you like?” par un jeu intelligible.",
+          "M2 : É2 pose une question sur jouer à la tague au partenaire; P3 “Yes, I do” est congruent.",
+          "M3 : É4 donne une réponse pertinente à “Do you like chess?”.",
+          "M4 : exactement quatre tours alternés P/É/P/É; prise en compte des propos du partenaire et intelligibilité.",
+          "M5 : nouvelle interaction produite sans modèle ni aide directive, dans un contexte différent de la preuve A."
+        ],
+        "feedback": "Si B reproduit des formules de livres hors sujet, expliciter après l’épreuve les différences des questions et reprendre le transfert par un exercice sur jeux; si seuls les quatre tours manquent, utiliser les jetons à l’entraînement puis nouvelle preuve.",
+        "difficulte": "transfert",
+        "representation": "prestation orale B, nouvelle scène de jeu avec observation et transcription; production orale entendue par le partenaire, consignée dans une fiche d’observation par l’évaluateur",
+        "variations_permises": "Réponse fictive “tag” ou “chess” et oui/non au tour 4; accent non noté; temps, calme, posture et supports non directifs possibles. P1/P3 et cibles fixés.",
+        "contraintes": "Ne pas modifier les répliques du partenaire en cours de prestation; ne pas guider les réponses pendant les tours; vérifier sens/intelligibilité/initiative plutôt qu’accent natif. La transcription sert à l’observation, non à une note de lecture/écriture.",
+        "modalite": "interaction orale contextualisée; consignes françaises permises; préférences et identités fictives",
+        "role_evaluation": "preuve_maitrise_B",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte_maitrise": "jeu_de_recreation",
+        "condition_autonomie": "L’élève répond et pose sa question sans connaître les deux répliques exactes du partenaire à l’avance; aucun soufflage pendant les tours."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

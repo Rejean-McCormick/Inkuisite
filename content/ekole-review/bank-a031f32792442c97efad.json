@@ -1,0 +1,737 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ilss-003-import",
+  "title": "Import à qualifier · qc-pri-ilss-003",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ilss-003",
+    "family_id": "qc-pri-ilss-003-ev-01",
+    "objectif_id": "obj-1",
+    "critere_id": "crit-1",
+    "consignes_administration": "Les stimuli sont fixes, originaux et entièrement spécifiés. Présenter l’énoncé textuel ou le lire verbatim; disposer exactement le matériel décrit. La réponse peut être réalisée, pointée avec trace simulée ou décrite précisément. Pas d’indice lexical dans les preuves q-011 et q-012. Toutes les corrections sont des attentes observables à revoir humainement."
+  },
+  "items": [
+    {
+      "id": "qc-pri-ilss-003-q-001",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute la consigne. Montre le mot qui dit quoi faire, puis montre l’objet qui sert à le faire.",
+      "stimulus": "Support « En français, souligne LAC avec le crayon. » Cartes de mots SOULIGNE, LAC, CRAYON, FRANÇAIS; crayon et bâton de colle.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si CRAYON est donné comme action, contraster le mot « souligne » (ce que je fais) avec « crayon » (ce que j’utilise)."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute la consigne. Montre le mot qui dit quoi faire, puis montre l’objet qui sert à le faire.",
+        "stimulus": "Support « En français, souligne LAC avec le crayon. » Cartes de mots SOULIGNE, LAC, CRAYON, FRANÇAIS; crayon et bâton de colle.",
+        "reponse_attendue": "Mot d’action SOULIGNE; outil CRAYON. LAC est la cible et FRANÇAIS la discipline; au besoin montrer un trait sous LAC.",
+        "criteres": [
+          "Choisit SOULIGNE comme action",
+          "Choisit CRAYON comme outil",
+          "N’assimile pas LAC à l’instrument"
+        ],
+        "feedback": "Si CRAYON est donné comme action, contraster le mot « souligne » (ce que je fais) avec « crayon » (ce que j’utilise).",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Bureau scolaire",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-002",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute puis identifie la discipline et fais exactement l’action demandée.",
+      "stimulus": "Étiquette « En arts plastiques, entoure le carré sur la fiche au crayon. » Carte avec □ et ○; crayon et gomme.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Le mot « en arts plastiques » situe l’activité; il ne remplace pas « entoure ». Corriger la forme ciblée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute puis identifie la discipline et fais exactement l’action demandée.",
+        "stimulus": "Étiquette « En arts plastiques, entoure le carré sur la fiche au crayon. » Carte avec □ et ○; crayon et gomme.",
+        "reponse_attendue": "Discipline arts plastiques; cercle autour de □ uniquement; outil crayon. ○ reste inchangé.",
+        "criteres": [
+          "Nomme ou montre ARTS PLASTIQUES comme discipline",
+          "Entoure □ plutôt que ○",
+          "N’attribue aucune opération mathématique non prescrite"
+        ],
+        "feedback": "Le mot « en arts plastiques » situe l’activité; il ne remplace pas « entoure ». Corriger la forme ciblée.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Entrée de classe",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-003",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais ce qui est demandé, puis désigne quel objet sert ici d’outil et quel objet est déplacé.",
+      "stimulus": "Sur table : une règle, une fiche marquée POINT A, crayon. Consigne « Prends la règle et pose-la sur le point A de la fiche. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La règle est parfois un outil pour tracer, mais ici l’action est « pose-la »; la consigne ne demande aucun trait."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Fais ce qui est demandé, puis désigne quel objet sert ici d’outil et quel objet est déplacé.",
+        "stimulus": "Sur table : une règle, une fiche marquée POINT A, crayon. Consigne « Prends la règle et pose-la sur le point A de la fiche. »",
+        "reponse_attendue": "La règle est l’objet manipulé et placé sur POINT A. Dans cette consigne, le rôle observable principal de la règle est celui d’objet à déplacer; le crayon n’est pas requis.",
+        "criteres": [
+          "Place la règle sur POINT A",
+          "N’utilise pas le crayon pour dessiner",
+          "Explique que le rôle d’un objet dépend de l’action"
+        ],
+        "feedback": "La règle est parfois un outil pour tracer, mais ici l’action est « pose-la »; la consigne ne demande aucun trait.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Matériel polyvalent",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-004",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Choisis parmi les deux traces celle qui respecte la consigne et montre la raison avec un mot de la consigne.",
+      "stimulus": "Consigne « En français, entoure le titre SOLEIL au crayon. » Trace A : un cercle autour de SOLEIL. Trace B : un trait sous SOLEIL.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si B : distinguer le cercle autour du trait dessous sur une nouvelle carte."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Choisis parmi les deux traces celle qui respecte la consigne et montre la raison avec un mot de la consigne.",
+        "stimulus": "Consigne « En français, entoure le titre SOLEIL au crayon. » Trace A : un cercle autour de SOLEIL. Trace B : un trait sous SOLEIL.",
+        "reponse_attendue": "Trace A. « Entoure » demande une ligne fermée autour; la trace B correspond à « souligne ».",
+        "criteres": [
+          "Choisit A",
+          "Montre le lien « entoure → autour »",
+          "Reconnaît que B est un autre geste"
+        ],
+        "feedback": "Si B : distinguer le cercle autour du trait dessous sur une nouvelle carte.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Fiche de français",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-005",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Exécute la consigne et nomme ou montre l’outil utilisé.",
+      "stimulus": "Support carton VIDE, étiquette COLLE, bâton de colle, règle, crayon. « Colle l’étiquette COLLE sur le carton. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Le même mot peut figurer comme verbe de la consigne et comme texte d’une étiquette; observer l’action demandée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Exécute la consigne et nomme ou montre l’outil utilisé.",
+        "stimulus": "Support carton VIDE, étiquette COLLE, bâton de colle, règle, crayon. « Colle l’étiquette COLLE sur le carton. »",
+        "reponse_attendue": "Étiquette portant le mot COLLE fixée au carton avec la colle en bâton; le mot imprimé COLLE est la cible à fixer, et « Colle » en tête de consigne est le verbe d’action.",
+        "criteres": [
+          "Fixe l’étiquette, ne la pose pas seulement",
+          "Sélectionne le bâton de colle",
+          "Distingue le mot imprimé sur la carte de l’action demandée"
+        ],
+        "feedback": "Le même mot peut figurer comme verbe de la consigne et comme texte d’une étiquette; observer l’action demandée.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Atelier d’étiquettes",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-006",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Exécute exactement la consigne en repérant l’objet nommé.",
+      "stimulus": "Bande `A   B   C`; matériel un crayon et une gomme; consigne « Souligne la lettre B au crayon. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si A ou C est visé : lire de nouveau, puis faire identifier la cible dans un nouvel essai."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Exécute exactement la consigne en repérant l’objet nommé.",
+        "stimulus": "Bande `A   B   C`; matériel un crayon et une gomme; consigne « Souligne la lettre B au crayon. »",
+        "reponse_attendue": "Un seul trait sous B; ni A ni C ne sont soulignés; outil crayon et action souligner.",
+        "criteres": [
+          "Cible B seulement",
+          "Produit un trait sous et non autour",
+          "Utilise le crayon ou moyen équivalent"
+        ],
+        "feedback": "Si A ou C est visé : lire de nouveau, puis faire identifier la cible dans un nouvel essai.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Tableau de repérage",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-007",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Suis la consigne. Explique ce que signifie « classe » en montrant ton résultat.",
+      "stimulus": "Boîtes étiquetées GRAND et PETIT, deux cartes étiquetées GRAND et PETIT, feutre; consigne « Classe les cartes dans les boîtes qui portent le même mot. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Classer n’est pas seulement empiler : il faut une règle explicite, ici l’identité des mots."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Suis la consigne. Explique ce que signifie « classe » en montrant ton résultat.",
+        "stimulus": "Boîtes étiquetées GRAND et PETIT, deux cartes étiquetées GRAND et PETIT, feutre; consigne « Classe les cartes dans les boîtes qui portent le même mot. »",
+        "reponse_attendue": "GRAND dans la boîte GRAND et PETIT dans la boîte PETIT; l’action est classer, aucun trait au feutre n’est demandé.",
+        "criteres": [
+          "Place chaque carte dans la boîte au même mot",
+          "Montre que classer signifie ranger selon le critère donné",
+          "Ne dessine pas un symbole non demandé"
+        ],
+        "feedback": "Classer n’est pas seulement empiler : il faut une règle explicite, ici l’identité des mots.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Espace de classement",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-008",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Associe les quatre rôles aux éléments du texte et explique pourquoi le crayon est un outil.",
+      "stimulus": "« En mathématique, entoure le 6 avec le crayon. » Bande 2 6 9 et cartes MATHÉMATIQUE / ENTOURE / 6 / CRAYON.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Faire la chaîne contexte→geste→cible→instrument; ne pas exclure que le crayon soit aussi un objet matériel."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Associe les quatre rôles aux éléments du texte et explique pourquoi le crayon est un outil.",
+        "stimulus": "« En mathématique, entoure le 6 avec le crayon. » Bande 2 6 9 et cartes MATHÉMATIQUE / ENTOURE / 6 / CRAYON.",
+        "reponse_attendue": "Discipline MATHÉMATIQUE; action ENTOURE; objet 6; outil CRAYON. Le crayon sert à faire le cercle autour de 6.",
+        "criteres": [
+          "Quatre correspondances correctes",
+          "Justification outil = sert à tracer autour du 6",
+          "Ne confond pas discipline et verbe"
+        ],
+        "feedback": "Faire la chaîne contexte→geste→cible→instrument; ne pas exclure que le crayon soit aussi un objet matériel.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Carte de consignes",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-009",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Repère les deux erreurs dans la réalisation et propose une correction observable.",
+      "stimulus": "Consigne « En arts plastiques, colorie le cercle avec le crayon rouge. » Support cercle ○ et carré □; réalisation fictive : carré colorié au crayon bleu. Crayons rouge et bleu disponibles.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ne pas dire seulement « faux » : préciser « cercle » (cible) et « rouge » (outil), puis refaire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Repère les deux erreurs dans la réalisation et propose une correction observable.",
+        "stimulus": "Consigne « En arts plastiques, colorie le cercle avec le crayon rouge. » Support cercle ○ et carré □; réalisation fictive : carré colorié au crayon bleu. Crayons rouge et bleu disponibles.",
+        "reponse_attendue": "Deux corrections : colorier le CERCLE au lieu du carré, avec le CRAYON ROUGE au lieu du bleu. Action colorier et discipline arts plastiques étaient déjà correctes.",
+        "criteres": [
+          "Identifie erreur de cible",
+          "Identifie erreur d’outil/couleur",
+          "Produit ou décrit la bonne trace sans juger la personne fictive"
+        ],
+        "feedback": "Ne pas dire seulement « faux » : préciser « cercle » (cible) et « rouge » (outil), puis refaire.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Correction entre pairs fictive",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-010",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Effectue les deux actions dans l’ordre indiqué. Montre quel outil correspond à chaque action.",
+      "stimulus": "Support `Mot : ARBRE`; étiquette VERTE; carton vide. Crayon, colle en bâton, règle. « Souligne ARBRE au crayon, puis colle VERTE sur le carton. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Deux verbes successifs correspondent à deux traces distinctes; vérifier la première avant la deuxième."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Effectue les deux actions dans l’ordre indiqué. Montre quel outil correspond à chaque action.",
+        "stimulus": "Support `Mot : ARBRE`; étiquette VERTE; carton vide. Crayon, colle en bâton, règle. « Souligne ARBRE au crayon, puis colle VERTE sur le carton. »",
+        "reponse_attendue": "Trait sous ARBRE au crayon d’abord; étiquette VERTE fixée au carton avec la colle ensuite. Règle non requise.",
+        "criteres": [
+          "Effectue souligner puis coller dans cet ordre",
+          "Correspondances ARBRE→crayon et VERTE→colle correctes",
+          "Aucune cible remplacée par le distracteur"
+        ],
+        "feedback": "Deux verbes successifs correspondent à deux traces distinctes; vérifier la première avant la deuxième.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Bureau de préparation",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-011",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute ou lis la consigne une fois, répète-la à l’identique si nécessaire, puis exécute les deux actions. À la fin, montre un mot qui t’a indiqué quoi faire et l’objet ou l’outil associé.",
+      "stimulus": "Carte-titre : « SCIENCE ET TECHNOLOGIE ». Fiche portant `PIN   ÉRABLE`. Une étiquette indépendante `ÉRABLE`, un crayon, une colle en bâton et une règle (distracteur). Consigne intégrale : « En science et technologie, entoure ÉRABLE sur la fiche avec le crayon, puis colle l’étiquette ÉRABLE au bas de la fiche. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Corriger selon D1–D4. Si la fiche est entourée entièrement : reprendre la cible « ÉRABLE » dans un contexte neuf; si étiquette seulement posée : travailler « colle ». Ne pas donner la bonne réponse durant l’épreuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-011",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute ou lis la consigne une fois, répète-la à l’identique si nécessaire, puis exécute les deux actions. À la fin, montre un mot qui t’a indiqué quoi faire et l’objet ou l’outil associé.",
+        "stimulus": "Carte-titre : « SCIENCE ET TECHNOLOGIE ». Fiche portant `PIN   ÉRABLE`. Une étiquette indépendante `ÉRABLE`, un crayon, une colle en bâton et une règle (distracteur). Consigne intégrale : « En science et technologie, entoure ÉRABLE sur la fiche avec le crayon, puis colle l’étiquette ÉRABLE au bas de la fiche. »",
+        "reponse_attendue": "Deux traces attendues : (1) un cercle autour du mot ÉRABLE écrit sur la fiche, avec le crayon; PIN reste intact; (2) l’étiquette indépendante ÉRABLE collée au bas de la fiche avec la colle en bâton. Discipline nommée ou reconnue : science et technologie. L’élève peut montrer « entoure » pour la première action et « colle » pour la seconde; justification brève « crayon pour entourer / colle pour fixer ». Ne jamais demander de connaissances botaniques.",
+        "criteres": [
+          "D1 : accomplit **entourer** puis **coller** sans inverser les gestes",
+          "D2 : choisit les bonnes cibles (mot sur fiche, étiquette) et les outils (crayon, colle)",
+          "D3 : situe la consigne en science et technologie sans inventer de savoir scientifique",
+          "D4 : réalise indépendamment et montre un lien verbe→geste ou objet→outil"
+        ],
+        "feedback": "Corriger selon D1–D4. Si la fiche est entourée entièrement : reprendre la cible « ÉRABLE » dans un contexte neuf; si étiquette seulement posée : travailler « colle ». Ne pas donner la bonne réponse durant l’épreuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Preuve autonome A — atelier de sciences",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-003-q-012",
+      "course_ref": "qc-pri-ilss-003",
+      "objective_ref": "qc-pri-ilss-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute ou lis la consigne telle qu’écrite et réalise-la sans indice de vocabulaire. Montre un mot qui dit l’action et explique brièvement le choix de matériel.",
+      "stimulus": "Carte-titre « ARTS PLASTIQUES ». Planche imprimée `□    ○`; étiquette indépendante `CERCLE`; un crayon bleu, un crayon rouge (distracteur) et colle en bâton. Consigne intégrale : « En arts plastiques, colorie le cercle avec le crayon bleu, puis colle l’étiquette CERCLE au-dessus de la planche. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Corriger selon D1–D4 sans score d’esthétique du coloriage. Si le carré est colorié : vérifier le mot « cercle » avec une nouvelle planche; aucun indice pendant cette preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:7cb455a9571e546f886291d4f3276bbabc1e57593a1e165df2fedbd368fe595f",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-003-q-012",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-003-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute ou lis la consigne telle qu’écrite et réalise-la sans indice de vocabulaire. Montre un mot qui dit l’action et explique brièvement le choix de matériel.",
+        "stimulus": "Carte-titre « ARTS PLASTIQUES ». Planche imprimée `□    ○`; étiquette indépendante `CERCLE`; un crayon bleu, un crayon rouge (distracteur) et colle en bâton. Consigne intégrale : « En arts plastiques, colorie le cercle avec le crayon bleu, puis colle l’étiquette CERCLE au-dessus de la planche. »",
+        "reponse_attendue": "Deux traces : (1) cercle ○ colorié en bleu (carré □ inchangé), (2) étiquette CERCLE **fixée au-dessus** de la planche avec la colle en bâton. Discipline arts plastiques. Justification observable : « colorie → crayon bleu », « colle → colle en bâton », sans récitation obligatoire.",
+        "criteres": [
+          "D1 : accomplit les deux actions colorier puis coller correctement",
+          "D2 : choisit cercle (pas carré), étiquette CERCLE et outils bleu + colle (pas crayon rouge)",
+          "D3 : reconnaît le domaine arts plastiques comme contexte",
+          "D4 : réalisation indépendante et lien mot→action/outil dans une situation différente de q-011"
+        ],
+        "feedback": "Corriger selon D1–D4 sans score d’esthétique du coloriage. Si le carré est colorié : vérifier le mot « cercle » avec une nouvelle planche; aucun indice pendant cette preuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Preuve autonome B — affiche d’arts plastiques",
+        "modalite_observation": "Lire mot pour mot si requis; accepter geste, pointage avec trace simulée, oral ou écrit; aucune traduction du verbe cible ni mime pendant la tâche.",
+        "variation_autorisee": "Présentation agrandie, oralisation verbatim, matériel manipulable ou cartes équivalentes; ne pas substituer librement le lexique, les cibles ou le corrigé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

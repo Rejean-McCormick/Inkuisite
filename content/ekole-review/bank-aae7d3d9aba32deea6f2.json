@@ -1,0 +1,798 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-fr-003-import",
+  "title": "Import à qualifier · qc-pri-fr-003",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-fr-003",
+    "family_id": "qc-pri-fr-003-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-fr-003-q-001",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 2 mots sur diagnostic: deux mots isolés. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "lame | chou",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si « chou » est prononcé /ku/, rappeler après l’essai que ch forme le groupe /ʃ/; faire réessayer ultérieurement avec un autre mot."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-001",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "Diagnostic: deux mots isolés",
+        "consigne": "Voici 2 mots sur diagnostic: deux mots isolés. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "lame | chou",
+        "reponse_attendue": "lame /lam/; chou /ʃu/. Expliquer pour chou: ch=/ʃ/ et ou=/u/, puis fusion /ʃu/.",
+        "criteres": [
+          "Prononciations contrôlées pour les 2 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si « chou » est prononcé /ku/, rappeler après l’essai que ch forme le groupe /ʃ/; faire réessayer ultérieurement avec un autre mot.",
+        "difficulte": "initial",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-002",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 2 mots sur diagnostic: graphème et finale. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "tapis | roue",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le s final de tapis est prononcé, expliquer après coup que cette lettre ne se prononce pas dans ce mot; proposer un mot différent."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-002",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "Diagnostic: graphème et finale",
+        "consigne": "Voici 2 mots sur diagnostic: graphème et finale. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "tapis | roue",
+        "reponse_attendue": "tapis /tapi/ (s final muet); roue /ʁu/ (ou=/u/, e final non prononcé). Expliquer une de ces deux correspondances.",
+        "criteres": [
+          "Prononciations contrôlées pour les 2 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si le s final de tapis est prononcé, expliquer après coup que cette lettre ne se prononce pas dans ce mot; proposer un mot différent.",
+        "difficulte": "initial",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-003",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+      "stimulus": "rame | poche",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève dit /pɔk/, regrouper ch après l’essai; distinguer aide guidée et preuve autonome."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-003",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "G-1 avec lettres groupées et 1er son",
+        "consigne": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+        "stimulus": "rame | poche",
+        "reponse_attendue": "rame /ʁam/; poche /pɔʃ/. Expliquer que ch de poche donne /ʃ/ et que le e final ne s’entend pas.",
+        "criteres": [
+          "Prononciations contrôlées pour les 2 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si l’élève dit /pɔk/, regrouper ch après l’essai; distinguer aide guidée et preuve autonome.",
+        "difficulte": "initial",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-004",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+      "stimulus": "bouche | chute",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si ou et u sont confondus, afficher les graphèmes et les contraster, puis tester un mot non répété."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-004",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "G-2 avec indice stratégique uniquement",
+        "consigne": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+        "stimulus": "bouche | chute",
+        "reponse_attendue": "bouche /buʃ/ (ou=/u/, ch=/ʃ/); chute /ʃyt/ (ch=/ʃ/, u=/y/, e final muet).",
+        "criteres": [
+          "Prononciations contrôlées pour les 2 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si ou et u sont confondus, afficher les graphèmes et les contraster, puis tester un mot non répété.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-005",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+      "stimulus": "coude | savon",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si savon devient /savɔn/, expliquer le groupe on après la tentative, puis vérifier sur un autre mot."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-005",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "G-3 premier essai sans aide",
+        "consigne": "Lis ces 2 mots à voix haute et explique les sons assemblés pour au moins un mot. L'adulte applique l'indice dégressif prévu dans 04_PRATIQUE_ACCOMPAGNEE.md; noter cet indice.",
+        "stimulus": "coude | savon",
+        "reponse_attendue": "coude /kud/ (ou=/u/, e final muet); savon /savɔ̃/ (on=/ɔ̃/).",
+        "criteres": [
+          "Prononciations contrôlées pour les 2 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si savon devient /savɔn/, expliquer le groupe on après la tentative, puis vérifier sur un autre mot.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-006",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 3 mots sur a-1 première série autonome. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "cabane | salade | navire",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si un e final est ajouté, montrer après l’essai le contraste entre forme écrite et prononcée, puis fournir une série nouvelle."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-006",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "A-1 première série autonome",
+        "consigne": "Voici 3 mots sur a-1 première série autonome. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "cabane | salade | navire",
+        "reponse_attendue": "cabane /kaban/; salade /salad/; navire /naviʁ/. Expliquer les graphèmes d’au moins un mot, dont le e final non prononcé.",
+        "criteres": [
+          "Prononciations contrôlées pour les 3 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si un e final est ajouté, montrer après l’essai le contraste entre forme écrite et prononcée, puis fournir une série nouvelle.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-007",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 3 mots sur a-2 série autonome ch / ou. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "loupe | vache | touche",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si touche est lu /toʃ/, revenir à ou=/u/ en remédiation; ne pas comptabiliser la lecture corrigée avec indice."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-007",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "A-2 série autonome ch / ou",
+        "consigne": "Voici 3 mots sur a-2 série autonome ch / ou. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "loupe | vache | touche",
+        "reponse_attendue": "loupe /lup/; vache /vaʃ/; touche /tuʃ/. Expliquer ou de touche=/u/ et ch=/ʃ/.",
+        "criteres": [
+          "Prononciations contrôlées pour les 3 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si touche est lu /toʃ/, revenir à ou=/u/ en remédiation; ne pas comptabiliser la lecture corrigée avec indice.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-008",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 3 mots sur a-3 série nasales et finales. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "tente | ronde | pont",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si pont se termine par /t/, comparer après la tâche avec tente où le t est prononcé; nouvelle tentative sur un autre mot."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-008",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "A-3 série nasales et finales",
+        "consigne": "Voici 3 mots sur a-3 série nasales et finales. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "tente | ronde | pont",
+        "reponse_attendue": "tente /tɑ̃t/ (en=/ɑ̃/); ronde /ʁɔ̃d/ (on=/ɔ̃/); pont /pɔ̃/ (on=/ɔ̃/ et t final muet).",
+        "criteres": [
+          "Prononciations contrôlées pour les 3 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si pont se termine par /t/, comparer après la tâche avec tente où le t est prononcé; nouvelle tentative sur un autre mot.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-009",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 4 mots sur m-a: cartes de mots pour bâtir un récit. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "pilote | carafe | tomate | pirate",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si un mot est deviné d’après un dessin, masquer ce dernier; la reprise assistée ne compte pas comme preuve M-A. Consigner la difficulté et remédier sur nouveau corpus."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-009",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "scenario_controle",
+        "contexte": "M-A: cartes de mots pour bâtir un récit",
+        "consigne": "Voici 4 mots sur m-a: cartes de mots pour bâtir un récit. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "pilote | carafe | tomate | pirate",
+        "reponse_attendue": "pilote /pilɔt/; carafe /kaʁaf/; tomate /tɔmat/; pirate /piʁat/. Au moins 3/4 lectures valides et justification explicite d’un mot (graphème(s), sons, assemblage), sans indice.",
+        "criteres": [
+          "Prononciations contrôlées pour les 4 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome.",
+          "M-A : ≥ 3/4 mots valides, justification recevable et aucune aide; la nouveauté des 4 mots doit être documentée.",
+          "La maîtrise finale requiert aussi l’autre manifestation de contexte distinct, sans erreur graphémique systématique non résolue."
+        ],
+        "feedback": "Si un mot est deviné d’après un dessin, masquer ce dernier; la reprise assistée ne compte pas comme preuve M-A. Consigner la difficulté et remédier sur nouveau corpus.",
+        "difficulte": "transfert",
+        "limites_variation": "Seul le cadre matériel non révélateur peut varier (papier/écran); graphies, quatre mots, ordre et réponses fixés; autre corpus = nouvel item avec révision humaine.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "manifestation_maitrise": "M-A"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-010",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 4 mots sur m-b: étiquettes d’une exposition scolaire. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "tulipe | cabine | marmite | domino",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’enfant associe une étiquette à un objet sans lire, retirer l’objet; ne retenir que les graphèmes effectivement lus et préparer une nouvelle liste si nécessaire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-010",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "scenario_controle",
+        "contexte": "M-B: étiquettes d’une exposition scolaire",
+        "consigne": "Voici 4 mots sur m-b: étiquettes d’une exposition scolaire. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "tulipe | cabine | marmite | domino",
+        "reponse_attendue": "tulipe /tylip/; cabine /kabin/; marmite /maʁmit/; domino /dɔmino/. Au moins 3/4 lectures valides et justification explicite (graphème(s), sons, assemblage), sans indice.",
+        "criteres": [
+          "Prononciations contrôlées pour les 4 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome.",
+          "M-B : ≥ 3/4 mots valides, justification recevable et aucune aide; la nouveauté des 4 mots doit être documentée.",
+          "La maîtrise finale requiert aussi l’autre manifestation de contexte distinct, sans erreur graphémique systématique non résolue."
+        ],
+        "feedback": "Si l’enfant associe une étiquette à un objet sans lire, retirer l’objet; ne retenir que les graphèmes effectivement lus et préparer une nouvelle liste si nécessaire.",
+        "difficulte": "transfert",
+        "limites_variation": "Seul le cadre matériel non révélateur peut varier (papier/écran); graphies, quatre mots, ordre et réponses fixés; autre corpus = nouvel item avec révision humaine.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "manifestation_maitrise": "M-B"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-011",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 4 mots sur t-1: inventaire pour atelier de sciences. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "tube | cuve | pile | bocal",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si cuve est lu /syv/, revoir c devant u → /k/ dans le mot et transférer à un mot différent."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-011",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "scenario_controle",
+        "contexte": "T-1: inventaire pour atelier de sciences",
+        "consigne": "Voici 4 mots sur t-1: inventaire pour atelier de sciences. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "tube | cuve | pile | bocal",
+        "reponse_attendue": "tube /tyb/; cuve /kyv/; pile /pil/; bocal /bɔkal/ (prononciation régionale /bokal/ à apprécier par relecteur). Expliquer un mot par segmentation et fusion.",
+        "criteres": [
+          "Prononciations contrôlées pour les 4 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si cuve est lu /syv/, revoir c devant u → /k/ dans le mot et transférer à un mot différent.",
+        "difficulte": "transfert",
+        "limites_variation": "Seul le cadre matériel non révélateur peut varier (papier/écran); graphies, quatre mots, ordre et réponses fixés; autre corpus = nouvel item avec révision humaine.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-012",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 4 mots sur t-2: liste de bricolage. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "vis | colle | ruban | lime",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si ruban est prononcé avec /n/ final, rappeler après l’essai le graphème an puis retester dans un nouveau mot."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-012",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "scenario_controle",
+        "contexte": "T-2: liste de bricolage",
+        "consigne": "Voici 4 mots sur t-2: liste de bricolage. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "vis | colle | ruban | lime",
+        "reponse_attendue": "vis /vis/; colle /kɔl/; ruban /ʁybɑ̃/ (an=/ɑ̃/); lime /lim/. Expliquer sur ruban ou un autre mot comment les sons sont fusionnés.",
+        "criteres": [
+          "Prononciations contrôlées pour les 4 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si ruban est prononcé avec /n/ final, rappeler après l’essai le graphème an puis retester dans un nouveau mot.",
+        "difficulte": "transfert",
+        "limites_variation": "Seul le cadre matériel non révélateur peut varier (papier/écran); graphies, quatre mots, ordre et réponses fixés; autre corpus = nouvel item avec révision humaine.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-003-q-013",
+      "course_ref": "qc-pri-fr-003",
+      "objective_ref": "qc-pri-fr-003/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Voici 3 mots sur a-4 série autonome additionnelle. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+      "stimulus": "minute | rapide | parade",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si minute est lu avec /u/ pour la lettre u, contraster u /y/ et ou /u/ après la tentative."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-003/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eda13ba1ef8f4a4f51e284ef811394f0153e6cd9b64d1f27f44b7e9d2fe53934",
+          "locator": "/items/12"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-003-q-013",
+        "family_id": "qc-pri-fr-003-ev-01",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "contexte": "A-4 série autonome additionnelle",
+        "consigne": "Voici 3 mots sur a-4 série autonome additionnelle. Lis-les chacun à voix haute, sans aide. Ensuite, choisis un mot et explique quelles lettres ou groupes de lettres tu as lus, quels sons ils donnent et comment tu les as assemblés.",
+        "stimulus": "minute | rapide | parade",
+        "reponse_attendue": "minute /minyt/; rapide /ʁapid/; parade /paʁad/. Expliquer l’assemblage d’un mot, sans prononcer le e final comme une syllabe.",
+        "criteres": [
+          "Prononciations contrôlées pour les 3 mots imprimés; noter chaque réalisation et les autocorrections spontanées avant feedback.",
+          "Justification vérifiable pour au moins un mot : graphème(s) identifié(s) et son(s) correspondant(s), puis fusion; ne pas noter l’API chez l’enfant.",
+          "Accepter les réalisations du français québécois qui préservent les contrastes en jeu; le correcteur humain tranche les variantes.",
+          "Noter le degré d’aide; toute aide sur un son ou une réponse exclut cette tentative comme preuve autonome."
+        ],
+        "feedback": "Si minute est lu avec /u/ pour la lettre u, contraster u /y/ et ou /u/ après la tentative.",
+        "difficulte": "intermediaire",
+        "limites_variation": "Aucune substitution lexicale ni génération automatique; taille/contraste/espacement de la carte modifiables seulement.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

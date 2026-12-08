@@ -1,0 +1,628 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-da-008-import",
+  "title": "Import à qualifier · qc-pri-da-008",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-da-008",
+    "family_id": "qc-pri-da-008-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-da-008-q-001",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Relève deux mouvements ou moments distincts, avec leur numéro de temps; dis si « la personne est contente » est un fait du stimulus.",
+      "stimulus": "T1 une main trace une ligne horizontale; T2 elle trace un arc; T3 elle marque une pause; T4 elle revient au centre.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse cite une émotion, distinguer le mouvement écrit de son interprétation; si le temps manque, pointer la case numérotée puis reprendre sur une autre carte."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Relève deux mouvements ou moments distincts, avec leur numéro de temps; dis si « la personne est contente » est un fait du stimulus.",
+        "stimulus": "T1 une main trace une ligne horizontale; T2 elle trace un arc; T3 elle marque une pause; T4 elle revient au centre.",
+        "reponse_attendue": "Réponses précises : T1 = ligne horizontale; T2 = arc; T3 = pause; T4 = retour au centre. Deux de ces faits suffisent; « contente » est invérifiable dans la partition.",
+        "criteres": [
+          "Deux faits sont exacts et localisés par leur temps.",
+          "Une qualité de trajet ou une pause est décrite sans jugement de corps.",
+          "Une émotion prêtée à l’interprète est rejetée comme fait non établi."
+        ],
+        "feedback": "Si la réponse cite une émotion, distinguer le mouvement écrit de son interprétation; si le temps manque, pointer la case numérotée puis reprendre sur une autre carte.",
+        "difficulte": "initial",
+        "representation": "partition écrite/écoutée à quatre temps et réponse accessible ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Agrandi, oral sans ajout, cartes temporelles; choisir librement deux faits parmi les quatre.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-002",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare les trajectoires à T1. Indique également une ressemblance sur le temps.",
+      "stimulus": "A : T1 bras vers la droite en ligne; T2 maintien; T3 arrêt. B : T1 bras vers le haut en courbe; T2 maintien; T3 arrêt.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu ne parles que de A, repère ce qui est décrit pour B au même temps. Si tu mélanges arc et durée, sépare les deux critères."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare les trajectoires à T1. Indique également une ressemblance sur le temps.",
+        "stimulus": "A : T1 bras vers la droite en ligne; T2 maintien; T3 arrêt. B : T1 bras vers le haut en courbe; T2 maintien; T3 arrêt.",
+        "reponse_attendue": "Trajectoire : A rectiligne vers la droite à T1, B courbe vers le haut à T1, donc contraste. Temporalité : A et B maintiennent à T2 et s’arrêtent à T3, donc ressemblance.",
+        "criteres": [
+          "Le critère trajectoire est commun aux deux propositions.",
+          "Un indice précis de A et un de B soutiennent la différence.",
+          "La ressemblance temporelle est fondée sur T2 ou T3."
+        ],
+        "feedback": "Si tu ne parles que de A, repère ce qui est décrit pour B au même temps. Si tu mélanges arc et durée, sépare les deux critères.",
+        "difficulte": "initial",
+        "representation": "deux partitions fixes avec commentaire oral/écrit ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Taille des cartes et communication adaptées; faits de A/B verrouillés.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-003",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Distingue deux faits visibles d’une hypothèse sur leur effet; compare le maintien et la répétition.",
+      "stimulus": "A : T1 ouverture de la main; T2–T3 maintien; T4 fermeture. B : T1 ouverture; T2 fermeture; T3 ouverture; T4 fermeture.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Remplace « la personne ressent… » par « ce maintien peut donner une impression de… » et montre les temps qui soutiennent l’idée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Distingue deux faits visibles d’une hypothèse sur leur effet; compare le maintien et la répétition.",
+        "stimulus": "A : T1 ouverture de la main; T2–T3 maintien; T4 fermeture. B : T1 ouverture; T2 fermeture; T3 ouverture; T4 fermeture.",
+        "reponse_attendue": "Observation : A garde la main ouverte aux T2–T3, B la ferme à T2 puis la rouvre à T3. A ouvre une fois; B deux fois. Hypothèse recevable : le maintien de A peut évoquer une attente; « A est triste » n’est pas vérifié.",
+        "criteres": [
+          "Maintien comparé avec faits de A et B.",
+          "Répétition comparée avec nombre d’ouvertures correct.",
+          "L’effet formulé reste une possibilité, distincte des gestes."
+        ],
+        "feedback": "Remplace « la personne ressent… » par « ce maintien peut donner une impression de… » et montre les temps qui soutiennent l’idée.",
+        "difficulte": "initial",
+        "representation": "tableau fait / interprétation de deux mini-partitions ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Les interprétations peuvent varier si elles sont prudentes et soutenues; les nombres de gestes sont fixes.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-004",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Propose une comparaison fondée sur « simultanéité ». Explique pourquoi « B est moins habile » n’est pas un argument vérifiable.",
+      "stimulus": "A : deux interprètes lèvent la main ensemble à T1, l’abaissent à T2. B : la première lève à T1, la deuxième lève à T2.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ton contraste est justifié par le décalage des temps; ne remplace pas la description par une évaluation des interprètes."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Propose une comparaison fondée sur « simultanéité ». Explique pourquoi « B est moins habile » n’est pas un argument vérifiable.",
+        "stimulus": "A : deux interprètes lèvent la main ensemble à T1, l’abaissent à T2. B : la première lève à T1, la deuxième lève à T2.",
+        "reponse_attendue": "A : deux personnes bougent ensemble à T1; B : elles bougent à T1 puis T2. Conclusion : A est simultané, B en alternance. La compétence motrice personnelle n’est pas documentée, donc « moins habile » est infondé.",
+        "criteres": [
+          "Un critère identique, simultanéité, guide la comparaison.",
+          "Les deux temps et les deux propositions sont correctement cités.",
+          "Le jugement sur le corps/la capacité est écarté faute de preuve."
+        ],
+        "feedback": "Ton contraste est justifié par le décalage des temps; ne remplace pas la description par une évaluation des interprètes.",
+        "difficulte": "intermediaire",
+        "representation": "scénario fixe duo simultané/alterné ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Réponse orale, écrite ou communication assistée; pas de vision d’un mouvement réel nécessaire.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-005",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Choisis les critères trajectoire et pauses; soutiens deux comparaisons avec quatre faits localisés.",
+      "stimulus": "A : T1 la main suit une diagonale, T2 pause, T3 suit une diagonale inverse, T4 arrêt. B : T1 suit une ligne horizontale, T2 suit une autre ligne horizontale, T3 pause, T4 arrêt.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Tes deux critères sont bons. Pour le deuxième, cite aussi le moment du maintien chez B et non son trajet."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Choisis les critères trajectoire et pauses; soutiens deux comparaisons avec quatre faits localisés.",
+        "stimulus": "A : T1 la main suit une diagonale, T2 pause, T3 suit une diagonale inverse, T4 arrêt. B : T1 suit une ligne horizontale, T2 suit une autre ligne horizontale, T3 pause, T4 arrêt.",
+        "reponse_attendue": "Trajectoire : A utilise deux diagonales aux T1 et T3, B deux lignes horizontales aux T1 et T2. Pause intermédiaire : A pause T2, B pause T3. Les deux ont l’arrêt final T4. Une comparaison correcte peut insister sur la différence des pauses.",
+        "criteres": [
+          "Trajectoire et pause sont nommées séparément.",
+          "Chaque critère mobilise au moins un fait A et un fait B.",
+          "Les constats correspondent aux temps indiqués sans invention."
+        ],
+        "feedback": "Tes deux critères sont bons. Pour le deuxième, cite aussi le moment du maintien chez B et non son trajet.",
+        "difficulte": "intermediaire",
+        "representation": "partition double, tableau de quatre faits ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Pictogrammes droite/diagonale possibles; aucun changement de contenu temporel.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-006",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Présente un point commun sur la relation à T4 et un contraste sur les temps T1–T2. Identifie un effet possible, sans le traiter comme certain.",
+      "stimulus": "A : T1 et T2 les bras tournent dans le même sens; T3 les deux interprètes s’arrêtent; T4 ils repartent ensemble. B : T1 un bras se lève, T2 l’autre bras lui répond, T3 pause de l’ensemble, T4 les deux bougent ensemble.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une bonne impression artistique est défendable quand tu nommes le détail visible qui la soutient; le temps 4 est identique dans les deux."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Présente un point commun sur la relation à T4 et un contraste sur les temps T1–T2. Identifie un effet possible, sans le traiter comme certain.",
+        "stimulus": "A : T1 et T2 les bras tournent dans le même sens; T3 les deux interprètes s’arrêtent; T4 ils repartent ensemble. B : T1 un bras se lève, T2 l’autre bras lui répond, T3 pause de l’ensemble, T4 les deux bougent ensemble.",
+        "reponse_attendue": "Point commun : les actions des deux propositions sont simultanées à T4. Différence : A organise T1–T2 dans un même sens/ensemble, B place deux réponses successives T1 puis T2. Effet possible : B peut évoquer un dialogue par l’alternance; interprétation non démontrable comme intention réelle.",
+        "criteres": [
+          "Une ressemblance factuelle est associée à T4 dans A et B.",
+          "Une différence temporelle est liée aux temps T1–T2 des deux.",
+          "L’effet possible est relié à l’alternance et n’est pas un diagnostic psychologique."
+        ],
+        "feedback": "Une bonne impression artistique est défendable quand tu nommes le détail visible qui la soutient; le temps 4 est identique dans les deux.",
+        "difficulte": "intermediaire",
+        "representation": "duo de mouvements et argument oral/écrit ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Modes de réponse libres; plusieurs effets recevables si explicitement qualifiés et justifiés.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-007",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Produis un argument comparatif complet sur « organisation du duo », puis un second sur « trajets ». Choisis une impression possible mais non obligatoire.",
+      "stimulus": "A : deux personnes avancent sur des lignes parallèles simultanément de T1 à T2, puis restent immobiles T3 et T4. B : une personne avance diagonalement à T1, l’autre à T3; chacune s’arrête après son déplacement.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu observes un trajet chez A et un temps chez B, sépare les catégories : trajet face à trajet, puis relation face à relation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Produis un argument comparatif complet sur « organisation du duo », puis un second sur « trajets ». Choisis une impression possible mais non obligatoire.",
+        "stimulus": "A : deux personnes avancent sur des lignes parallèles simultanément de T1 à T2, puis restent immobiles T3 et T4. B : une personne avance diagonalement à T1, l’autre à T3; chacune s’arrête après son déplacement.",
+        "reponse_attendue": "Organisation : A avance ensemble sur T1–T2, B en alternance à T1 puis T3. Trajet : A est parallèle et rectiligne, B décrit deux diagonales. Il est permis d’inférer que l’alternance peut évoquer une réponse, sans prétendre lire l’intention.",
+        "criteres": [
+          "Les deux critères nommés sont applicables aux deux propositions.",
+          "Au moins quatre observations vérifiables sont comparées.",
+          "Les conclusions suivent les preuves sans jugement morphologique."
+        ],
+        "feedback": "Si tu observes un trajet chez A et un temps chez B, sépare les catégories : trajet face à trajet, puis relation face à relation.",
+        "difficulte": "intermediaire",
+        "representation": "partition spatiale de duo à deux critères ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Conserver les relations temporelles; support matériel de deux colonnes non directif permis.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-008",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Présente deux contrastes entre A et B, nomme pour chacun son critère et une preuve de chaque côté, puis précise ce qui est certain et ce qui relève de ton interprétation.",
+      "stimulus": "A : T1 mouvement horizontal; T2 pause; T3 mouvement horizontal inverse; T4 pause. B : T1 mouvement en arc; T2 arc inverse; T3 et T4 immobilité.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ta comparaison devient vérifiable si chaque effet est relié à un arrêt ou à un geste décrit; évite les mots « mieux » ou « moins doué »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Présente deux contrastes entre A et B, nomme pour chacun son critère et une preuve de chaque côté, puis précise ce qui est certain et ce qui relève de ton interprétation.",
+        "stimulus": "A : T1 mouvement horizontal; T2 pause; T3 mouvement horizontal inverse; T4 pause. B : T1 mouvement en arc; T2 arc inverse; T3 et T4 immobilité.",
+        "reponse_attendue": "Trajet : A a une ligne horizontale T1 et T3, B un arc T1 et T2. Organisation des pauses : A s’arrête à T2 et T4, B maintient aux T3–T4. Observation établie = temps/trajectoire; effet possible : les pauses finales de B peuvent évoquer une suspension, sans certitude.",
+        "criteres": [
+          "Deux critères explicites et communs sont mobilisés.",
+          "Quatre faits A/B localisés soutiennent les différences.",
+          "Les constats et l’éventuel effet restent séparés et sans dévalorisation corporelle."
+        ],
+        "feedback": "Ta comparaison devient vérifiable si chaque effet est relié à un arrêt ou à un geste décrit; évite les mots « mieux » ou « moins doué ».",
+        "difficulte": "transfert",
+        "representation": "transfert à une paire nouvelle de partitions ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Variations seulement d’accès et de formulation d’effets non obligatoires.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-009",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Épreuve autonome A : présente une comparaison de « Le trait » et « La vague ». Choisis et nomme DEUX critères communs (p. ex. trajectoire et moments d’immobilité). Pour chaque critère, cite un fait localisé de A et un de B, puis conclus. Distingue enfin un effet possible des faits observés. Réponds oralement, par écrit ou avec ton outil de communication, sans aide sur le contenu.",
+      "stimulus": "PREUVE A — « Cour d’échos ». PROPOSITION A « Le trait » (6 temps) : T1–T2 une main glisse horizontalement vers la droite; T3–T4 elle reste immobile; T5–T6 elle glisse horizontalement vers la gauche. PROPOSITION B « La vague » (6 temps) : T1–T2 une main trace un arc vers le haut; T3–T4 elle change son orientation sans arrêt complet; T5–T6 elle reste immobile. Ce sont deux partitions fictives originales, non des vidéos.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le deuxième critère porte seulement sur A, reprendre en entraînement le tableau A/B et passer à une paire nouvelle; si la pause est mal située, identifier T3–T4 pour A et T5–T6 pour B après l’épreuve. Ne pas corriger l’élève en direct pendant l’épreuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Épreuve autonome A : présente une comparaison de « Le trait » et « La vague ». Choisis et nomme DEUX critères communs (p. ex. trajectoire et moments d’immobilité). Pour chaque critère, cite un fait localisé de A et un de B, puis conclus. Distingue enfin un effet possible des faits observés. Réponds oralement, par écrit ou avec ton outil de communication, sans aide sur le contenu.",
+        "stimulus": "PREUVE A — « Cour d’échos ». PROPOSITION A « Le trait » (6 temps) : T1–T2 une main glisse horizontalement vers la droite; T3–T4 elle reste immobile; T5–T6 elle glisse horizontalement vers la gauche. PROPOSITION B « La vague » (6 temps) : T1–T2 une main trace un arc vers le haut; T3–T4 elle change son orientation sans arrêt complet; T5–T6 elle reste immobile. Ce sont deux partitions fictives originales, non des vidéos.",
+        "reponse_attendue": "Critère trajectoire : A glisse en lignes horizontales aux T1–T2 et T5–T6; B trace un arc T1–T2 et change l’orientation T3–T4. Critère temps d’immobilité : A maintient aux T3–T4, B aux T5–T6. Argument : mêmes critères, contrastes vérifiables à ces temps. Exemple d’effet admissible : « Le maintien final de B peut évoquer une suspension, car il occupe T5–T6 »; aucune attribution certaine aux sentiments des personnes. D’autres formulations exactes sont recevables.",
+        "criteres": [
+          "R1 Deux critères explicites et applicables à A et B, au moins trajectoire et temporalité ou deux critères aussi observables.",
+          "R2 Pour chacun, un fait localisé de A et un de B, soit au moins quatre indices exacts.",
+          "R3 Deux constats comparatifs logiques découlent des faits, avec mots de mouvement compréhensibles.",
+          "R4 L’effet proposé est au conditionnel et ancré dans un fait; aucun jugement du goût ou du corps.",
+          "R5 Comparaison présentée sans indices directifs pendant l’essai, avec adaptations d’accès non directives."
+        ],
+        "feedback": "Si le deuxième critère porte seulement sur A, reprendre en entraînement le tableau A/B et passer à une paire nouvelle; si la pause est mal située, identifier T3–T4 pour A et T5–T6 pour B après l’épreuve. Ne pas corriger l’élève en direct pendant l’épreuve.",
+        "difficulte": "transfert",
+        "representation": "épreuve A, comparaison individuelle d’une trajectoire et d’une temporalité en partitions de 6 temps ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Modes de réception et d’expression accessibles, lecture littérale répétable; faits des deux propositions, ordre des six temps et critères de base inchangés.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "A — contexte « cour d’échos », contraste de trajectoires et de pauses; indépendante de B"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-da-008-q-010",
+      "course_ref": "qc-pri-da-008",
+      "objective_ref": "qc-pri-da-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Épreuve autonome B, dans un nouveau contexte : compare « Le miroir » et « L’appel » selon DEUX critères explicites communs, notamment simultanéité et organisation des rôles. Présente au moins un fait localisé de chacune pour chaque critère, deux conclusions et une interprétation possible distincte des faits. Réalise cette comparaison sans reprendre celle de la cour d’échos.",
+      "stimulus": "PREUVE B — « Conversation des silhouettes ». PROPOSITION A « Le miroir » (6 temps) : T1–T2 deux interprètes lèvent les mains simultanément en miroir; T3–T4 ils abaissent les mains simultanément; T5–T6 ils gardent la position. PROPOSITION B « L’appel » (6 temps) : T1–T2 le premier interprète lève une main; T3–T4 le deuxième lève une main en réponse tandis que le premier reste immobile; T5–T6 les deux gardent la position. Propositions fictives originales, aucun enregistrement nécessaire.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève confond l’organisation en miroir et les réponses alternées, reprendre l’analyse des gestes « ensemble / à tour de rôle » sur une autre paire après la passation; une moyenne élevée sur A ne compense pas l’absence de B."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-da-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b7e0ae9f9a7d79c54496b372664530602229e4333175414173735971464a9fad",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-da-008-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-da-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Épreuve autonome B, dans un nouveau contexte : compare « Le miroir » et « L’appel » selon DEUX critères explicites communs, notamment simultanéité et organisation des rôles. Présente au moins un fait localisé de chacune pour chaque critère, deux conclusions et une interprétation possible distincte des faits. Réalise cette comparaison sans reprendre celle de la cour d’échos.",
+        "stimulus": "PREUVE B — « Conversation des silhouettes ». PROPOSITION A « Le miroir » (6 temps) : T1–T2 deux interprètes lèvent les mains simultanément en miroir; T3–T4 ils abaissent les mains simultanément; T5–T6 ils gardent la position. PROPOSITION B « L’appel » (6 temps) : T1–T2 le premier interprète lève une main; T3–T4 le deuxième lève une main en réponse tandis que le premier reste immobile; T5–T6 les deux gardent la position. Propositions fictives originales, aucun enregistrement nécessaire.",
+        "reponse_attendue": "Simultanéité : A a deux gestes simultanés aux T1–T2 et T3–T4; B répartit les levées entre T1–T2 (premier) et T3–T4 (deuxième). Relation : A a des gestes en miroir coordonnés; B organise une réponse différée d’une personne à l’autre. Ressemblance possible : A et B maintiennent aux T5–T6. Effet défendable : « B peut évoquer une conversation, car les deux personnes prennent la parole gestuelle à des moments différents. » Aucun état interne ou niveau de talent supposé.",
+        "criteres": [
+          "R1 Deux critères communs explicités, portant sur le rythme relationnel et/ou l’organisation des rôles.",
+          "R2 Pour chacun, au moins un fait précisément situé en A et en B, soit quatre indices exacts.",
+          "R3 Deux comparaisons démontrées par les mouvements décrits, sans substitution du corrigé de l’épreuve A.",
+          "R4 Interprétation formulée comme effet possible, ancrée dans la répartition temporelle observée; aucun jugement sur les interprètes.",
+          "R5 Présentation autonome et respectueuse, avec seuls moyens d’accès non directifs autorisés."
+        ],
+        "feedback": "Si l’élève confond l’organisation en miroir et les réponses alternées, reprendre l’analyse des gestes « ensemble / à tour de rôle » sur une autre paire après la passation; une moyenne élevée sur A ne compense pas l’absence de B.",
+        "difficulte": "transfert",
+        "representation": "épreuve B, comparaison d’un duo organisé en miroir et d’une réponse différée ; restitution de comparaison par parole, texte ou outil de communication assistée",
+        "variations_permises": "Textes agrandis, lus ou en pictogrammes exacts; temps de réponse flexible; relations et chronologie verrouillées.",
+        "limites_variation": "Aucune variation des faits ni de la chronologie interne au stimulus; le scribe, la lecture orale, les repères temporels et la modalité de réponse ne soufflent pas le critère ou le raisonnement.",
+        "securite_accessibilite": "Comparaison cognitive en texte/oral/pictogrammes; aucune imitation corporelle ni vidéo requise; sans contact, commentaire sur la morphologie ni divulgation personnelle.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "B — contexte « conversation des silhouettes », temporalité relationnelle; autre famille de contraste que l’épreuve A"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

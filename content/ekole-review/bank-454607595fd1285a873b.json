@@ -1,0 +1,643 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-als-010-import",
+  "title": "Import à qualifier · qc-pri-als-010",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-als-010",
+    "family_id": "qc-pri-als-010-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-als-010-q-001",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écris une phrase complète en anglais pour dire que le sac est rouge.",
+      "stimulus": "Donnée : un sac rouge. Image décrite : red bag. Pas de phrases modèles présentées.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse ne contient que A red bag, insérer is pour communiquer une idée entière; refaire avec blue box."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Écris une phrase complète en anglais pour dire que le sac est rouge.",
+        "stimulus": "Donnée : un sac rouge. Image décrite : red bag. Pas de phrases modèles présentées.",
+        "reponse_attendue": "Exemple correct : The bag is red. Variante : My bag is red. (phrase complète avec sujet et verbe).",
+        "criteres": [
+          "Une phrase anglaise verbale complète et intelligible.",
+          "Sens correspond à la donnée red bag.",
+          "Pas de fragment isolé comme A red bag."
+        ],
+        "feedback": "Si la réponse ne contient que A red bag, insérer is pour communiquer une idée entière; refaire avec blue box.",
+        "difficulte": "initial",
+        "representation": "phrase isolée écrite ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Variation du déterminant ou du pronom possible; couleur rouge fixée.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-002",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écris deux phrases pour informer un camarade qu’un livre vert est sur la table.",
+      "stimulus": "Carte fictive : green book, on the table. Les deux informations doivent être transmises.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si under apparait, le lieu est faux; comparer les positions on et under puis écrire une autre note."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Écris deux phrases pour informer un camarade qu’un livre vert est sur la table.",
+        "stimulus": "Carte fictive : green book, on the table. Les deux informations doivent être transmises.",
+        "reponse_attendue": "Exemple : The book is green. It is on the table. Variante : There is a green book. It is on the table.",
+        "criteres": [
+          "Deux phrases complètes et pertinentes.",
+          "Couleur green et relation on the table exactes.",
+          "Référent it clairement identifiable."
+        ],
+        "feedback": "Si under apparait, le lieu est faux; comparer les positions on et under puis écrire une autre note.",
+        "difficulte": "initial",
+        "representation": "deux phrases liées ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Ordre des deux informations libre si sujet clair, lieux et couleur invariants.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-003",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rédige trois phrases courtes sur un oiseau imaginaire : couleur jaune, petite taille et capacité de voler.",
+      "stimulus": "Carte de fiction : bird, yellow, small, can fly. Aucun fait réel sur les oiseaux n’est à inférer.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’oiseau change de couleur d’une phrase à l’autre, garder une fiche de trois faits avant une nouvelle rédaction."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Rédige trois phrases courtes sur un oiseau imaginaire : couleur jaune, petite taille et capacité de voler.",
+        "stimulus": "Carte de fiction : bird, yellow, small, can fly. Aucun fait réel sur les oiseaux n’est à inférer.",
+        "reponse_attendue": "Exemple : This is a yellow bird. It is small. It can fly. Accepter trois phrases simples équivalentes.",
+        "criteres": [
+          "Trois phrases compréhensibles.",
+          "Yellow, small et can fly sont représentés.",
+          "Sujet bird stable par nom ou pronom clair."
+        ],
+        "feedback": "Si l’oiseau change de couleur d’une phrase à l’autre, garder une fiche de trois faits avant une nouvelle rédaction.",
+        "difficulte": "initial",
+        "representation": "description de trois phrases ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Vocabulaire synonyme intelligible permis; données verrouillées.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-004",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rédige quatre phrases en anglais pour annoncer une partie de dessin jeudi dans la classe à des camarades.",
+      "stimulus": "Données fictives : drawing time, Thursday, classroom, pencils provided; audience: classmates. Invitation exigée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si Friday remplace Thursday, restituer la donnée obligatoire; si aucune invitation, ajouter un impératif complet en conservant quatre phrases."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Rédige quatre phrases en anglais pour annoncer une partie de dessin jeudi dans la classe à des camarades.",
+        "stimulus": "Données fictives : drawing time, Thursday, classroom, pencils provided; audience: classmates. Invitation exigée.",
+        "reponse_attendue": "Exemple : We draw on Thursday. We meet in our classroom. The pencils are here. Come and draw with us! Quatre phrases, jour et lieu fidèles, invitation explicite.",
+        "criteres": [
+          "Exactement quatre phrases intelligibles.",
+          "Thursday et classroom présents sans contresens.",
+          "Un appel à participer est compréhensible.",
+          "Ordre cohérent et vocabulaire accessible."
+        ],
+        "feedback": "Si Friday remplace Thursday, restituer la donnée obligatoire; si aucune invitation, ajouter un impératif complet en conservant quatre phrases.",
+        "difficulte": "intermediaire",
+        "representation": "mini-invitation écrite ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Autres formulations et ordre cohérent admis, faits fixés.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-005",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Transforme les fragments suivants en un court message de quatre phrases correctes sur le même objet.",
+      "stimulus": "Fragments dans cet ordre : The blue kite / on the desk / two red stars / Please look. Les éléments décrivent tous un cerf-volant imaginaire.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la première ligne reste The blue kite, expliciter qu’un groupe nominal ne communique pas de phrase complète ici; ajouter un verbe."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Transforme les fragments suivants en un court message de quatre phrases correctes sur le même objet.",
+        "stimulus": "Fragments dans cet ordre : The blue kite / on the desk / two red stars / Please look. Les éléments décrivent tous un cerf-volant imaginaire.",
+        "reponse_attendue": "Exemple : This is a blue kite. It is on the desk. It has two red stars. Please look at it! La troisième phrase donne un prédicat au groupe nominal.",
+        "criteres": [
+          "Quatre unités verbales et une ponctuation finale par phrase.",
+          "Couleur, lieu et deux étoiles préservés.",
+          "It renvoie clairement au cerf-volant.",
+          "Message compréhensible pour un camarade."
+        ],
+        "feedback": "Si la première ligne reste The blue kite, expliciter qu’un groupe nominal ne communique pas de phrase complète ici; ajouter un verbe.",
+        "difficulte": "intermediaire",
+        "representation": "transformation fragments vers message ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Grammaire et ordre peuvent varier si toutes les données demeurent.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-006",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écris une note de quatre phrases pour aider un ami à retrouver une boîte verte de trois feutres sous une chaise de classe.",
+      "stimulus": "Données inventées : green box, three markers, under the chair; destinataire : friend. Une phrase de conseil peut clore le message.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le message situe la boîte on the chair, montrer la différence de sens des prépositions, puis essayer sur un nouvel objet."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Écris une note de quatre phrases pour aider un ami à retrouver une boîte verte de trois feutres sous une chaise de classe.",
+        "stimulus": "Données inventées : green box, three markers, under the chair; destinataire : friend. Une phrase de conseil peut clore le message.",
+        "reponse_attendue": "Exemple : I found a green box. It has three markers. It is under the chair. Please look under the chair. La dernière phrase répète le lieu comme consigne sans inventer de nouveau moment.",
+        "criteres": [
+          "Quatre phrases distinctes.",
+          "Boîte verte, trois feutres et under the chair exacts.",
+          "Message adapté à un ami et intelligible.",
+          "Aucun fait erroné contredisant le stimulus."
+        ],
+        "feedback": "Si le message situe la boîte on the chair, montrer la différence de sens des prépositions, puis essayer sur un nouvel objet.",
+        "difficulte": "intermediaire",
+        "representation": "note explicative de quatre phrases ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "La quatrième phrase peut donner une invitation ou une information neutre, sans prétendre des faits non fournis.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-007",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écris un message de quatre phrases pour présenter un personnage imaginaire nommé Pip à des camarades.",
+      "stimulus": "Fiction verrouillée : Pip est un petit robot de papier orange, avec une antenne, qui peut saluer avec un bras. Aucune information personnelle demandée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si the robot is blue apparait, revenir aux faits du stimulus; préserver le sujet d’une phrase à la suivante."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Écris un message de quatre phrases pour présenter un personnage imaginaire nommé Pip à des camarades.",
+        "stimulus": "Fiction verrouillée : Pip est un petit robot de papier orange, avec une antenne, qui peut saluer avec un bras. Aucune information personnelle demandée.",
+        "reponse_attendue": "Exemple : This is Pip. Pip is a small orange paper robot. It has one antenna. It can wave with one arm. Variantes sémantiquement fidèles admises.",
+        "criteres": [
+          "Quatre phrases verbales compréhensibles.",
+          "Personnage fictif et propriétés correctement exprimés.",
+          "Nom Pip et pronom it non ambigus.",
+          "Phrases organisées en courte description."
+        ],
+        "feedback": "Si the robot is blue apparait, revenir aux faits du stimulus; préserver le sujet d’une phrase à la suivante.",
+        "difficulte": "intermediaire",
+        "representation": "portrait fictif écrit ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Autres mots naturels permis, orange, antenne et wave restent exacts.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-008",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écris quatre phrases pour une fiche affichée à un musée de classe imaginaire.",
+      "stimulus": "Scène originale : paper moon, colour silver, on a square table, visitors on Tuesday; la fiche s’adresse aux visiteurs.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la date est oubliée, relire les quatre contraintes avant d’écrire une nouvelle fiche; si les phrases sont fragmentaires, réparer sujet-verbe."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Écris quatre phrases pour une fiche affichée à un musée de classe imaginaire.",
+        "stimulus": "Scène originale : paper moon, colour silver, on a square table, visitors on Tuesday; la fiche s’adresse aux visiteurs.",
+        "reponse_attendue": "Exemple : This is our silver paper moon. It is on a square table. You can see it on Tuesday. Welcome to our class museum! Quatre phrases destinées à des visiteurs.",
+        "criteres": [
+          "Quatre phrases intelligibles.",
+          "Silver, square table et Tuesday exacts.",
+          "But informatif et public visiteur respectés.",
+          "Enchaînement cohérent et texte de l’élève."
+        ],
+        "feedback": "Si la date est oubliée, relire les quatre contraintes avant d’écrire une nouvelle fiche; si les phrases sont fragmentaires, réparer sujet-verbe.",
+        "difficulte": "transfert",
+        "representation": "panneau de musée fictif ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "La phrase d’accueil et l’ordre sont libres sans changer les trois faits.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-009",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME A : écris pour tes camarades un message de QUATRE phrases en anglais invitant à la journée de jeux de mots de classe. Sans modèle ni phrase dictée, communique la date, le lieu, l’activité et une invitation. Relis toi-même le texte.",
+      "stimulus": "Contexte fixe : annonce scolaire fictive. Word game day is on Friday, in our classroom. Activity: word games. Audience: classmates. Aucun autre détail n’est nécessaire. Temps adapté et moyens de saisie non directifs disponibles; aucune phrase modèle.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si quatre fragments : travailler des phrases sujet/verbe; si un fait manque : plan de quatre informations puis nouvel essai; si l’invitation manque : travailler le destinataire et un impératif complet. Réévaluation ultérieure sur tâche distincte."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME A : écris pour tes camarades un message de QUATRE phrases en anglais invitant à la journée de jeux de mots de classe. Sans modèle ni phrase dictée, communique la date, le lieu, l’activité et une invitation. Relis toi-même le texte.",
+        "stimulus": "Contexte fixe : annonce scolaire fictive. Word game day is on Friday, in our classroom. Activity: word games. Audience: classmates. Aucun autre détail n’est nécessaire. Temps adapté et moyens de saisie non directifs disponibles; aucune phrase modèle.",
+        "reponse_attendue": "Exemple d’ancrage réservé au correcteur : We have a word game day on Friday. We meet in our classroom. We play word games. Please come and join us! Exactement quatre phrases complètes; d’autres formulations cohérentes sont acceptées. L’évaluateur vérifie les faits et le sens, pas une égalité mot à mot.",
+        "criteres": [
+          "M1 Exactement quatre phrases anglaises distinctes et suffisamment complètes pour exprimer une idée.",
+          "M2 Les informations Friday, classroom et word games sont transmises correctement à des camarades.",
+          "M3 L’invitation est claire et le lecteur peut comprendre l’action demandée.",
+          "M4 Les phrases s’enchainent autour du même événement et sont globalement intelligibles malgré de possibles erreurs mineures.",
+          "M5 Production sans modèle, sans dictée d’adulte ni aide au choix des mots et phrases pendant la tâche."
+        ],
+        "feedback": "Si quatre fragments : travailler des phrases sujet/verbe; si un fait manque : plan de quatre informations puis nouvel essai; si l’invitation manque : travailler le destinataire et un impératif complet. Réévaluation ultérieure sur tâche distincte.",
+        "difficulte": "transfert",
+        "representation": "message écrit d’invitation, destinataire camarades; observation du processus de rédaction ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Seules accommodations d’accès préétablies, durée, taille du texte et canal de saisie changent; thème et faits fixés. Pas de modèle pendant l’épreuve.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": {
+          "contexte": "A — invitation scolaire, jour des jeux de mots",
+          "independance": "aucun exemple ni aide de rédaction pendant l’essai",
+          "fonction_communicative": "inviter"
+        },
+        "exemple_exact_quatre_phrases": "We have a word game day on Friday. We meet in our classroom. We play word games. Please come and join us!"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-010-q-010",
+      "course_ref": "qc-pri-als-010",
+      "objective_ref": "qc-pri-als-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME B : écris une NOUVELLE note de QUATRE phrases en anglais à un camarade nommé Sam pour lui indiquer où trouver un livre, comment le reconnaitre et où le rapporter. N’utilise pas la phrase de l’invitation de A; aucun modèle ne sera montré.",
+      "stimulus": "Contexte fixe : bibliothèque de classe fictive. Destinataire Sam; livre avec une image de baleine sur la couverture; livre sur l’étagère BLEUE; après lecture, livre à rapporter à la table de lecture. Aucune information sur un vrai élève ni livre personnel.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si blue shelf est omis ou remplacé, réviser la lecture d’un stimulus et la préposition on; si le message copie A, entraîner le changement de fonction communicative puis nouvelle épreuve indépendante."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:70007a224160fd6d2bc890c842ce547c7639a3f07526017d3469c7e3f1684816",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-010-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-010-ev-01",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME B : écris une NOUVELLE note de QUATRE phrases en anglais à un camarade nommé Sam pour lui indiquer où trouver un livre, comment le reconnaitre et où le rapporter. N’utilise pas la phrase de l’invitation de A; aucun modèle ne sera montré.",
+        "stimulus": "Contexte fixe : bibliothèque de classe fictive. Destinataire Sam; livre avec une image de baleine sur la couverture; livre sur l’étagère BLEUE; après lecture, livre à rapporter à la table de lecture. Aucune information sur un vrai élève ni livre personnel.",
+        "reponse_attendue": "Exemple d’ancrage réservé au correcteur : Sam, I found our class book. It has a whale on the cover. It is on the blue shelf. Please return it to the reading table. Ce modèle contient exactement quatre phrases verbales ou impératives; toute production équivalente et complète est recevable.",
+        "criteres": [
+          "M1 Exactement quatre phrases anglaises distinctes avec idées intelligibles, plutôt que quatre fragments.",
+          "M2 Les trois données-clés whale on the cover, blue shelf et reading table sont correctement transmises.",
+          "M3 Le message indique au destinataire où chercher et quoi faire après avoir lu; fonction de note d’information/consigne respectée.",
+          "M4 Les phrases maintiennent le référent du livre dans un ordre cohérent, sans contresens majeur.",
+          "M5 Composition autonome nouvelle, sans copier l’invitation A, sans adulte fournissant mots ou ordre durant la prestation."
+        ],
+        "feedback": "Si blue shelf est omis ou remplacé, réviser la lecture d’un stimulus et la préposition on; si le message copie A, entraîner le changement de fonction communicative puis nouvelle épreuve indépendante.",
+        "difficulte": "transfert",
+        "representation": "note écrite de localisation et consigne au destinataire Sam; observation du processus de rédaction ; production anglaise originale à conserver dans la trace écrite, avec relecture ciblée du sens et du destinataire",
+        "variations_permises": "Supports de lecture/écriture adaptés et temps flexible; faits, public et obligation de quatre phrases fixes. Aucun modèle et aucune correction en cours.",
+        "limites_variation": "Données et destinataire fixés par le stimulus; variation de formulation libre si exacte et intelligible. Aucun exemple visible pendant la production autonome; pas de génération IA libre ni tirage aléatoire.",
+        "securite_accessibilite": "Consignes en français ou pictogrammes admises. Production propre de l’élève en anglais écrit; clavier ou aide technique non directive. Aucune donnée personnelle réelle, lecture orale ni accent natif exigés.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": {
+          "contexte": "B — note de bibliothèque, recherche et retour d’un livre",
+          "independance": "composition différente de l’invitation A, sans amorce ni dictée",
+          "fonction_communicative": "informer et orienter"
+        },
+        "exemple_exact_quatre_phrases": "Sam, I found our class book. It has a whale on the cover. It is on the blue shelf. Please return it to the reading table."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

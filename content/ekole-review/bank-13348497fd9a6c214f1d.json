@@ -1,0 +1,652 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ccq-007-import",
+  "title": "Import à qualifier · qc-pri-ccq-007",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ccq-007",
+    "family_id": "qc-pri-ccq-007-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ccq-007-q-001",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Bande dessinée au club (fiction).\nFICHE COMMUNE : Le club propose une table pour lire une courte bande dessinée et une table pour jouer une scène inspirée de celle-ci.\nRÉCIT A — Camille : « J’aime lire les images tranquillement pour remarquer les détails. »\nRÉCIT B — Léo : « Je préfère jouer une scène, parce que je comprends mieux en bougeant. »\nAFFIRMATION À EXAMINER : « Les enfants qui jouent la scène ne savent pas lire. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Les enfants qui jouent la scène ne savent pas lire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Léo préfère jouer une scène; rien n’indique qu’il ne sait pas lire. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Bande dessinée au club (fiction).\nFICHE COMMUNE : Le club propose une table pour lire une courte bande dessinée et une table pour jouer une scène inspirée de celle-ci.\nRÉCIT A — Camille : « J’aime lire les images tranquillement pour remarquer les détails. »\nRÉCIT B — Léo : « Je préfère jouer une scène, parce que je comprends mieux en bougeant. »\nAFFIRMATION À EXAMINER : « Les enfants qui jouent la scène ne savent pas lire. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Le club propose une table pour lire une courte bande dessinée et une table pour jouer une scène inspirée de celle-ci. PERSPECTIVES : selon Camille, « J’aime lire les images tranquillement pour remarquer les détails. »; selon Léo, « Je préfère jouer une scène, parce que je comprends mieux en bougeant. ». POINT COMMUN : Camille et Léo découvrent une même histoire par une activité du club. DIFFÉRENCE : Camille privilégie la lecture des images; Léo privilégie le jeu d’une scène. CORRECTION DE LA GÉNÉRALISATION : « Léo préfère jouer une scène; rien n’indique qu’il ne sait pas lire. » LIMITE/CONTEXTE : Les compétences en lecture et les préférences des autres enfants sont inconnues. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Les enfants qui jouent la scène ne savent pas lire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Léo préfère jouer une scène; rien n’indique qu’il ne sait pas lire. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "initial",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-002",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Galerie des couleurs (fiction).\nFICHE COMMUNE : Une galerie fictive expose des dessins avec des titres écrits et des pastilles de couleur.\nRÉCIT A — Amir : « Les titres m’aident à comprendre ce que les artistes voulaient montrer. »\nRÉCIT B — Soline : « Je préfère regarder les couleurs avant de lire les titres. »\nAFFIRMATION À EXAMINER : « Tous les visiteurs trouvent les titres indispensables. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Tous les visiteurs trouvent les titres indispensables. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Amir dit que les titres l’aident; la fiche ne dit pas ce que pensent tous les visiteurs. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Galerie des couleurs (fiction).\nFICHE COMMUNE : Une galerie fictive expose des dessins avec des titres écrits et des pastilles de couleur.\nRÉCIT A — Amir : « Les titres m’aident à comprendre ce que les artistes voulaient montrer. »\nRÉCIT B — Soline : « Je préfère regarder les couleurs avant de lire les titres. »\nAFFIRMATION À EXAMINER : « Tous les visiteurs trouvent les titres indispensables. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Une galerie fictive expose des dessins avec des titres écrits et des pastilles de couleur. PERSPECTIVES : selon Amir, « Les titres m’aident à comprendre ce que les artistes voulaient montrer. »; selon Soline, « Je préfère regarder les couleurs avant de lire les titres. ». POINT COMMUN : les deux regardent les dessins présentés à la galerie. DIFFÉRENCE : Amir apprécie les titres; Soline commence par les couleurs. CORRECTION DE LA GÉNÉRALISATION : « Amir dit que les titres l’aident; la fiche ne dit pas ce que pensent tous les visiteurs. » LIMITE/CONTEXTE : Aucune donnée ne porte sur les autres visiteurs. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Tous les visiteurs trouvent les titres indispensables. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Amir dit que les titres l’aident; la fiche ne dit pas ce que pensent tous les visiteurs. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "initial",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-003",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Consignes de jeu affichées (fiction).\nFICHE COMMUNE : Avant un jeu inventé, l’animateur lit les règles et laisse une feuille avec ces mêmes règles sur une table.\nRÉCIT A — Jade : « Écouter les règles me suffit pour commencer à jouer. »\nRÉCIT B — Éli : « Je préfère relire la feuille pour vérifier un détail. »\nAFFIRMATION À EXAMINER : « Éli n’écoute jamais quand quelqu’un parle. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Éli n’écoute jamais quand quelqu’un parle. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Éli préfère relire la feuille pour vérifier; rien ne permet de conclure qu’il n’écoute jamais. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Consignes de jeu affichées (fiction).\nFICHE COMMUNE : Avant un jeu inventé, l’animateur lit les règles et laisse une feuille avec ces mêmes règles sur une table.\nRÉCIT A — Jade : « Écouter les règles me suffit pour commencer à jouer. »\nRÉCIT B — Éli : « Je préfère relire la feuille pour vérifier un détail. »\nAFFIRMATION À EXAMINER : « Éli n’écoute jamais quand quelqu’un parle. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Avant un jeu inventé, l’animateur lit les règles et laisse une feuille avec ces mêmes règles sur une table. PERSPECTIVES : selon Jade, « Écouter les règles me suffit pour commencer à jouer. »; selon Éli, « Je préfère relire la feuille pour vérifier un détail. ». POINT COMMUN : Jade et Éli cherchent à comprendre les mêmes règles. DIFFÉRENCE : Jade utilise l’écoute; Éli utilise la feuille pour vérifier. CORRECTION DE LA GÉNÉRALISATION : « Éli préfère relire la feuille pour vérifier; rien ne permet de conclure qu’il n’écoute jamais. » LIMITE/CONTEXTE : On ne sait pas si Éli a aussi écouté ni comment les autres apprennent. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Éli n’écoute jamais quand quelqu’un parle. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Éli préfère relire la feuille pour vérifier; rien ne permet de conclure qu’il n’écoute jamais. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "intermediaire",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-004",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Fête des récits inventés (fiction).\nFICHE COMMUNE : Lors d’une fête fictive, un temps sert à raconter une histoire préparée et un autre à inventer ensemble une fin.\nRÉCIT A — Mila : « Je trouve les histoires préparées rassurantes : je sais quand commencer. »\nRÉCIT B — Sacha : « J’aime inventer la fin en groupe : chacun peut proposer une surprise. »\nAFFIRMATION À EXAMINER : « Les personnes qui préparent leurs histoires détestent les surprises. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Les personnes qui préparent leurs histoires détestent les surprises. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Mila aime préparer; aucune information ne dit ce qu’elle pense des surprises. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Fête des récits inventés (fiction).\nFICHE COMMUNE : Lors d’une fête fictive, un temps sert à raconter une histoire préparée et un autre à inventer ensemble une fin.\nRÉCIT A — Mila : « Je trouve les histoires préparées rassurantes : je sais quand commencer. »\nRÉCIT B — Sacha : « J’aime inventer la fin en groupe : chacun peut proposer une surprise. »\nAFFIRMATION À EXAMINER : « Les personnes qui préparent leurs histoires détestent les surprises. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Lors d’une fête fictive, un temps sert à raconter une histoire préparée et un autre à inventer ensemble une fin. PERSPECTIVES : selon Mila, « Je trouve les histoires préparées rassurantes : je sais quand commencer. »; selon Sacha, « J’aime inventer la fin en groupe : chacun peut proposer une surprise. ». POINT COMMUN : Mila et Sacha apprécient chacun une partie de la fête des récits. DIFFÉRENCE : Mila privilégie la préparation; Sacha privilégie l’invention collective. CORRECTION DE LA GÉNÉRALISATION : « Mila aime préparer; aucune information ne dit ce qu’elle pense des surprises. » LIMITE/CONTEXTE : Leur appréciation des autres parties de l’activité est inconnue. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Les personnes qui préparent leurs histoires détestent les surprises. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Mila aime préparer; aucune information ne dit ce qu’elle pense des surprises. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "intermediaire",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-005",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Plan du festival imaginaire (fiction).\nFICHE COMMUNE : Un petit festival fictif diffuse son horaire sur un panneau avec des pictogrammes et dans un dépliant avec des phrases.\nRÉCIT A — Éva : « Les pictogrammes me permettent de trouver rapidement le lieu des activités. »\nRÉCIT B — Mathis : « Je préfère les phrases du dépliant pour vérifier l’heure exacte. »\nAFFIRMATION À EXAMINER : « Les personnes qui choisissent les images refusent toujours de lire. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Les personnes qui choisissent les images refusent toujours de lire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Éva trouve les pictogrammes rapides; son avis ne permet pas de juger les habitudes de lecture d’autrui. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Plan du festival imaginaire (fiction).\nFICHE COMMUNE : Un petit festival fictif diffuse son horaire sur un panneau avec des pictogrammes et dans un dépliant avec des phrases.\nRÉCIT A — Éva : « Les pictogrammes me permettent de trouver rapidement le lieu des activités. »\nRÉCIT B — Mathis : « Je préfère les phrases du dépliant pour vérifier l’heure exacte. »\nAFFIRMATION À EXAMINER : « Les personnes qui choisissent les images refusent toujours de lire. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Un petit festival fictif diffuse son horaire sur un panneau avec des pictogrammes et dans un dépliant avec des phrases. PERSPECTIVES : selon Éva, « Les pictogrammes me permettent de trouver rapidement le lieu des activités. »; selon Mathis, « Je préfère les phrases du dépliant pour vérifier l’heure exacte. ». POINT COMMUN : Éva et Mathis utilisent un support d’information sur le même festival. DIFFÉRENCE : Éva privilégie les pictogrammes; Mathis préfère la précision des phrases. CORRECTION DE LA GÉNÉRALISATION : « Éva trouve les pictogrammes rapides; son avis ne permet pas de juger les habitudes de lecture d’autrui. » LIMITE/CONTEXTE : Aucune comparaison mesurée de précision ou de vitesse n’est fournie. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Les personnes qui choisissent les images refusent toujours de lire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Éva trouve les pictogrammes rapides; son avis ne permet pas de juger les habitudes de lecture d’autrui. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "intermediaire",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-006",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Atelier de créations collectives (fiction).\nFICHE COMMUNE : L’atelier fictif propose une affiche collective et des petits cartons décorés individuellement.\nRÉCIT A — Tao : « Je préfère l’affiche collective : j’aime combiner des idées avec d’autres. »\nRÉCIT B — Inès : « J’aime les petits cartons : je peux essayer mes idées à mon rythme. »\nAFFIRMATION À EXAMINER : « Inès ne sait pas travailler avec les autres. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Inès ne sait pas travailler avec les autres. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Inès préfère travailler à son rythme ici; cela ne prouve rien sur ses capacités à collaborer. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Atelier de créations collectives (fiction).\nFICHE COMMUNE : L’atelier fictif propose une affiche collective et des petits cartons décorés individuellement.\nRÉCIT A — Tao : « Je préfère l’affiche collective : j’aime combiner des idées avec d’autres. »\nRÉCIT B — Inès : « J’aime les petits cartons : je peux essayer mes idées à mon rythme. »\nAFFIRMATION À EXAMINER : « Inès ne sait pas travailler avec les autres. »",
+        "reponse_attendue": "FAIT (dans la fiction) : L’atelier fictif propose une affiche collective et des petits cartons décorés individuellement. PERSPECTIVES : selon Tao, « Je préfère l’affiche collective : j’aime combiner des idées avec d’autres. »; selon Inès, « J’aime les petits cartons : je peux essayer mes idées à mon rythme. ». POINT COMMUN : Tao et Inès souhaitent créer quelque chose. DIFFÉRENCE : Tao valorise la collaboration; Inès valorise son rythme personnel. CORRECTION DE LA GÉNÉRALISATION : « Inès préfère travailler à son rythme ici; cela ne prouve rien sur ses capacités à collaborer. » LIMITE/CONTEXTE : On ignore leurs compétences dans les activités qu’ils n’ont pas choisies. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Inès ne sait pas travailler avec les autres. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Inès préfère travailler à son rythme ici; cela ne prouve rien sur ses capacités à collaborer. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "intermediaire",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-007",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Choix au comptoir de dégustation fictif (fiction).\nFICHE COMMUNE : Dans un événement entièrement imaginaire, une carte décrit trois collations et une table présente des images; les visiteurs choisissent librement.\nRÉCIT A — Zoé : « Je préfère regarder les images avant de choisir une collation. »\nRÉCIT B — Nadir : « Je préfère lire les descriptions avant de me décider. »\nAFFIRMATION À EXAMINER : « Tous ceux qui regardent les images sont difficiles à satisfaire. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Tous ceux qui regardent les images sont difficiles à satisfaire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Zoé dit préférer regarder les images; aucun fait ne permet de juger ce groupe de personnes. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Choix au comptoir de dégustation fictif (fiction).\nFICHE COMMUNE : Dans un événement entièrement imaginaire, une carte décrit trois collations et une table présente des images; les visiteurs choisissent librement.\nRÉCIT A — Zoé : « Je préfère regarder les images avant de choisir une collation. »\nRÉCIT B — Nadir : « Je préfère lire les descriptions avant de me décider. »\nAFFIRMATION À EXAMINER : « Tous ceux qui regardent les images sont difficiles à satisfaire. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Dans un événement entièrement imaginaire, une carte décrit trois collations et une table présente des images; les visiteurs choisissent librement. PERSPECTIVES : selon Zoé, « Je préfère regarder les images avant de choisir une collation. »; selon Nadir, « Je préfère lire les descriptions avant de me décider. ». POINT COMMUN : Zoé et Nadir veulent choisir une collation à partir d’informations disponibles. DIFFÉRENCE : Zoé commence par les images; Nadir lit d’abord les descriptions. CORRECTION DE LA GÉNÉRALISATION : « Zoé dit préférer regarder les images; aucun fait ne permet de juger ce groupe de personnes. » LIMITE/CONTEXTE : Les intentions, les goûts alimentaires et les autres visiteurs ne sont pas documentés. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Tous ceux qui regardent les images sont difficiles à satisfaire. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Zoé dit préférer regarder les images; aucun fait ne permet de juger ce groupe de personnes. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "intermediaire",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-008",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : Fabriquer un cerf-volant en papier (fiction).\nFICHE COMMUNE : Un atelier fictif montre les étapes sur une affiche et propose un échange de questions avec l’animateur.\nRÉCIT A — Hana : « Je préfère l’affiche; je peux vérifier chaque étape sans interrompre. »\nRÉCIT B — Loïc : « Je préfère poser mes questions à voix haute quand j’hésite. »\nAFFIRMATION À EXAMINER : « Loïc n’est pas autonome parce qu’il pose des questions. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Loïc n’est pas autonome parce qu’il pose des questions. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Loïc aime demander des précisions; la fiche ne mesure pas son autonomie. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : Fabriquer un cerf-volant en papier (fiction).\nFICHE COMMUNE : Un atelier fictif montre les étapes sur une affiche et propose un échange de questions avec l’animateur.\nRÉCIT A — Hana : « Je préfère l’affiche; je peux vérifier chaque étape sans interrompre. »\nRÉCIT B — Loïc : « Je préfère poser mes questions à voix haute quand j’hésite. »\nAFFIRMATION À EXAMINER : « Loïc n’est pas autonome parce qu’il pose des questions. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Un atelier fictif montre les étapes sur une affiche et propose un échange de questions avec l’animateur. PERSPECTIVES : selon Hana, « Je préfère l’affiche; je peux vérifier chaque étape sans interrompre. »; selon Loïc, « Je préfère poser mes questions à voix haute quand j’hésite. ». POINT COMMUN : les deux cherchent à réaliser le même bricolage. DIFFÉRENCE : Hana préfère la référence écrite; Loïc préfère l’échange oral. CORRECTION DE LA GÉNÉRALISATION : « Loïc aime demander des précisions; la fiche ne mesure pas son autonomie. » LIMITE/CONTEXTE : Le dossier ne fournit aucune mesure de réussite ou d’autonomie. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Loïc n’est pas autonome parce qu’il pose des questions. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Loïc aime demander des précisions; la fiche ne mesure pas son autonomie. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "transfert",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": null,
+        "conditions_observation": "Production formative; appliquer les critères observables et une rétroaction descriptive.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-009",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : PREUVE A — Soirée des récits à la bibliothèque (fiction).\nFICHE COMMUNE : À la bibliothèque fictive des Cèdres, une soirée propose un coin de narration à voix haute et un coin de lecture silencieuse. Les deux coins ouvrent à 18 h et chaque visiteur peut choisir.\nRÉCIT A — Romy : « Je trouve la narration à voix haute vivante; entendre différentes voix m’aide à imaginer les personnages. »\nRÉCIT B — Félix : « Je préfère la lecture silencieuse; je peux m’arrêter sur un passage quand je veux. »\nAFFIRMATION À EXAMINER : « Les personnes qui vont au coin silencieux n’aiment pas les autres visiteurs. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Les personnes qui vont au coin silencieux n’aiment pas les autres visiteurs. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Félix préfère le rythme de la lecture silencieuse; le dossier ne dit rien sur ses relations avec les autres ni sur tous les lecteurs. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : PREUVE A — Soirée des récits à la bibliothèque (fiction).\nFICHE COMMUNE : À la bibliothèque fictive des Cèdres, une soirée propose un coin de narration à voix haute et un coin de lecture silencieuse. Les deux coins ouvrent à 18 h et chaque visiteur peut choisir.\nRÉCIT A — Romy : « Je trouve la narration à voix haute vivante; entendre différentes voix m’aide à imaginer les personnages. »\nRÉCIT B — Félix : « Je préfère la lecture silencieuse; je peux m’arrêter sur un passage quand je veux. »\nAFFIRMATION À EXAMINER : « Les personnes qui vont au coin silencieux n’aiment pas les autres visiteurs. »",
+        "reponse_attendue": "FAIT (dans la fiction) : À la bibliothèque fictive des Cèdres, une soirée propose un coin de narration à voix haute et un coin de lecture silencieuse. Les deux coins ouvrent à 18 h et chaque visiteur peut choisir. PERSPECTIVES : selon Romy, « Je trouve la narration à voix haute vivante; entendre différentes voix m’aide à imaginer les personnages. »; selon Félix, « Je préfère la lecture silencieuse; je peux m’arrêter sur un passage quand je veux. ». POINT COMMUN : Romy et Félix veulent vivre une activité autour d’un récit pendant la même soirée. DIFFÉRENCE : Romy apprécie les voix et la narration; Félix apprécie le contrôle du rythme par la lecture silencieuse. CORRECTION DE LA GÉNÉRALISATION : « Félix préfère le rythme de la lecture silencieuse; le dossier ne dit rien sur ses relations avec les autres ni sur tous les lecteurs. » LIMITE/CONTEXTE : Le nombre de visiteurs et leurs motifs ne sont pas connus; les deux coins sont ouverts au choix. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Les personnes qui vont au coin silencieux n’aiment pas les autres visiteurs. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Félix préfère le rythme de la lecture silencieuse; le dossier ne dit rien sur ses relations avec les autres ni sur tous les lecteurs. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "transfert",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": "A",
+        "conditions_observation": "Production autonome sans aide sur le dossier inédit; une fiche, deux récits et une affirmation à nuancer. La seconde preuve doit aussi être réussie séparément.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-007-q-010",
+      "course_ref": "qc-pri-ccq-007",
+      "objective_ref": "qc-pri-ccq-007/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+      "stimulus": "CONTEXTE : PREUVE B — Jeux au jardin communautaire fictif (fiction).\nFICHE COMMUNE : Au jardin fictif du Ruisseau, une rencontre propose un jeu où les participants inventent ensemble les règles et un jeu dont les règles sont déjà écrites. Chacun peut essayer l’un ou l’autre.\nRÉCIT A — Naomi : « J’aime imaginer les règles avec les autres : nos idées changent le jeu. »\nRÉCIT B — Alex : « Je préfère commencer avec les règles écrites : je sais à quoi m’attendre. »\nAFFIRMATION À EXAMINER : « Ceux qui aiment des règles écrites refusent les idées des autres. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la phrase « Ceux qui aiment des règles écrites refusent les idées des autres. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Alex préfère connaître les règles au départ; on ignore ce qu’il pense des idées des autres et des autres jeux. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-007/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:409c3bd6c3405adb6cbfacdd381dfce0bf1502e5609b7b481b275a4212d684ba",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-007-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-007-ev-01",
+        "mode": "fixe",
+        "modalite": "production_ou_observation",
+        "consigne": "Sans aide sur le sens, lis ou écoute la fiche et les récits. 1) Cite un fait attesté par la fiche. 2) Attribue une opinion à chaque narrateur, sans l’appeler un fait universel. 3) Donne une ressemblance et une différence sous un critère commun. 4) Corrige l’affirmation abusive en précisant ce que le dossier ne permet pas de savoir. Réponds par écrit, à l’oral ou avec un tableau; aucune opinion personnelle n’est demandée.",
+        "stimulus": "CONTEXTE : PREUVE B — Jeux au jardin communautaire fictif (fiction).\nFICHE COMMUNE : Au jardin fictif du Ruisseau, une rencontre propose un jeu où les participants inventent ensemble les règles et un jeu dont les règles sont déjà écrites. Chacun peut essayer l’un ou l’autre.\nRÉCIT A — Naomi : « J’aime imaginer les règles avec les autres : nos idées changent le jeu. »\nRÉCIT B — Alex : « Je préfère commencer avec les règles écrites : je sais à quoi m’attendre. »\nAFFIRMATION À EXAMINER : « Ceux qui aiment des règles écrites refusent les idées des autres. »",
+        "reponse_attendue": "FAIT (dans la fiction) : Au jardin fictif du Ruisseau, une rencontre propose un jeu où les participants inventent ensemble les règles et un jeu dont les règles sont déjà écrites. Chacun peut essayer l’un ou l’autre. PERSPECTIVES : selon Naomi, « J’aime imaginer les règles avec les autres : nos idées changent le jeu. »; selon Alex, « Je préfère commencer avec les règles écrites : je sais à quoi m’attendre. ». POINT COMMUN : Naomi et Alex souhaitent participer à un jeu lors de la même rencontre. DIFFÉRENCE : Naomi valorise l’invention collective des règles; Alex valorise un cadre connu à l’avance. CORRECTION DE LA GÉNÉRALISATION : « Alex préfère connaître les règles au départ; on ignore ce qu’il pense des idées des autres et des autres jeux. » LIMITE/CONTEXTE : Le dossier ne fournit ni propos sur les autres joueurs, ni information sur les comportements d’Alex dans une autre activité. Autres formulations sont admises si elles conservent les mêmes faits, attributions et nuances.",
+        "criteres": [
+          "F — Au moins un fait repris fidèlement de la fiche et non confondu avec un avis.",
+          "P — Les deux appréciations sont attribuées aux bons narrateurs, sans hiérarchiser leurs identités.",
+          "C — Une ressemblance et une différence sont fondées sur le même dossier.",
+          "G — L’affirmation excessive est rejetée et réécrite avec une portée justifiée.",
+          "L — Une limite du dossier ou un élément de contexte utile est précisé."
+        ],
+        "feedback": "Si la phrase « Ceux qui aiment des règles écrites refusent les idées des autres. » est acceptée, demander : « Où la fiche étaye-t-elle tous ces cas? » Proposer comme appui (seulement après l’épreuve) : « Alex préfère connaître les règles au départ; on ignore ce qu’il pense des idées des autres et des autres jeux. » Si les narrateurs sont confondus, retourner à leurs phrases exactes; si seule une préférence est donnée, demander un point commun et une différence.",
+        "difficulte": "transfert",
+        "representation": "fiche_factuelle_fictive_et_deux_recits",
+        "variabilite_permise": "Aucune substitution automatique : intitulé, fiche, narrateurs, récits, affirmation et critères sont fixés. Adaptation de modalité orale/écrite seulement.",
+        "preuve_maitrise": "B",
+        "conditions_observation": "Production autonome sans aide sur le dossier inédit; une fiche, deux récits et une affirmation à nuancer. La seconde preuve doit aussi être réussie séparément.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

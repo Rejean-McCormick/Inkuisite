@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:inkui:schema:reviews:1.0",
+  "title": "Inkui reviews 1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "inkui.reviews/1.0"
+    },
+    "attempt_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "items": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "reviewer": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "feedback": {
+            "type": "string",
+            "minLength": 1
+          },
+          "next_step": {
+            "type": "string",
+            "minLength": 1
+          },
+          "criteria_scores": {
+            "type": "object",
+            "minProperties": 1,
+            "additionalProperties": {
+              "oneOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "string",
+                  "pattern": "^[+-]?(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)(?:[eE][+-]?[0-9]+)?$"
+                }
+              ]
+            }
+          }
+        },
+        "required": [
+          "reviewer",
+          "reason",
+          "evidence",
+          "feedback",
+          "next_step",
+          "criteria_scores"
+        ],
+        "additionalProperties": true
+      }
+    }
+  },
+  "required": [
+    "format",
+    "attempt_digest",
+    "items"
+  ],
+  "additionalProperties": true
+}

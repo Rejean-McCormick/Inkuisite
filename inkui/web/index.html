@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inkuisite — L’atelier des examens</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header><a class="brand" href="/" aria-label="Accueil Inkuisite"><span class="monogram">i<span>·</span></span><span>inkui<span class="brand-full">Inkuisite</span></span></a><span class="local-badge"><span class="dot"></span> Atelier local · v0.1</span></header>
+  <main>
+    <section class="intro" id="intro">
+      <div class="eyebrow">COMPRENDRE CE QUI EST ACQUIS</div>
+      <h1>Une question.<br>Une réponse.<br><em>Une prochaine étape.</em></h1>
+      <p class="lead">Des examens construits à partir d’objectifs explicites. Une correction justifiée. Une rétroaction pour avancer.</p>
+      <div class="intro-bottom"><button id="start" class="primary" type="button">Commencer l’examen <span aria-hidden="true">↗</span></button><p>La configuration par défaut est une démonstration.<br>Elle ne mesure pas une maîtrise scolaire.</p></div>
+      <div class="principles"><article><span>01</span><h2>Fabriquer</h2><p>Assembler des questions approuvées et conserver leur provenance.</p></article><article><span>02</span><h2>Corriger</h2><p>Appliquer le barème. Signaler ce qui demande un regard humain.</p></article><article><span>03</span><h2>Accompagner</h2><p>Rendre le résultat lisible et proposer une prochaine action.</p></article></div>
+    </section>
+    <p id="error" class="error" role="alert" hidden></p>
+    <section id="workspace" hidden>
+      <div class="exam-top"><div><div class="eyebrow" id="exam-scope"></div><h1 id="exam-title"></h1></div><button type="button" class="secondary" id="new-exam">Nouvelle tentative</button></div>
+      <div class="workspace-grid"><div><form id="exam-form"><div id="questions"></div><div class="submit-panel"><p>Tu peux laisser une réponse vide. Une production ouverte sera examinée par une personne.</p><button class="primary" type="submit" id="submit">Remettre mes réponses →</button></div></form><section id="result" tabindex="-1" aria-live="polite" hidden></section></div>
+        <aside><div class="eyebrow">TA TENTATIVE</div><p class="progress-number"><span id="answered">0</span><span class="muted"> / </span><span id="total">0</span></p><p>questions renseignées</p><progress id="progress" value="0" max="5"></progress><div class="aside-rule"></div><h2>Un résultat honnête</h2><p>Les réponses vérifiables sont corrigées automatiquement.</p><p>Les productions ouvertes restent en attente d’une correction humaine.</p><p id="release-note"></p><div class="aside-rule"></div><p class="small">Conserve cette page pour retrouver ta tentative. Les données restent dans la base locale de cet atelier.</p><button class="secondary" id="refresh" type="button" hidden>Actualiser le résultat</button></aside>
+      </div>
+    </section>
+  </main>
+  <footer><strong>Inkuisite</strong><span>Fabriquer · Corriger · Donner une rétroaction</span><span>Inkui / Ekole</span></footer>
+</body>
+</html>

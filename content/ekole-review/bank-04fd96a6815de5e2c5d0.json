@@ -1,0 +1,712 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ale-014-import",
+  "title": "Import à qualifier · qc-pri-ale-014",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ale-014",
+    "family_id": "qc-pri-ale-014-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ale-014-q-001",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Listen to your partner’s line. Answer the question orally with one related English sentence. Then ask one simple, relevant question.",
+      "stimulus": "Partner says: “Our class can choose a new board game. What kind of game would you like?” The evaluator waits for the student reply and related question.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the reply does not concern games, reread the partner’s exact question during remediation and ask what it requests. Then verify on a different prompt."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Answer a partner’s question",
+        "consigne": "Listen to your partner’s line. Answer the question orally with one related English sentence. Then ask one simple, relevant question.",
+        "stimulus": "Partner says: “Our class can choose a new board game. What kind of game would you like?” The evaluator waits for the student reply and related question.",
+        "reponse_attendue": "A model answer is: “I would like a cooperative game. Do you like working in teams?” Any coherent game type and an on-topic question are acceptable; a single unrelated answer is not.",
+        "criteres": [
+          "L’élève répond en lien avec le contenu exact de l’intervention du partenaire.",
+          "Une réponse est compréhensible, sans pénalité pour l’accent non natif.",
+          "The learner asks a related question rather than giving another unrelated statement."
+        ],
+        "feedback": "If the reply does not concern games, reread the partner’s exact question during remediation and ask what it requests. Then verify on a different prompt.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "short relevant oral reply and related question; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Game genre and question wording may vary, but the partner’s stimulus stays fixed.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-002",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Listen to a different opinion about a fictional classroom display. Reply respectfully and ask a question that helps the conversation continue.",
+      "stimulus": "Partner says: “I would put student drawings near the door. What would you display?”",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the student only announces an opinion, model a brief acknowledgement after the attempt, then check with a new partner claim."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Acknowledge another view",
+        "consigne": "Listen to a different opinion about a fictional classroom display. Reply respectfully and ask a question that helps the conversation continue.",
+        "stimulus": "Partner says: “I would put student drawings near the door. What would you display?”",
+        "reponse_attendue": "One acceptable reply: “That could look welcoming. I would display our story covers. Which drawings would you choose?” Agreement is equally valid. The first idea should not ignore the partner’s drawings.",
+        "criteres": [
+          "Student shows by wording or relevant response that the partner proposed drawings.",
+          "Student gives a clearly related idea or response.",
+          "Student asks a useful on-topic question.",
+          "Message is intelligible independent of accent."
+        ],
+        "feedback": "If the student only announces an opinion, model a brief acknowledgement after the attempt, then check with a new partner claim.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "listening and acknowledgement in conversation; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Learner may agree or disagree politely; choice of imagined display is unrestricted.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-003",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "In spoken English, state one choice and a reason that explains how it meets the fictional group’s goal.",
+      "stimulus": "Situation: The fictional class wants a quiet activity while other groups read. Choices: puzzles or sketching. Partner asks: “What would you suggest, and why?”",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the learner offers only a preference, ask after the attempt what benefit it provides to quiet readers; train then retest on a different context."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Give a genuine reason",
+        "consigne": "In spoken English, state one choice and a reason that explains how it meets the fictional group’s goal.",
+        "stimulus": "Situation: The fictional class wants a quiet activity while other groups read. Choices: puzzles or sketching. Partner asks: “What would you suggest, and why?”",
+        "reponse_attendue": "A sound answer: “I suggest sketching because students can work quietly while readers concentrate.” Equally acceptable: “I suggest puzzles because small groups can solve them quietly.” “Because it is better” alone is insufficient.",
+        "criteres": [
+          "Choice addresses the quiet-activity situation.",
+          "Reason identifies a concrete advantage relevant to quiet study.",
+          "Choice and reason are orally linked and intelligible."
+        ],
+        "feedback": "If the learner offers only a preference, ask after the attempt what benefit it provides to quiet readers; train then retest on a different context.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "argued reason rather than circular justification; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Either listed activity and varied plausible quiet-study reasons accepted; no personal details.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-004",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Present your idea and explain it with both a reason and a specific example spoken aloud.",
+      "stimulus": "Fictional context: A school can set up a small shared reading table. Partner asks: “Would a reading table help?”",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the example just says “It helps”, ask for one imagined action that makes the benefit visible; practise with a different proposal."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Supply a concrete example",
+        "consigne": "Present your idea and explain it with both a reason and a specific example spoken aloud.",
+        "stimulus": "Fictional context: A school can set up a small shared reading table. Partner asks: “Would a reading table help?”",
+        "reponse_attendue": "A coherent answer: “Yes. It could help students share books because they would have a place to read together. For example, two pupils could take turns reading a short story at the table.” An alternative valid answer may reject the table with a reason and illustrative situation.",
+        "criteres": [
+          "Idea is explicitly accepted or rejected.",
+          "Reason explains a consequence linked to a shared reading table.",
+          "Example names a plausible specific action, participant, place or occasion.",
+          "English message is understandable without demanding flawless grammar."
+        ],
+        "feedback": "If the example just says “It helps”, ask for one imagined action that makes the benefit visible; practise with a different proposal.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "idea plus non-circular reason plus specific example; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Both pro and con arguments accepted if coherent; specific illustrative scenario required.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-005",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "During a live exchange, ask for clarification, listen to the reply and answer appropriately; then tell the listener why your choice fits.",
+      "stimulus": "Partner first asks softly: “Where could we display the new posters?” After a learner clarification request, the partner repeats exactly: “Where could we display the new posters?” The room has a door and a blank display board.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the student guesses unrelated content, pause after the attempt, show a supported repair phrase and test a fresh question."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Repair a misunderstanding",
+        "consigne": "During a live exchange, ask for clarification, listen to the reply and answer appropriately; then tell the listener why your choice fits.",
+        "stimulus": "Partner first asks softly: “Where could we display the new posters?” After a learner clarification request, the partner repeats exactly: “Where could we display the new posters?” The room has a door and a blank display board.",
+        "reponse_attendue": "Accept: “Could you repeat the question, please?” → after repetition: “On the display board, because students can see them there.” A direct relevant answer is also acceptable if the question was heard. Requesting repetition is not penalized.",
+        "criteres": [
+          "Student detects or resolves message uncertainty appropriately.",
+          "Final response supplies a plausible location from the scenario.",
+          "Reason relates location to visibility or access.",
+          "Turn-taking remains courteous and intelligible."
+        ],
+        "feedback": "If the student guesses unrelated content, pause after the attempt, show a supported repair phrase and test a fresh question.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "listening repair and response to clarification; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Student may answer directly or request one repetition, without an assessment penalty; partner repeat is fixed.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-006",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Participate in four alternating turns, including one question to your partner. Then present your choice, a reason and an example in English.",
+      "stimulus": "Partner turn 1: “Should our fictional class start a puzzle club?” Learner turn 2 must answer and ask a related question. Partner turn 3: “I might prefer a drawing club. How could your club include beginners?” Learner turn 4 responds. Then the student presents.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the student only recites a paragraph, rehearse response to a partner’s changed question; if presentation lacks example, ask for who-does-what detail."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Four turns plus argument",
+        "consigne": "Participate in four alternating turns, including one question to your partner. Then present your choice, a reason and an example in English.",
+        "stimulus": "Partner turn 1: “Should our fictional class start a puzzle club?” Learner turn 2 must answer and ask a related question. Partner turn 3: “I might prefer a drawing club. How could your club include beginners?” Learner turn 4 responds. Then the student presents.",
+        "reponse_attendue": "One complete possible dialogue: “Yes, puzzles encourage teamwork. Which club would you choose?” / “Beginners could work with partners, so no one has to solve a puzzle alone.” Presentation: “I recommend a puzzle club because students can practise solving problems together. For example, two beginners could share an easy puzzle.” A justified drawing club is also permitted.",
+        "criteres": [
+          "Actual exchange has alternating A–student–A–student turns.",
+          "Student both answers partner prompts and asks a connected question.",
+          "Short presentation has a claim, relevant reason and concrete example.",
+          "English remains understandable despite small errors or accent variation."
+        ],
+        "feedback": "If the student only recites a paragraph, rehearse response to a partner’s changed question; if presentation lacks example, ask for who-does-what detail.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "integrated speaking sample, formative; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Learner option may vary, but partner turns, sequence, and three presentation components are fixed.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-007",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Respond to a different view, ask a follow-up and then offer a short reasoned presentation of your proposal.",
+      "stimulus": "Partner: “I think a storytelling wall would take too much space. What do you think?” Learner responds and asks one on-topic question. Partner follows up: “We only have a narrow display board. How could we make it smaller?” Learner answers and then presents.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If the space concern disappears from the reply, replay the partner’s objection in a teaching setting; then retry with a new scenario."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Acknowledge an objection",
+        "consigne": "Respond to a different view, ask a follow-up and then offer a short reasoned presentation of your proposal.",
+        "stimulus": "Partner: “I think a storytelling wall would take too much space. What do you think?” Learner responds and asks one on-topic question. Partner follows up: “We only have a narrow display board. How could we make it smaller?” Learner answers and then presents.",
+        "reponse_attendue": "Example: “We could use only one section of the wall. How much space is available?” / “We could choose six short stories on the narrow board and replace them every month.” Presentation: “I support a small storytelling wall because it would let pupils share writing. For example, six stories could fit on a narrow display board.” A well-reasoned alternative is accepted.",
+        "criteres": [
+          "Learner acknowledges the space concern instead of ignoring it.",
+          "A relevant question enables an actual partner response.",
+          "Reply addresses the second partner question about size.",
+          "Mini-presentation includes an argued idea and concrete example."
+        ],
+        "feedback": "If the space concern disappears from the reply, replay the partner’s objection in a teaching setting; then retry with a new scenario.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "respectful disagreement with reason; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Student may reject the display, but must address the supplied constraint and provide a relevant example.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-008",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Talk with a museum-guide partner about making a display easier for visitors; then present your proposal with a reason and a specific example.",
+      "stimulus": "Partner says: “Visitors often miss our small exhibit. What should we change?” Student answers and asks a question. Partner says: “That sounds useful. Would your change help younger visitors too?” Student responds and then presents.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If learner only talks about signs with no reply to the younger-visitors question, practise listening to the question then retest in another fixed venue."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Plan a fictional museum guide",
+        "consigne": "Talk with a museum-guide partner about making a display easier for visitors; then present your proposal with a reason and a specific example.",
+        "stimulus": "Partner says: “Visitors often miss our small exhibit. What should we change?” Student answers and asks a question. Partner says: “That sounds useful. Would your change help younger visitors too?” Student responds and then presents.",
+        "reponse_attendue": "For example: “We could add a bright, clearly labelled sign. Would a picture help?” / “Yes. A sign with a large picture could guide younger visitors.” Presentation: “I suggest a clear sign because visitors need to find the exhibit easily. For example, a sign with a dinosaur picture could point towards the dinosaur models.” Another justified change may pass.",
+        "criteres": [
+          "Student makes a relevant improvement proposal and asks a genuine question.",
+          "Student explicitly responds to the follow-up about younger visitors.",
+          "Presentation has a clear idea, a supporting reason and a situation-based example.",
+          "Observer records two-way exchange and intelligibility."
+        ],
+        "feedback": "If learner only talks about signs with no reply to the younger-visitors question, practise listening to the question then retest in another fixed venue.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "transfer to visitor information; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Fictional exhibit type and student proposal may vary, but both partner lines stay unchanged.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-009",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "INDEPENDENT ASSESSMENT A. Use a fictional plan for Community Reading Day. Have a real four-turn exchange with a partner, then present your idea, reason and example in English. The partner’s exact lines are provided; do not receive language or content hints during the attempt.",
+      "stimulus": "Fixed scenario: The event can host EITHER a storytelling circle OR a book-swap table. Goal: help visitors enjoy reading. Partner turn 1: “Which activity would you choose for Community Reading Day?” Student turn 2: answer and ask a relevant question. Partner turn 3: “I like the storytelling circle. How would your choice welcome new visitors?” Student turn 4: reply to that point. Then learner gives a short separate oral mini-presentation. Evaluator writes observation notes; no recording needed.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Missing M1/M2: targeted listening and turn-taking practice; missing M3: compare cause to circular reason; missing M4: require a concrete who/what/where example in a new task; M5: adjust access and obtain human equivalence review when needed. Never grade accent identity."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Mastery A — Community Reading Day",
+        "consigne": "INDEPENDENT ASSESSMENT A. Use a fictional plan for Community Reading Day. Have a real four-turn exchange with a partner, then present your idea, reason and example in English. The partner’s exact lines are provided; do not receive language or content hints during the attempt.",
+        "stimulus": "Fixed scenario: The event can host EITHER a storytelling circle OR a book-swap table. Goal: help visitors enjoy reading. Partner turn 1: “Which activity would you choose for Community Reading Day?” Student turn 2: answer and ask a relevant question. Partner turn 3: “I like the storytelling circle. How would your choice welcome new visitors?” Student turn 4: reply to that point. Then learner gives a short separate oral mini-presentation. Evaluator writes observation notes; no recording needed.",
+        "reponse_attendue": "One model, NOT to be read to the learner: “I suggest a book-swap table. Which activity would you choose?” / “A book swap could welcome newcomers because they could discover books without bringing their own. We could provide a few starter books.” Then: “I recommend a book-swap table because it lets visitors discover different stories. For example, someone could choose a book from the starter shelf and share a recommendation.” Storytelling-circle answers are equally valid if reasoned. Evaluator records whether partner’s words were answered and an actual question was asked.",
+        "criteres": [
+          "M1: Learner answers both fixed partner questions contingently, with accurate uptake of their meanings.",
+          "M2: Learner yields a turn, asks at least one relevant question, and sustains a genuine four-turn exchange.",
+          "M3: Mini-presentation states a comprehensible choice and a relevant explanatory reason.",
+          "M4: Mini-presentation provides one specific plausible example supporting that reason.",
+          "M5: English is intelligible and both parts are produced without directive lexical/content help during assessment (agreed nondirective access supports allowed)."
+        ],
+        "feedback": "Missing M1/M2: targeted listening and turn-taking practice; missing M3: compare cause to circular reason; missing M4: require a concrete who/what/where example in a new task; M5: adjust access and obtain human equivalence review when needed. Never grade accent identity.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "autonomous mastery observation A; separate from scenario B; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Choices of the TWO specified activities, fictional details of illustration, pace and pre-agreed nonleading accommodations may vary. Partner dialogue, 4-turn requirement and idea-reason-example structure may not vary.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-014-q-010",
+      "course_ref": "qc-pri-ale-014",
+      "objective_ref": "qc-pri-ale-014/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "INDEPENDENT ASSESSMENT B. In a different fictional context, discuss a garden-day proposal with a partner and then independently present your proposal with a reason and concrete example. Create a fresh idea; do not merely repeat the Reading Day speech.",
+      "stimulus": "Fixed scenario: A school will hold a Garden Day and can choose EITHER a seed-label workshop OR a garden-observation walk. Goal: help visitors learn about plants. Partner turn 1: “What should visitors do during School Garden Day?” Student turn 2: answer and ask one relevant follow-up. Partner turn 3: “I would choose the garden-observation walk. What could visitors learn from your activity?” Student turn 4: respond to the exact question, acknowledging the partner’s activity as appropriate. Then deliver a distinct oral mini-presentation, without prompts.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Use a fresh nonleading garden task to remediate missing responsive turn-taking, idea-reason link or concrete example. Do not award mastery on a memorized second reading speech. Accommodation decisions remain individualized and reviewed by a human."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-014/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:0b790a847db956bad278f7b4e970f260b74190869397fcc9e1fc9095beb82a5e",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-014-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-014-ev-01",
+        "mode": "fixe",
+        "titre": "Mastery B — School Garden Day",
+        "consigne": "INDEPENDENT ASSESSMENT B. In a different fictional context, discuss a garden-day proposal with a partner and then independently present your proposal with a reason and concrete example. Create a fresh idea; do not merely repeat the Reading Day speech.",
+        "stimulus": "Fixed scenario: A school will hold a Garden Day and can choose EITHER a seed-label workshop OR a garden-observation walk. Goal: help visitors learn about plants. Partner turn 1: “What should visitors do during School Garden Day?” Student turn 2: answer and ask one relevant follow-up. Partner turn 3: “I would choose the garden-observation walk. What could visitors learn from your activity?” Student turn 4: respond to the exact question, acknowledging the partner’s activity as appropriate. Then deliver a distinct oral mini-presentation, without prompts.",
+        "reponse_attendue": "One model, NOT to be given during assessment: “I suggest the seed-label workshop. Which activity would you choose?” / “They could learn the names of plants and where the seeds belong. A walk would also help them look closely at plants.” Then: “I recommend a seed-label workshop because clear labels can help visitors identify plants. For example, learners could label three seed trays with plant names.” Observation-walk proposals are equally correct if supported. A reasonable fictional example is accepted; do not require specialist botany knowledge.",
+        "criteres": [
+          "M1: Learner answers both fixed partner questions contingently, with accurate uptake of their meanings.",
+          "M2: Learner yields a turn, asks at least one relevant question, and sustains a genuine four-turn exchange.",
+          "M3: Mini-presentation states a comprehensible choice and a relevant explanatory reason.",
+          "M4: Mini-presentation provides one specific plausible example supporting that reason.",
+          "M5: English is intelligible and both parts are produced without directive lexical/content help during assessment (agreed nondirective access supports allowed)."
+        ],
+        "feedback": "Use a fresh nonleading garden task to remediate missing responsive turn-taking, idea-reason link or concrete example. Do not award mastery on a memorized second reading speech. Accommodation decisions remain individualized and reviewed by a human.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "representation": "production orale interactive observée avec partenaire; mini-présentation orale lorsque spécifiée; trace écrite par évaluateur",
+        "cible_observable": "autonomous mastery observation B, different setting and new idea; observation directe de la réponse orale et de la cohérence argumentative en contexte interactif",
+        "variations_permises": "Choose from the TWO specified garden activities and supply original coherent details. Partner prompts and assessment dimensions fixed; physical setting, pace and approved access supports may vary.",
+        "contraintes_invariables": [
+          "phrases du partenaire fixées comme stimulus",
+          "réponses de l’élève évaluées par la grille, non par mémorisation mot à mot",
+          "aucun accent natif exigé",
+          "aucun récit personnel requis",
+          "aides non directives préparées avant la passation",
+          "pas de génération IA libre pour noter"
+        ],
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

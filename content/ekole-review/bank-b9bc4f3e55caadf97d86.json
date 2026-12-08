@@ -1,0 +1,643 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-fls-006-import",
+  "title": "Import à qualifier · qc-pri-fls-006",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-fls-006",
+    "family_id": "qc-pri-fls-006-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-fls-006-q-001",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce bref texte. 1) De quoi parle-t-il ? 2) Où Paul va-t-il ? 3) Avec qui joue-t-il ? Indique les mots utiles à une réponse.",
+      "stimulus": "« Paul met son manteau. Il sort dans la cour de son école. Il joue au ballon avec Sara. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si seule la mention du manteau est donnée comme sujet, demander après l’essai de retrouver l’action finale; si le lieu est inventé, pointer « dans la cour »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-001",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis ce bref texte. 1) De quoi parle-t-il ? 2) Où Paul va-t-il ? 3) Avec qui joue-t-il ? Indique les mots utiles à une réponse.",
+        "stimulus": "« Paul met son manteau. Il sort dans la cour de son école. Il joue au ballon avec Sara. »",
+        "reponse_attendue": "1) Paul sort jouer au ballon (dans la cour de l’école) : sujet général. 2) Dans la cour de son école, indice « dans la cour de son école ». 3) Avec Sara, indice « avec Sara ». Paraphrases fidèles acceptées.",
+        "criteres": [
+          "Idée globale = sortie pour jouer au ballon, pas simple mention du manteau.",
+          "Lieu exact : cour de son école.",
+          "Partenaire identifié : Sara.",
+          "Au moins un indice de la phrase est montré."
+        ],
+        "feedback": "Si seule la mention du manteau est donnée comme sujet, demander après l’essai de retrouver l’action finale; si le lieu est inventé, pointer « dans la cour ».",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "court récit écrit, réponse orale ou écrite et repérage; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Agrandir les caractères, segmenter visuellement les lignes sans modifier mots ni ordre.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-002",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis le texte. 1) Qu’est-ce qu’elles préparent ? 2) Combien de pommes utilisent-elles ? 3) Où rangent-elles le bol ? Trouve les mots qui donnent ces informations.",
+      "stimulus": "« Dimanche, Zoé prépare une salade de fruits avec sa tante. Elles coupent deux pommes et une poire. Elles rangent le bol au réfrigérateur. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse est « deux poires », relire l’ordre « deux pommes et une poire » et demander de montrer le groupe nominal correspondant."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-002",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis le texte. 1) Qu’est-ce qu’elles préparent ? 2) Combien de pommes utilisent-elles ? 3) Où rangent-elles le bol ? Trouve les mots qui donnent ces informations.",
+        "stimulus": "« Dimanche, Zoé prépare une salade de fruits avec sa tante. Elles coupent deux pommes et une poire. Elles rangent le bol au réfrigérateur. »",
+        "reponse_attendue": "1) Une salade de fruits; indice dans la première phrase. 2) Deux pommes; indice « deux pommes ». 3) Au réfrigérateur; indice dernière phrase. Ne pas confondre le bol et la poire.",
+        "criteres": [
+          "L’activité principale est nommée : préparation d’une salade de fruits.",
+          "La quantité de pommes est exactement 2.",
+          "Le lieu du bol est exactement le réfrigérateur.",
+          "La réponse est appuyée par un groupe de mots du passage."
+        ],
+        "feedback": "Si la réponse est « deux poires », relire l’ordre « deux pommes et une poire » et demander de montrer le groupe nominal correspondant.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "texte pratique narratif et recherche de trois faits; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Réponse par nombres écrits ou mots; variation de présentation seulement.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-003",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis. 1) Quelle activité fait la classe ? 2) Quel jour ? 3) Que regardent les enfants ? 4) Que font-ils après la visite ?",
+      "stimulus": "« La classe visite le musée mardi. Les enfants regardent une grande maquette de bateau. Après la visite, ils prennent une collation dans le jardin. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève décrit une promenade en bateau, relever « maquette » et comparer un objet miniature à un vrai véhicule sans ajouter de faits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-003",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis. 1) Quelle activité fait la classe ? 2) Quel jour ? 3) Que regardent les enfants ? 4) Que font-ils après la visite ?",
+        "stimulus": "« La classe visite le musée mardi. Les enfants regardent une grande maquette de bateau. Après la visite, ils prennent une collation dans le jardin. »",
+        "reponse_attendue": "1) Elle visite un musée. 2) Mardi. 3) Une grande maquette de bateau. 4) Ils prennent une collation dans le jardin. Indices : « musée mardi », « maquette de bateau », « Après la visite ».",
+        "criteres": [
+          "Sens général = visite d’un musée.",
+          "Jour exact : mardi.",
+          "Objet exact : maquette de bateau et non bateau naviguant.",
+          "Après la visite = collation au jardin, pas visite prolongée."
+        ],
+        "feedback": "Si l’élève décrit une promenade en bateau, relever « maquette » et comparer un objet miniature à un vrai véhicule sans ajouter de faits.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "récit de visite et connecteur temporel; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Lecture silencieuse ou à voix haute volontaire; pas d’exigence sur l’accent.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-004",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis le message. 1) Quel moyen de transport est décrit ? 2) À quelle heure arrive-t-il ? 3) Où s’arrête-t-il ? 4) Va-t-il à la piscine ? Cite un indice.",
+      "stimulus": "« Dans un petit village, un autobus jaune arrive à sept heures trente. Il passe devant la mairie, puis s’arrête à l’école. Il ne va pas à la piscine. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse dit qu’il va à la piscine, souligner la négation « ne … pas » lors d’un retour formatif et retester sur une autre phrase."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-004",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis le message. 1) Quel moyen de transport est décrit ? 2) À quelle heure arrive-t-il ? 3) Où s’arrête-t-il ? 4) Va-t-il à la piscine ? Cite un indice.",
+        "stimulus": "« Dans un petit village, un autobus jaune arrive à sept heures trente. Il passe devant la mairie, puis s’arrête à l’école. Il ne va pas à la piscine. »",
+        "reponse_attendue": "1) Un autobus jaune. 2) Sept heures trente. 3) À l’école. 4) Non, indice exact « Il ne va pas à la piscine ». La mairie est un lieu de passage, pas l’arrêt final.",
+        "criteres": [
+          "Sujet identifié comme trajet d’autobus.",
+          "Heure exacte : 7 h 30.",
+          "Arrêt à l’école distinct du passage devant la mairie.",
+          "Négation correctement interprétée : ne va pas à la piscine."
+        ],
+        "feedback": "Si la réponse dit qu’il va à la piscine, souligner la négation « ne … pas » lors d’un retour formatif et retester sur une autre phrase.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "petit avis de transport; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Heure écrite en chiffres ou mots; texte écrit inchangé.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-005",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis. 1) Quel est le sujet du message ? 2) Quel matériel se trouve dans la boîte ? 3) Y a-t-il des crayons ? 4) Où est placée la boîte ? Justifie une réponse.",
+      "stimulus": "« Maya apporte une boîte bleue à l’atelier. La boîte contient quatre pinceaux, mais aucun crayon. L’animateur place la boîte sur une table près de la fenêtre. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la boîte est dite remplie de crayons, relire « mais aucun crayon »; l’élève corrige ensuite sur un exemple inédit."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-005",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis. 1) Quel est le sujet du message ? 2) Quel matériel se trouve dans la boîte ? 3) Y a-t-il des crayons ? 4) Où est placée la boîte ? Justifie une réponse.",
+        "stimulus": "« Maya apporte une boîte bleue à l’atelier. La boîte contient quatre pinceaux, mais aucun crayon. L’animateur place la boîte sur une table près de la fenêtre. »",
+        "reponse_attendue": "1) Maya apporte du matériel à un atelier; la boîte est déposée sur une table. 2) Quatre pinceaux. 3) Non, « mais aucun crayon ». 4) Sur une table près de la fenêtre. Aucun ajout sur un dessin réalisé.",
+        "criteres": [
+          "Activité principale reliée à l’atelier et à la boîte.",
+          "Contenu exact : quatre pinceaux.",
+          "La négation « aucun crayon » est respectée.",
+          "Le lieu final de la boîte est exact.",
+          "Un segment du texte justifie un des détails."
+        ],
+        "feedback": "Si la boîte est dite remplie de crayons, relire « mais aucun crayon »; l’élève corrige ensuite sur un exemple inédit.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "description et connecteur de contraste; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "La réponse peut être dictée à un scribe neutre; aucun point sur la calligraphie.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-006",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis le récit. 1) Résume ce qui arrive. 2) Où la gourde n’est-elle pas ? 3) Où Noah la trouve-t-il ? 4) À qui la rend-il ? Montre la phrase qui confirme sa découverte.",
+      "stimulus": "« Noah cherche la gourde de sa sœur. Il regarde dans le sac de sport, mais elle n’y est pas. Il trouve la gourde sous le banc du vestiaire. Il la rapporte à sa sœur. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond « dans le sac », attirer après essai l’attention sur « mais elle n’y est pas » et comparer chercher et trouver."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-006",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis le récit. 1) Résume ce qui arrive. 2) Où la gourde n’est-elle pas ? 3) Où Noah la trouve-t-il ? 4) À qui la rend-il ? Montre la phrase qui confirme sa découverte.",
+        "stimulus": "« Noah cherche la gourde de sa sœur. Il regarde dans le sac de sport, mais elle n’y est pas. Il trouve la gourde sous le banc du vestiaire. Il la rapporte à sa sœur. »",
+        "reponse_attendue": "1) Noah cherche, trouve et rapporte la gourde de sa sœur. 2) Pas dans le sac de sport. 3) Sous le banc du vestiaire. 4) À sa sœur. Indice : « Il trouve la gourde sous le banc du vestiaire. »",
+        "criteres": [
+          "Sens global inclut recherche et découverte.",
+          "Lieu exclu = sac de sport.",
+          "Lieu de découverte = sous le banc du vestiaire.",
+          "Destinataire correct = sœur de Noah.",
+          "Preuve localisée dans la troisième phrase."
+        ],
+        "feedback": "Si l’élève répond « dans le sac », attirer après essai l’attention sur « mais elle n’y est pas » et comparer chercher et trouver.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "récit à référents pronominaux; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Temps flexible; possibilité de marquer la ligne suivie sans fournir le lieu.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-007",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis l’avis. 1) Quel service est annoncé ? 2) Quand ouvre-t-il ? 3) Combien de livres peut emprunter chaque enfant ? 4) Quand faut-il les rapporter ? 5) Est-il ouvert jeudi ?",
+      "stimulus": "« Le club de lecture ouvre mercredi après l’école. Chaque enfant peut emprunter un livre. Les livres doivent revenir lundi. Le club ferme jeudi pour une réunion. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’enfant dit « jeudi ouvert », pointer ensuite la forme « ferme jeudi » et reformuler une règle sur le service."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-007",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis l’avis. 1) Quel service est annoncé ? 2) Quand ouvre-t-il ? 3) Combien de livres peut emprunter chaque enfant ? 4) Quand faut-il les rapporter ? 5) Est-il ouvert jeudi ?",
+        "stimulus": "« Le club de lecture ouvre mercredi après l’école. Chaque enfant peut emprunter un livre. Les livres doivent revenir lundi. Le club ferme jeudi pour une réunion. »",
+        "reponse_attendue": "1) Un club de lecture et son prêt de livres. 2) Mercredi après l’école. 3) Un livre. 4) Lundi. 5) Non, il ferme jeudi. Indices exacts dans les quatre phrases.",
+        "criteres": [
+          "Service identifié, non confondu avec une vente.",
+          "Ouverture : mercredi après l’école.",
+          "Quantité : un livre par enfant.",
+          "Retour prévu lundi.",
+          "Fermeture jeudi correctement comprise."
+        ],
+        "feedback": "Si l’enfant dit « jeudi ouvert », pointer ensuite la forme « ferme jeudi » et reformuler une règle sur le service.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "avis fonctionnel avec dates de la semaine; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Aucune conversion en dates calendaires; les jours donnés restent fixes.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-008",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis cette affiche. 1) Qu’annonce-t-elle ? 2) Quand commence l’activité ? 3) Qu’apporte chaque élève ? 4) Les élèves doivent-ils apporter un costume ? 5) Combien de temps dure l’atelier ? Montre un indice.",
+      "stimulus": "« Au centre culturel, une affiche annonce un atelier de théâtre samedi à quinze heures. Les élèves doivent venir avec une bouteille d’eau. Les costumes sont prêtés sur place. L’atelier dure quarante minutes. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’enfant pense devoir apporter un costume, distinguer « doivent venir avec » de « sont prêtés sur place »; cette activité prépare les preuves, n’en tient pas lieu."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-008",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "Lis cette affiche. 1) Qu’annonce-t-elle ? 2) Quand commence l’activité ? 3) Qu’apporte chaque élève ? 4) Les élèves doivent-ils apporter un costume ? 5) Combien de temps dure l’atelier ? Montre un indice.",
+        "stimulus": "« Au centre culturel, une affiche annonce un atelier de théâtre samedi à quinze heures. Les élèves doivent venir avec une bouteille d’eau. Les costumes sont prêtés sur place. L’atelier dure quarante minutes. »",
+        "reponse_attendue": "1) Atelier de théâtre au centre culturel. 2) Samedi à quinze heures. 3) Une bouteille d’eau. 4) Non : les costumes sont prêtés sur place. 5) Quarante minutes. Toute réponse paraphrasée exacte est admise.",
+        "criteres": [
+          "Sens global : annonce d’atelier de théâtre.",
+          "Jour et heure exacts.",
+          "Matériel personnel exact : bouteille d’eau.",
+          "Costumes fournis et non à apporter.",
+          "Durée : quarante minutes.",
+          "Au moins un mot ou groupe de mots est montré."
+        ],
+        "feedback": "Si l’enfant pense devoir apporter un costume, distinguer « doivent venir avec » de « sont prêtés sur place »; cette activité prépare les preuves, n’en tient pas lieu.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "affiche fonctionnelle, informations croisées; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Taille de police et temps modulables, aucun changement des faits ou questions.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-009",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME A. Lis seul le texte inconnu. Réponds : 1) De quoi parle l’histoire dans son ensemble ? 2) Quel livre Lina choisit-elle ? 3) À quelle heure participe-t-elle à un atelier ? 4) Quel animal dessine-t-elle et avec quel crayon ? 5) Montre les mots qui soutiennent au moins une de tes réponses.",
+      "stimulus": "TEXTE INCONNU A — « Une matinée à la bibliothèque » : « Samedi matin, Lina va à la bibliothèque du quartier avec son père. Elle rapporte deux livres et choisit un livre sur les oiseaux. La bibliothécaire lui propose aussi une histoire sur la mer, mais Lina garde le livre sur les oiseaux. À onze heures, Lina participe à un atelier de dessin. Elle dessine un hibou avec un crayon bleu. Avant de partir, elle place son nouveau livre dans son sac. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après l’épreuve seulement : si l’histoire sur la mer est confondue avec le choix de Lina, revoir « propose aussi… mais Lina garde… » sur un texte d’entraînement différent. Ne pas corriger pendant la démonstration."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-009",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME A. Lis seul le texte inconnu. Réponds : 1) De quoi parle l’histoire dans son ensemble ? 2) Quel livre Lina choisit-elle ? 3) À quelle heure participe-t-elle à un atelier ? 4) Quel animal dessine-t-elle et avec quel crayon ? 5) Montre les mots qui soutiennent au moins une de tes réponses.",
+        "stimulus": "TEXTE INCONNU A — « Une matinée à la bibliothèque » : « Samedi matin, Lina va à la bibliothèque du quartier avec son père. Elle rapporte deux livres et choisit un livre sur les oiseaux. La bibliothécaire lui propose aussi une histoire sur la mer, mais Lina garde le livre sur les oiseaux. À onze heures, Lina participe à un atelier de dessin. Elle dessine un hibou avec un crayon bleu. Avant de partir, elle place son nouveau livre dans son sac. »",
+        "reponse_attendue": "1) Visite de Lina à la bibliothèque : elle rapporte/choisit des livres et participe à un atelier de dessin. 2) Livre sur les oiseaux (pas histoire sur la mer, seulement proposée). 3) À onze heures. 4) Un hibou avec un crayon bleu. 5) Indice recevable : « choisit un livre sur les oiseaux », « À onze heures », ou « dessine un hibou avec un crayon bleu ». Corrigé verrouillé; accepter tout équivalent fidèle, ne pas pénaliser faute de grammaire en réponse.",
+        "criteres": [
+          "M1 Sens global : activité principale et au moins un événement central de la visite sont correctement compris.",
+          "M2 Détail 1 exact : livre sur les oiseaux, distinction entre proposition et choix.",
+          "M3 Détail 2 exact : onze heures.",
+          "M4 Détail 3 exact : hibou avec crayon bleu (animal et couleur).",
+          "M5 Indice écrit précis localisé et aucune invention qui contredit le texte.",
+          "M6 Lecture autonome : aucune paraphrase ou lecture intégrale du passage par l’adulte pendant l’épreuve."
+        ],
+        "feedback": "Après l’épreuve seulement : si l’histoire sur la mer est confondue avec le choix de Lina, revoir « propose aussi… mais Lina garde… » sur un texte d’entraînement différent. Ne pas corriger pendant la démonstration.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "texte narratif inconnu, réponses orales/écrites et repérage; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Présentation grossie, temps et réponse adaptée sans indice; l’adulte peut lire la consigne, jamais le passage entier en substitut.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture.",
+        "preuve_maitrise": "Preuve A : nouvelle narration de bibliothèque; différente du contexte B et de tous les textes d’enseignement."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-006-q-010",
+      "course_ref": "qc-pri-fls-006",
+      "objective_ref": "qc-pri-fls-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME B. Lis seul ce deuxième texte, différent du premier. Réponds : 1) De quoi parle-t-il dans son ensemble ? 2) Combien de laitues le groupe plante-t-il ? 3) Qui fournit les arrosoirs ? 4) À quelle heure le groupe fait-il une pause et où ? 5) Appuie au moins une réponse sur les mots exacts du texte.",
+      "stimulus": "TEXTE INCONNU B — « Le jardin du quartier » : « Dimanche, Malik retrouve ses voisins dans le jardin du quartier. Le groupe plante quatre jeunes laitues dans une grande boîte de terre. Malik apporte une petite pelle, mais les voisins fournissent les arrosoirs. Après la plantation, les enfants installent une étiquette jaune devant les laitues. À midi, tout le monde fait une pause à l’ombre d’un arbre. Avant de partir, Malik range sa pelle dans son sac. Les arrosoirs restent dans le jardin. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après l’épreuve seulement : si l’élève répond que Malik fournit les arrosoirs, comparer « apporte une petite pelle » à « les voisins fournissent les arrosoirs » dans une nouvelle pratique, puis planifier une autre preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa79c924d678b7222e97cb3d80ed6d41dc78aa6186a77b8d3cee78d56b7f8436",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-006-q-010",
+        "objectif_id": "obj-1",
+        "family_id": "qc-pri-fls-006-ev-01",
+        "critere_id": "crit-1",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME B. Lis seul ce deuxième texte, différent du premier. Réponds : 1) De quoi parle-t-il dans son ensemble ? 2) Combien de laitues le groupe plante-t-il ? 3) Qui fournit les arrosoirs ? 4) À quelle heure le groupe fait-il une pause et où ? 5) Appuie au moins une réponse sur les mots exacts du texte.",
+        "stimulus": "TEXTE INCONNU B — « Le jardin du quartier » : « Dimanche, Malik retrouve ses voisins dans le jardin du quartier. Le groupe plante quatre jeunes laitues dans une grande boîte de terre. Malik apporte une petite pelle, mais les voisins fournissent les arrosoirs. Après la plantation, les enfants installent une étiquette jaune devant les laitues. À midi, tout le monde fait une pause à l’ombre d’un arbre. Avant de partir, Malik range sa pelle dans son sac. Les arrosoirs restent dans le jardin. »",
+        "reponse_attendue": "1) Malik et ses voisins plantent des laitues au jardin du quartier et organisent la suite de leur activité. 2) Quatre jeunes laitues, indice « plante quatre jeunes laitues ». 3) Les voisins, indice « les voisins fournissent les arrosoirs ». 4) À midi, à l’ombre d’un arbre, indice « À midi… à l’ombre d’un arbre ». 5) Citation ou pointage exact de l’un de ces groupes. Pelle apportée par Malik, arrosoirs fournis et laissés au jardin : ne pas les confondre.",
+        "criteres": [
+          "M1 Sens global : plantation collective dans le jardin du quartier correctement résumée.",
+          "M2 Détail 1 exact : quatre laitues.",
+          "M3 Détail 2 exact : arrosoirs fournis par les voisins et non par Malik.",
+          "M4 Détail 3 exact : pause à midi à l’ombre d’un arbre.",
+          "M5 Au moins un indice textuel précis et aucune information qui contredit le passage.",
+          "M6 Lecture autonome, sans aide sur les faits ni lecture intégrale du texte par l’évaluateur."
+        ],
+        "feedback": "Après l’épreuve seulement : si l’élève répond que Malik fournit les arrosoirs, comparer « apporte une petite pelle » à « les voisins fournissent les arrosoirs » dans une nouvelle pratique, puis planifier une autre preuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "texte narratif informatif inédit, réponses orales/écrites et indice; texte écrit lu par l’apprenant avec réponse orale, écrite ou pointée, et indication d’un indice du passage",
+        "variations_permises": "Mêmes accommodations d’accès non directives qu’en A. Aucun changement de texte ou de corrigé sans nouvelle revue humaine.",
+        "limites_variation": "Stimulus écrit, questions, faits et corrigé verrouillés. Les paraphrases exactes sont admises; aucune génération libre, aucun nouveau fait ajouté.",
+        "acces_et_integrite": "Texte écrit accessible; consigne lisible par adulte, réponse orale/écrite/pointage sans indice de contenu. Ne pas lire le texte inconnu intégralement à la place du lecteur lors de la preuve de lecture.",
+        "preuve_maitrise": "Preuve B : jardin collectif; contexte et questions différents de la bibliothèque, sans texte partagé."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

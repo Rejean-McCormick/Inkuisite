@@ -1,0 +1,777 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ap-002-import",
+  "title": "Import à qualifier · qc-pri-ap-002",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ap-002",
+    "family_id": "qc-pri-ap-002-ev-01",
+    "objectif_observable": "Expérimenter des gestes, supports et procédés plastiques de façon sûre.",
+    "preuve_attendue": "Produire une planche d’essais légendée et comparer les effets.",
+    "controle_generation": "Scénarios verrouillés, aucun tirage IA libre; chaque changement de matériau, stimulus ou grille requiert une revue humaine.",
+    "statut": "a_revoir"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ap-002-q-001",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Observe la fiche décrite puis exécute un court essai : avec un crayon de mine sur papier, fais quatre petits traits. Nomme l'outil, le support, le geste, une technique possible et la trace obtenue. Dicter les légendes est permis.",
+      "stimulus": "Fiche de départ : sur du papier blanc, quatre marques droites grises espacées ont été tracées avec un crayon de mine. Aucun autre matériau n'est requis.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si « crayon » apparaît sous geste : le crayon est l'objet; décris plutôt le mouvement de ta main. Si les traits se touchent, écris ce que tu vois vraiment."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Nommer ce qui agit et ce qui reste",
+        "consigne": "Observe la fiche décrite puis exécute un court essai : avec un crayon de mine sur papier, fais quatre petits traits. Nomme l'outil, le support, le geste, une technique possible et la trace obtenue. Dicter les légendes est permis.",
+        "stimulus": "Fiche de départ : sur du papier blanc, quatre marques droites grises espacées ont été tracées avec un crayon de mine. Aucun autre matériau n'est requis.",
+        "reponse_attendue": "Production : quatre petits traits observables. Légende adéquate : outil = crayon de mine, support = papier blanc, geste = tirer le crayon à quatre reprises, technique = tracé de traits parallèles ou hachures courtes, trace = quatre segments gris distincts (ou formulation fidèle aux marques réalisées). Ne pas confondre outil et geste.",
+        "criteres": [
+          "Une trace produite sans danger sur le support prescrit.",
+          "Outil, geste, support et trace nommés dans les bonnes catégories.",
+          "Technique décrite comme procédé et non comme qualité esthétique."
+        ],
+        "feedback": "Si « crayon » apparaît sous geste : le crayon est l'objet; décris plutôt le mouvement de ta main. Si les traits se touchent, écris ce que tu vois vraiment.",
+        "difficulte": "initial",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-002",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sur papier lisse avec le même crayon, trace deux bandes : quatre traits espacés puis dix traits rapprochés, de longueur comparable. Légende les deux et compare la part d'espace blanc visible.",
+      "stimulus": "Deux rectangles de taille similaire, un crayon à mine; ne change ni le papier ni l'outil; conserve une pression douce.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la densité ne diffère pas comme prévu, montre exactement pourquoi (traits déplacés, longueurs variables) et refais deux bandes à dimensions comparables."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Comparer deux densités",
+        "consigne": "Sur papier lisse avec le même crayon, trace deux bandes : quatre traits espacés puis dix traits rapprochés, de longueur comparable. Légende les deux et compare la part d'espace blanc visible.",
+        "stimulus": "Deux rectangles de taille similaire, un crayon à mine; ne change ni le papier ni l'outil; conserve une pression douce.",
+        "reponse_attendue": "Deux bandes distinctes; celle de dix traits resserrés devrait souvent laisser moins de blanc si les dimensions et longueurs sont comparables, mais la formulation doit se fonder sur l'observation effective. Légende : même outil/support, espacement et répétition changés; comparaison de densité.",
+        "criteres": [
+          "Deux essais et légendes décrivant nombres ou espacements.",
+          "Propriété observée comparée sans jugement de goût.",
+          "Distinguer variation de répétition/espacement d’un changement d’outil.",
+          "Respect d’une pression douce."
+        ],
+        "feedback": "Si la densité ne diffère pas comme prévu, montre exactement pourquoi (traits déplacés, longueurs variables) et refais deux bandes à dimensions comparables.",
+        "difficulte": "initial",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-003",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais des hachures horizontales et verticales en deux cases avec le même crayon sur le même papier. Note quel geste change et quelle propriété est visible.",
+      "stimulus": "Feuille avec deux cases vides marquées H et V; outil = crayon à mine, support = papier lisse.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu compares seulement « beau/moins beau », décris une propriété qui se voit : ici la direction des lignes."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Deux directions de hachures",
+        "consigne": "Fais des hachures horizontales et verticales en deux cases avec le même crayon sur le même papier. Note quel geste change et quelle propriété est visible.",
+        "stimulus": "Feuille avec deux cases vides marquées H et V; outil = crayon à mine, support = papier lisse.",
+        "reponse_attendue": "H montre des marques essentiellement horizontales et V essentiellement verticales; légende : direction du geste modifiée; effet = orientation des lignes. Les variations d'épaisseur ne constituent pas un corrigé obligatoire.",
+        "criteres": [
+          "Deux séries de marques dans les orientations demandées.",
+          "Geste et trace correctement distingués.",
+          "Comparaison cite l’orientation et reconnaît le maintien de l’outil/support."
+        ],
+        "feedback": "Si tu compares seulement « beau/moins beau », décris une propriété qui se voit : ici la direction des lignes.",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-004",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Avec le même feutre lavable approprié aux enfants, compare un geste de tapotement léger à un geste glissé sur le même carton. Produis les deux marques, annote et explique la différence observée.",
+      "stimulus": "Carton clair et feutre lavable scolaire sélectionnés par l'adulte; case A = tapoter, case B = glisser; si sensibilités, substitution autorisée au crayon sur papier dans les deux cases.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Un point qui devient une petite tache reste acceptable si tu le décris comme tel. Évite de conclure que l'une des deux techniques est « meilleure »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Pointiller et tracer",
+        "consigne": "Avec le même feutre lavable approprié aux enfants, compare un geste de tapotement léger à un geste glissé sur le même carton. Produis les deux marques, annote et explique la différence observée.",
+        "stimulus": "Carton clair et feutre lavable scolaire sélectionnés par l'adulte; case A = tapoter, case B = glisser; si sensibilités, substitution autorisée au crayon sur papier dans les deux cases.",
+        "reponse_attendue": "A : marques plutôt ponctuelles, B : marques plutôt allongées; la description doit correspondre aux traces réelles. Outil/support constants; geste différent. Aucune qualité esthétique n’est exigée.",
+        "criteres": [
+          "Gestes distincts, sûrs et observés.",
+          "Traces et légendes fidèles à la production.",
+          "Comparaison fonde la différence sur forme, continuité ou longueur."
+        ],
+        "feedback": "Un point qui devient une petite tache reste acceptable si tu le décris comme tel. Évite de conclure que l'une des deux techniques est « meilleure ».",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-005",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Avec un crayon de cire scolaire et un geste de lignes courtes, fais une série sur papier lisse et une série sur papier légèrement texturé. Légende et constate une différence ou une absence de différence.",
+      "stimulus": "Deux papiers de format semblable fournis par l'adulte, non abrasifs, l'un lisse, l'autre à grain fin; même crayon de cire, pression légère, six traits sur chacun.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ne devine pas « ce que le papier texturé doit faire » : examine les deux productions; si les gestes ont beaucoup varié, signale cette limite."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Essai de support",
+        "consigne": "Avec un crayon de cire scolaire et un geste de lignes courtes, fais une série sur papier lisse et une série sur papier légèrement texturé. Légende et constate une différence ou une absence de différence.",
+        "stimulus": "Deux papiers de format semblable fournis par l'adulte, non abrasifs, l'un lisse, l'autre à grain fin; même crayon de cire, pression légère, six traits sur chacun.",
+        "reponse_attendue": "Deux séries vérifiables; la variable intentionnelle est le support; l’élève observe et signale une éventuelle différence de continuité, texture ou densité, ou affirme sincèrement qu'aucune différence claire n'est visible. Aucune règle universelle sur la texture n'est attendue.",
+        "criteres": [
+          "Deux supports et un geste semblable documentés.",
+          "Nomme le support comme variable modifiée.",
+          "Rapporte des propriétés réelles, y compris « pas de différence notable ».",
+          "Manipulation non abrasive et sûre."
+        ],
+        "feedback": "Ne devine pas « ce que le papier texturé doit faire » : examine les deux productions; si les gestes ont beaucoup varié, signale cette limite.",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-006",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis la situation puis effectue une version corrigée sur deux cases au crayon à mine; explique ce qui est devenu comparable.",
+      "stimulus": "Situation fictive : en A, une personne trace des points rouges au feutre sur carton; en B, elle trace des lignes grises au crayon sur papier lisse. Elle dit « c'est uniquement le geste qui produit la différence ». Matériel corrigé disponible : crayon à mine et papier lisse.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Lorsque plusieurs éléments changent, on ne sait plus lequel explique un effet. Garde les conditions fixes et réessaie."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Reconnaître une comparaison ambiguë",
+        "consigne": "Lis la situation puis effectue une version corrigée sur deux cases au crayon à mine; explique ce qui est devenu comparable.",
+        "stimulus": "Situation fictive : en A, une personne trace des points rouges au feutre sur carton; en B, elle trace des lignes grises au crayon sur papier lisse. Elle dit « c'est uniquement le geste qui produit la différence ». Matériel corrigé disponible : crayon à mine et papier lisse.",
+        "reponse_attendue": "Relever qu'outil, couleur, support et geste ont changé; on ne peut pas attribuer l'effet au seul geste. Produire une paire avec crayon/papier identiques et deux gestes, puis expliquer que le geste est la différence intentionnelle. Comparer la trace réelle.",
+        "criteres": [
+          "Reconnaît au moins deux changements simultanés et la limite causale.",
+          "Produit deux traces avec outil et support constants.",
+          "Justifie prudemment la différence par une observation."
+        ],
+        "feedback": "Lorsque plusieurs éléments changent, on ne sait plus lequel explique un effet. Garde les conditions fixes et réessaie.",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-007",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sur la même feuille et avec un crayon à mine, dessine d'un côté six petits traits et de l'autre six traits plus longs. Garde le même geste de glissement doux; compare les longueurs produites.",
+      "stimulus": "Feuille blanche avec deux cases identiques, même crayon; aucun modèle artistique fourni.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "L'effet attendu est la longueur des lignes, non leur qualité artistique. Si tu n'observes pas de différence, ajuste volontairement l'amplitude au nouvel essai."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Agrandir ou réduire le mouvement",
+        "consigne": "Sur la même feuille et avec un crayon à mine, dessine d'un côté six petits traits et de l'autre six traits plus longs. Garde le même geste de glissement doux; compare les longueurs produites.",
+        "stimulus": "Feuille blanche avec deux cases identiques, même crayon; aucun modèle artistique fourni.",
+        "reponse_attendue": "Les marques de la deuxième case occupent généralement une plus grande longueur si l'instruction a été suivie. La légende précise amplitude du geste et longueur de la trace; observation directe requise.",
+        "criteres": [
+          "Six traces dans chaque case et écart de longueur observable.",
+          "Associe amplitude du geste à longueur des marques dans cet essai.",
+          "Légendes sûres et sans évaluation de goût."
+        ],
+        "feedback": "L'effet attendu est la longueur des lignes, non leur qualité artistique. Si tu n'observes pas de différence, ajuste volontairement l'amplitude au nouvel essai.",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-008",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Avec un feutre lavable autorisé sur carton, explore deux répartitions de points : espacés et rapprochés, en gardant le même geste de tapotement léger. Légende les zones et compare leur occupation de surface.",
+      "stimulus": "Carton clair et feutre lavable adaptés; deux carrés égaux; éviter toute pression forte ou contact avec la peau.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Le pointillage correspond au procédé; « plus serré » décrit ce qu'on voit. Si tu as modifié le feutre aussi, refais l'essai avec le même."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Motif de points rapprochés ou éloignés",
+        "consigne": "Avec un feutre lavable autorisé sur carton, explore deux répartitions de points : espacés et rapprochés, en gardant le même geste de tapotement léger. Légende les zones et compare leur occupation de surface.",
+        "stimulus": "Carton clair et feutre lavable adaptés; deux carrés égaux; éviter toute pression forte ou contact avec la peau.",
+        "reponse_attendue": "Deux ensembles ponctuels; l'élève décrit un espacement différent et, selon la réalisation, une occupation visuelle plus concentrée dans la zone serrée. Même outil/support et geste de base; l'espacement varie.",
+        "criteres": [
+          "Deux répartitions effectivement distinctes.",
+          "Espacement documenté; aucune exigence de nombre exact si effet perceptible.",
+          "Comparaison se rapporte à une différence visible et évite la supériorité esthétique."
+        ],
+        "feedback": "Le pointillage correspond au procédé; « plus serré » décrit ce qu'on voit. Si tu as modifié le feutre aussi, refais l'essai avec le même.",
+        "difficulte": "intermediaire",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-009",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Pour un marque-page fictif, choisis un effet que tu veux explorer (zone discontinue ou continue). Fais une première trace, puis change un geste pour obtenir un effet distinct sur le même papier et avec le même crayon. Légende et compare.",
+      "stimulus": "Feuille blanche et crayon à mine; intention exprimée librement par l'élève. Aucune œuvre modèle ni style imposé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ta préférence peut guider le projet, mais l'évaluation porte sur ton expérience et ta description vérifiable."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Adapter une technique à une intention",
+        "consigne": "Pour un marque-page fictif, choisis un effet que tu veux explorer (zone discontinue ou continue). Fais une première trace, puis change un geste pour obtenir un effet distinct sur le même papier et avec le même crayon. Légende et compare.",
+        "stimulus": "Feuille blanche et crayon à mine; intention exprimée librement par l'élève. Aucune œuvre modèle ni style imposé.",
+        "reponse_attendue": "Deux traces distinctes produites et identifiables; une intention exprimée (« je voulais tester un effet discontinu »), deux légendes; comparaison de continuité, forme, densité ou direction réellement visible. La préférence de l'élève n'est pas notée.",
+        "criteres": [
+          "Choix intentionnel formulé avant ou pendant l'essai.",
+          "Variation du geste observable à outil/support constants.",
+          "Comparaison sur des propriétés et non sur un goût."
+        ],
+        "feedback": "Ta préférence peut guider le projet, mais l'évaluation porte sur ton expérience et ta description vérifiable.",
+        "difficulte": "transfert",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-010",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Produis quatre cases avec le même crayon de cire : sur papier lisse et sur papier à grain fin, fais à chaque fois des petits traits courts puis des traits longs. Compare une paire à geste identique et explique une limite de ta comparaison.",
+      "stimulus": "Planche 2 × 2; deux papiers sûrs identifiés L et T; crayon de cire choisi et contrôlé par l'adulte; traits doux et aucune surface coupante.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Choisis deux cases qui conservent les mêmes gestes avant de comparer les supports; autrement, la conclusion sur le papier est fragile."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Essai à deux supports et limite d’interprétation",
+        "consigne": "Produis quatre cases avec le même crayon de cire : sur papier lisse et sur papier à grain fin, fais à chaque fois des petits traits courts puis des traits longs. Compare une paire à geste identique et explique une limite de ta comparaison.",
+        "stimulus": "Planche 2 × 2; deux papiers sûrs identifiés L et T; crayon de cire choisi et contrôlé par l'adulte; traits doux et aucune surface coupante.",
+        "reponse_attendue": "Quatre cases L-courts, L-longs, T-courts, T-longs; comparaison d'une paire L/T au même geste, avec propriété réellement observée ou absence de différence; remarque que le support et le geste ne doivent pas changer simultanément dans la paire retenue.",
+        "criteres": [
+          "Quatre essais identifiés et réalisés sans danger.",
+          "Légendes outil/geste/support/trace exactes.",
+          "Comparaison entre deux cases où un seul facteur est modifié.",
+          "Limite expliquée sans généralisation abusive."
+        ],
+        "feedback": "Choisis deux cases qui conservent les mêmes gestes avant de comparer les supports; autrement, la conclusion sur le papier est fragile.",
+        "difficulte": "transfert",
+        "representation": "planche papier et légende",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Aucune substitution de stimulus sans vérification par une personne responsable; la taille des cases et la modalité de légende peuvent être adaptées.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-011",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Sans indices.** Tu prépares une planche de recherche pour une affiche fictive « Bibliothèque de classe ». Avec un crayon à mine sur une feuille lisse, réalise **quatre cases** : au moins deux gestes distincts et une variation intentionnelle supplémentaire d'espacement ou de direction. Légende chaque case (outil, geste, support, trace), puis compare au moins deux effets observables; indique une limite de ta comparaison. Remets la planche et ta réflexion orale transcrite ou écrite.",
+      "stimulus": "Contexte M1, atelier d'affiche. Matériel unique : crayon à mine scolaire et papier blanc lisse; grille 2 × 2 vide sans cases remplies ni exemples proposés. Adulte surveillant uniquement la sécurité; aucune aide sur les choix ou la comparaison.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les cases sont présentes mais les légendes ne correspondent pas, retourne observer chacune sans qu'on te fournisse les mots. Si la comparaison reste subjective, demande-toi quelle propriété physique est visible. Une nouvelle preuve indépendante sera requise après remédiation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-011",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Preuve M1 — Marques pour une affiche de bibliothèque",
+        "consigne": "**Sans indices.** Tu prépares une planche de recherche pour une affiche fictive « Bibliothèque de classe ». Avec un crayon à mine sur une feuille lisse, réalise **quatre cases** : au moins deux gestes distincts et une variation intentionnelle supplémentaire d'espacement ou de direction. Légende chaque case (outil, geste, support, trace), puis compare au moins deux effets observables; indique une limite de ta comparaison. Remets la planche et ta réflexion orale transcrite ou écrite.",
+        "stimulus": "Contexte M1, atelier d'affiche. Matériel unique : crayon à mine scolaire et papier blanc lisse; grille 2 × 2 vide sans cases remplies ni exemples proposés. Adulte surveillant uniquement la sécurité; aucune aide sur les choix ou la comparaison.",
+        "reponse_attendue": "Preuve ouverte observable : quatre cases comportant des traces différentes; au moins deux gestes intentionnels; quatre légendes concordantes avec traces; comparaison concrète de deux propriétés (densité, direction, continuité ou longueur) et limite réaliste (« la pression a pu différer »). Exemple possible, NON modèle à donner : hachures lâches/serrées et petits traits/segments longs. L'autonomie et l'usage sûr doivent être observés. Une production esthétique n'est ni requise ni notée.",
+        "criteres": [
+          "Quatre essais produits avec au moins deux gestes et une variation identifiables.",
+          "Quatre légendes adéquates outil-geste-support-trace.",
+          "Au moins une comparaison fondée sur l’observation et une limite annoncée.",
+          "Production autonome sans indices cognitifs, sécurité maintenue."
+        ],
+        "feedback": "Si les cases sont présentes mais les légendes ne correspondent pas, retourne observer chacune sans qu'on te fournisse les mots. Si la comparaison reste subjective, demande-toi quelle propriété physique est visible. Une nouvelle preuve indépendante sera requise après remédiation.",
+        "difficulte": "transfert",
+        "representation": "planche matérielle 4 cases et comparaison libre",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Ajustement d’outil de préhension, format du support et modalité des légendes; ne pas donner d’exemples de gestes ni réduire quatre cases, deux gestes ou la comparaison.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": true
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-002-q-012",
+      "course_ref": "qc-pri-ap-002",
+      "objective_ref": "qc-pri-ap-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Sans indices.** Tu explores des textures pour un signet fictif. L'adulte te remet un papier lisse, un papier légèrement texturé non abrasif et un crayon de cire scolaire. Produis **quatre cases** : sur chaque support, fais deux gestes choisis par toi; documente tes gestes et supports, puis compare deux cases qui ont le même geste mais des supports différents. Décris un effet visible ou l'absence de différence; reconnais une limite de tes observations. Remets la planche et les légendes (écrit, dictée ou enregistrement autorisé).",
+      "stimulus": "Contexte M2, atelier de signet, différent du contexte M1 : papier lisse L, papier à grain fin T, crayon de cire autorisé; quadrillage neutre L1, L2, T1, T2. Aucun motif à recopier, aucune consigne sur « meilleur » support. Pas de manipulation de matières inconnues.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si plusieurs gestes changent d'une case à l'autre, on ne peut comparer sûrement les deux papiers : recommence une paire avec le même geste. Les différences réelles comptent, non le « bon » effet à inventer."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:b88faa1a2c6e8ab4f6d8f6d52c1b7710463b1052c454af95ede30dbb242010f0",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-002-q-012",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Preuve M2 — Textures pour un signet",
+        "consigne": "**Sans indices.** Tu explores des textures pour un signet fictif. L'adulte te remet un papier lisse, un papier légèrement texturé non abrasif et un crayon de cire scolaire. Produis **quatre cases** : sur chaque support, fais deux gestes choisis par toi; documente tes gestes et supports, puis compare deux cases qui ont le même geste mais des supports différents. Décris un effet visible ou l'absence de différence; reconnais une limite de tes observations. Remets la planche et les légendes (écrit, dictée ou enregistrement autorisé).",
+        "stimulus": "Contexte M2, atelier de signet, différent du contexte M1 : papier lisse L, papier à grain fin T, crayon de cire autorisé; quadrillage neutre L1, L2, T1, T2. Aucun motif à recopier, aucune consigne sur « meilleur » support. Pas de manipulation de matières inconnues.",
+        "reponse_attendue": "Preuve ouverte observable : quatre essais, deux sur chacun des supports; deux gestes choisis répétés une fois par support pour permettre la comparaison d’une paire à geste constant; quatre légendes exactes; comparaison sincère des traces effectivement visibles (y compris aucune différence nette); explication de la limite des essais. L'enfant ne doit pas être pénalisé si le relief est peu perceptible. Autonomie et sécurité attestées par observation.",
+        "criteres": [
+          "Quatre cases issues de deux gestes répétés sur deux supports documentés.",
+          "Légendes outil-geste-support-trace vérifiables.",
+          "Comparaison d’une paire à geste constant et observation fidèle ou absence de différence.",
+          "Limite mentionnée et sécurité/autonomie constantes."
+        ],
+        "feedback": "Si plusieurs gestes changent d'une case à l'autre, on ne peut comparer sûrement les deux papiers : recommence une paire avec le même geste. Les différences réelles comptent, non le « bon » effet à inventer.",
+        "difficulte": "transfert",
+        "representation": "planche 2 gestes × 2 supports, légendes et observation",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "source": "Scénario original verrouillé; références dans sources/REFERENCES_CONTENU.md",
+        "variations_permises": "Ajuster texture non abrasive, taille des cases et préhension; conserver deux supports différents, deux gestes, quatre cases et comparaison contrôlée; tout substitut validé avant l’épreuve.",
+        "limites_de_variation": "Matériel adapté prévalidé; conserver objectif, propriétés observables, comparaison et exigences de sécurité. Ne pas générer de nouvelles tâches au hasard.",
+        "preuve_de_maitrise": true
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

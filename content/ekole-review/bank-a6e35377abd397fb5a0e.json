@@ -1,0 +1,626 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-mu-008-import",
+  "title": "Import à qualifier · qc-pri-mu-008",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-mu-008",
+    "family_id": "qc-pri-mu-008-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-mu-008-q-001",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Écoute les huit pulsations. Quel groupe contient plus d’attaques? Donne les numéros des attaques qui expliquent ton choix.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | T T T T. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu dis « accélère », sépare la pulsation régulière de la fréquence des attaques; rejoue chaque groupe en comptant quatre cases."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Écoute les huit pulsations. Quel groupe contient plus d’attaques? Donne les numéros des attaques qui expliquent ton choix.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | T T T T. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Groupe 1–4 : T aux pulsations 1 et 3, soit 2 attaques; groupe 5–8 : T aux 5,6,7,8, soit 4 attaques. Donc davantage de sons dans 5–8; le tempo de la pulsation demeure constant.",
+        "criteres": [
+          "Les deux décomptes 2 et 4 sont justes et présentés pour les groupes concernés.",
+          "Les positions 1,3 puis 5–8 sont repérées.",
+          "La comparaison porte sur les attaques audibles, non sur un goût personnel."
+        ],
+        "feedback": "Si tu dis « accélère », sépare la pulsation régulière de la fréquence des attaques; rejoue chaque groupe en comptant quatre cases.",
+        "difficulte": "initial",
+        "representation": "écoute de deux groupes avec réponse orale ou tracé de points; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Volume, position et forme de la réponse accessibles; pas de permutation du score. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-002",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Qu’est-ce qui change entre les deux groupes? Qu’est-ce qui reste identique dans la place des attaques? Indique le début du changement.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Les deux groupes ont deux attaques, mais des sons produits par deux sources différentes; n’invente pas un instrument non entendu."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Qu’est-ce qui change entre les deux groupes? Qu’est-ce qui reste identique dans la place des attaques? Indique le début du changement.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Le timbre/source change du tapotement T au froissement F à la pulsation 5; dans chaque groupe, les attaques occupent les première et troisième positions (1,3 et 5,7). Le motif rythmique relatif reste identique.",
+        "criteres": [
+          "La différence de timbre est reconnue.",
+          "Les attaques en positions 1 et 3 de chaque groupe sont identifiées.",
+          "La pulsation 5 est donnée comme début du deuxième timbre."
+        ],
+        "feedback": "Les deux groupes ont deux attaques, mais des sons produits par deux sources différentes; n’invente pas un instrument non entendu.",
+        "difficulte": "initial",
+        "representation": "écoute comparative timbre/rythme; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Écoute à volume sûr, représentation visuelle synchronisée si autorisée; aucune substitution sonore. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-003",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Les attaques deviennent-elles plus nombreuses? Peut-on conclure que la pulsation est plus rapide? Justifie avec deux repères.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M · M · | M M M M. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Le nombre de sons peut augmenter alors que les pulsations restent égales; cherche d’abord la durée entre les cases."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Les attaques deviennent-elles plus nombreuses? Peut-on conclure que la pulsation est plus rapide? Justifie avec deux repères.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M · M · | M M M M. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "M aux pulsations 1 et 3 puis aux 5,6,7,8 : la densité passe de 2 à 4 attaques par quatre pulsations. Les intervalles entre pulsations restent réguliers; on ne déduit aucune accélération du tempo.",
+        "criteres": [
+          "Différence 2 contre 4 correctement notée.",
+          "Repères temporels corrects (1,3 et 5–8).",
+          "Non-confusion entre densité et tempo."
+        ],
+        "feedback": "Le nombre de sons peut augmenter alors que les pulsations restent égales; cherche d’abord la durée entre les cases.",
+        "difficulte": "initial",
+        "representation": "écoute et vérification de raisonnement sur le rythme; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Répétition non directive ou réponse dictée; garder M bref et doux. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-004",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décris une différence rythmique entre les deux premiers groupes et un changement de timbre dans le dernier. Localise les événements.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T T · · | T · T · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Deux attaques par groupe ne suffisent pas à déclarer des rythmes identiques : compare précisément leurs positions."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Décris une différence rythmique entre les deux premiers groupes et un changement de timbre dans le dernier. Localise les événements.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T T · · | T · T · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "T aux pulsations 1 et 2, puis aux 5 et 7 : les attaques sont rapprochées dans 1–4 et espacées dans 5–8. Le timbre change de T à F à la pulsation 9, avec F aux 9 et 11.",
+        "criteres": [
+          "La comparaison entre 1–4 et 5–8 porte sur la place des attaques et sur leur succession.",
+          "Le timbre F débute à la pulsation 9 et est correctement distingué du timbre T.",
+          "Au moins deux indices temporels exacts accompagnent les observations formulées."
+        ],
+        "feedback": "Deux attaques par groupe ne suffisent pas à déclarer des rythmes identiques : compare précisément leurs positions.",
+        "difficulte": "intermediaire",
+        "representation": "trois groupes, description indexée; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Choisir oral ou écrit sans donner la partition-corrigé; aucune variation des cases. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-005",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Y a-t-il un retour de motif? Nomme les plages comparées et le passage différent au milieu.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : F · F · | L L · · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Pour prouver qu’un motif revient, compare les silences autant que les sons et indique les deux groupes."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Y a-t-il un retour de motif? Nomme les plages comparées et le passage différent au milieu.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : F · F · | L L · · | F · F ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Le groupe F · F · entendu aux 1–4 revient identiquement aux 9–12 (F aux 1,3 puis 9,11). Entre les deux, L L · · aux 5–8 forme un passage contrasté : une organisation A–B–A.",
+        "criteres": [
+          "Le retour entre 1–4 et 9–12 est exact.",
+          "Le groupe 5–8 est identifié comme différent.",
+          "La justification cite les positions et/ou timbres des événements."
+        ],
+        "feedback": "Pour prouver qu’un motif revient, compare les silences autant que les sons et indique les deux groupes.",
+        "difficulte": "intermediaire",
+        "representation": "écoute de structure A–B–A; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Repères de numéros non directifs permis avant tâche; aucun ordre modifié. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-006",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Énonce deux changements entre les trois groupes : densité et timbre. Donne leurs moments précis.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : F F F F | F · F · | T · T ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Il n’y a pas un son à chaque pulsation du deuxième groupe; compte les silences 6 et 8 et compare le dernier timbre."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Énonce deux changements entre les trois groupes : densité et timbre. Donne leurs moments précis.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : F F F F | F · F · | T · T ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Dans 1–4, quatre froissements; dans 5–8, seulement deux froissements (5 et 7), donc densité réduite. Le timbre devient T à 9–12 avec attaques aux 9 et 11, alors que la densité reste deux dans ce troisième groupe.",
+        "criteres": [
+          "Quatre puis deux attaques F sont distinguées.",
+          "Changement de timbre T à 9 est exact.",
+          "Le maintien de deux attaques de 5–8 à 9–12 n’est pas mal représenté."
+        ],
+        "feedback": "Il n’y a pas un son à chaque pulsation du deuxième groupe; compte les silences 6 et 8 et compare le dernier timbre.",
+        "difficulte": "intermediaire",
+        "representation": "analyse croisée de rythme et de timbre; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Deux écoutes identiques permises, pas de modèle de réponse. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-007",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décris l’organisation des quatre groupes et justifie le contraste entre les deux moitiés.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M M · · | M M · · | T · T T | T · T T. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ne traite pas les quatre groupes comme uniques; deux sont répétés, puis deux autres."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Décris l’organisation des quatre groupes et justifie le contraste entre les deux moitiés.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M M · · | M M · · | T · T T | T · T T. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Les groupes 1–4 et 5–8 sont identiques (M aux positions 1,2). Les groupes 9–12 et 13–16 sont identiques (T aux positions 1,3,4 de chaque groupe). Structure A–A–B–B; contraste de timbre M/T et de 2 à 3 attaques par groupe dès 9.",
+        "criteres": [
+          "Deux répétitions A et B identifiées.",
+          "Contraste de timbre à la pulsation 9 reconnu.",
+          "Le nombre d’attaques 2 contre 3 est relié aux groupes exacts."
+        ],
+        "feedback": "Ne traite pas les quatre groupes comme uniques; deux sont répétés, puis deux autres.",
+        "difficulte": "intermediaire",
+        "representation": "écoute structurale et notation de segments; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Accès à une bande 1–16 vierge si nécessaire, pas de remplissage par adulte. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-008",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais un mini-commentaire d’écoute : combien de motifs alternent, où reviennent-ils, et quel timbre les différencie?",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | F F · · | T · T · | F F · ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Comparer d’abord 1–4 à 9–12 puis 5–8 à 13–16 permet de vérifier la répétition sans intuition esthétique."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Fais un mini-commentaire d’écoute : combien de motifs alternent, où reviennent-ils, et quel timbre les différencie?",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | F F · · | T · T · | F F · ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Organisation ABAB : A = T · T · aux pulsations 1–4 et 9–12; B = F F · · aux 5–8 et 13–16. Les sources T/F contrastent à 5, 9 et 13. Les positions rythmiques diffèrent aussi (1/3 contre 1/2 de chaque groupe).",
+        "criteres": [
+          "L’alternance ABAB et les retours sont reconnus.",
+          "Deux plages temporelles exactes étayent les retours.",
+          "Contraste de timbre réel décrit sans attribuer un instrument absent."
+        ],
+        "feedback": "Comparer d’abord 1–4 à 9–12 puis 5–8 à 13–16 permet de vérifier la répétition sans intuition esthétique.",
+        "difficulte": "transfert",
+        "representation": "mini-analyse de quatre sections; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Relecture ou réécoute non directives sans changement de partition. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-009",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve autonome A — « Pluie sur la cour » : écoute cette micro-œuvre originale. Présente une analyse de TROIS observations exactes sur au moins deux notions musicales, comprenant un contraste ou une structure. Associe chaque observation à des numéros de pulsation précis. Distingue ce qui est audible de ton interprétation personnelle.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | T T T T | F F F F | T · T ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si un constat n’a pas de repère, demander APRÈS l’épreuve un entraînement sur 1–4 et 13–16; si la densité est appelée « tempo », revoir attaques/pulsations avant une autre passation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Preuve autonome A — « Pluie sur la cour » : écoute cette micro-œuvre originale. Présente une analyse de TROIS observations exactes sur au moins deux notions musicales, comprenant un contraste ou une structure. Associe chaque observation à des numéros de pulsation précis. Distingue ce qui est audible de ton interprétation personnelle.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : T · T · | T T T T | F F F F | T · T ·. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Production attendue (formulation libre) : (1) « Aux 1 et 3, deux T; aux 5,6,7,8 quatre T : densité accrue et pulsation constante. » (2) « Aux 9–12 les froissements F remplacent les tapotements T : contraste de timbre à 9. » (3) « Aux 13 et 15, le motif T · T · du début réapparaît identique à 1–4 : retour de structure. » Une autre sélection de trois faits distincts exacts, chacun localisé, est recevable. Pas de jugement de goût.",
+        "criteres": [
+          "M1 Au moins trois observations exactes de la production entendue, sans invention majeure.",
+          "M2 Chaque observation clé renvoie à des pulsations ou groupes précis et cohérents.",
+          "M3 Au moins deux notions sont mobilisées dont structure ou contraste, avec justification.",
+          "M4 Analyse produite sans indice du correcteur pendant l’épreuve et adaptée à l’accès auditif documenté."
+        ],
+        "feedback": "Si un constat n’a pas de repère, demander APRÈS l’épreuve un entraînement sur 1–4 et 13–16; si la densité est appelée « tempo », revoir attaques/pulsations avant une autre passation.",
+        "difficulte": "transfert",
+        "representation": "écoute autonome d’une forme avec retour; réponse argumentée orale/écrite accessible; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Seuls volume raisonnable, rythme de présentation raisonnablement stable, répétition entière non directive, modalité de réponse et aide d’accès préalablement convenue varient; le score est fixe. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "manifestation_maitrise": "Preuve A indépendante, micro-œuvre « Pluie sur la cour » : A A’ B A; distincte de B."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-008-q-010",
+      "course_ref": "qc-pri-mu-008",
+      "objective_ref": "qc-pri-mu-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve autonome B — « Jardin du matin » : dans ce deuxième contexte, écoute la micro-œuvre originale et présente une NOUVELLE analyse d’au moins TROIS faits musicaux justifiés par des moments précis, dont une répétition de structure et un contraste. N’utilise pas une réponse copiée de l’épreuve A.",
+      "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M M · · | M M · · | L · L L | L · L L. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la forme AABB est absente, retravailler la comparaison 1–4/5–8 et 9–12/13–16 sur une autre partition; pas de correction pendant l’épreuve. Éviter de pénaliser le goût ou la voix."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:1c1834b041ac049bbf45f4d2158572c09fbb5d498f4790fa0e95908684694c43",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-008-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Preuve autonome B — « Jardin du matin » : dans ce deuxième contexte, écoute la micro-œuvre originale et présente une NOUVELLE analyse d’au moins TROIS faits musicaux justifiés par des moments précis, dont une répétition de structure et un contraste. N’utilise pas une réponse copiée de l’épreuve A.",
+        "stimulus": "Partition originale de référence (non communiquée comme corrigé avant une épreuve d’écoute) : M M · · | M M · · | L · L L | L · L L. Diffusion : 1 pulsation approximativement chaque seconde; T=tapotement doux sur support stable, F=froissement bref de papier, L=tapotement étouffé sur couverture souple, M=murmure bref /m/; « · »=silence à la pulsation. Une seule attaque par symbole, aucun son tenu. Les groupes séparés par « | » comportent quatre pulsations. Sécuriser le volume et l’accès.",
+        "reponse_attendue": "Production attendue : (1) « Le groupe M M · · aux 1–4 revient aux 5–8, deux murmures au début de chaque groupe. » (2) « À la pulsation 9, le timbre passe de M à L; on entend trois attaques L (9,11,12) contre deux M au groupe précédent. » (3) « Aux 13,15,16 le groupe L · L L répète le groupe 9–12 : structure AABB. » Toute autre analyse de trois faits distincts exacts, localisés et couvrant deux notions dont structure/contraste est recevable.",
+        "criteres": [
+          "M1 Au moins trois observations musicales exactes et distinctes, sans affirmation non étayée.",
+          "M2 Chaque fait clé est lié à des repères de pulsations explicites.",
+          "M3 Répétitions AABB, contraste à 9 ou équivalents correctement expliqués en couvrant deux notions.",
+          "M4 Réponse indépendante, sans gestes/réponses suggérés en cours de passation, et conditions d’accès consignées."
+        ],
+        "feedback": "Si la forme AABB est absente, retravailler la comparaison 1–4/5–8 et 9–12/13–16 sur une autre partition; pas de correction pendant l’épreuve. Éviter de pénaliser le goût ou la voix.",
+        "difficulte": "transfert",
+        "representation": "écoute autonome d’une forme AABB; justification par plages indexées; les gestes du responsable sont exécutés hors champ pour limiter les indices visuels, sauf aménagement documenté; une réponse orale ou écrite est recevable",
+        "variations_permises": "Score M M · · | M M · · | L · L L | L · L L fixe. Les modalités d’accès et de réponse sont adaptées avant l’épreuve, sans dévoiler les changements. Le rythme et les timbres sont conservés, sans divulgation des sons attendus.",
+        "limites_variation": "La partition, les timbres, les positions et les critères sont verrouillés; aucune génération IA libre, aucune modification d’ordre ni tirage. Les aides de modalité ne doivent pas indiquer la réponse.",
+        "conditions_administration": "Exécution en direct par adulte compétent après essai technique, à volume modéré, sans indices pendant réponse autonome; deux écoutes non directives possibles. Consigner la modalité réellement perçue.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "manifestation_maitrise": "Preuve B indépendante, micro-œuvre « Jardin du matin » : A A B B et deux timbres distincts."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

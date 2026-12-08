@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:inkui:schema:attempt:1.0",
+  "title": "Inkui attempt 1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "inkui.attempt/1.0"
+    },
+    "exam_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+    },
+    "exam_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "answers": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "number"
+          },
+          {
+            "type": "null"
+          },
+          {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+            },
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        ]
+      }
+    }
+  },
+  "required": [
+    "format",
+    "exam_id",
+    "exam_digest",
+    "answers"
+  ],
+  "additionalProperties": true
+}

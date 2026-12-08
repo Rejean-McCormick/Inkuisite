@@ -1,0 +1,623 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-us-013-import",
+  "title": "Import à qualifier · qc-pri-us-013",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-us-013",
+    "family_id": "qc-pri-us-013-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-us-013-q-001",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Pour A1 et A2, identifie auteur, date des données et date de présentation de l’action. Écris la chronologie et précise quel document présente une statistique et lequel décrit un programme.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si 2026 est donné comme date de la statistique, demander de souligner « données 2016/2021 » et de refaire la frise; éviter de confondre publication et mesure."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Pour A1 et A2, identifie auteur, date des données et date de présentation de l’action. Écris la chronologie et précise quel document présente une statistique et lequel décrit un programme.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+        "reponse_attendue": "A1 : Statistique Canada, données des recensements 2016 et 2021, publiées dans un tableau modifié en 2022; document statistique. A2 : SHQ / Gouvernement du Québec, programme décrit sur une page mise à jour en 2026. Frise : 2016 → 2021 → 2022 (mise à jour du tableau) → 2026 (page de programme). A2 ne donne pas de mesure 2021 de son effet.",
+        "criteres": [
+          "Auteurs A1/A2 correctement attribués.",
+          "Dates des données distinctes de la mise à jour du tableau et du programme.",
+          "Type statistique distingué du descriptif de programme."
+        ],
+        "feedback": "Si 2026 est donné comme date de la statistique, demander de souligner « données 2016/2021 » et de refaire la frise; éviter de confondre publication et mesure.",
+        "difficulte": "initial",
+        "representation": "frise et tableau d’identité de source; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Police, support et mode d’expression; aucun fait des documents ne varie. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-002",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans A1, écris la population mesurée, la valeur 2016, la valeur 2021 et la différence correcte en points de pourcentage. Indique si 25,2 % signifie 25,2 % de tous les habitants du Québec.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève écrit −8,5 % sans qualification, expliquer la différence points/% relatifs; si la population est « tous les habitants », revenir au dénominateur."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Dans A1, écris la population mesurée, la valeur 2016, la valeur 2021 et la différence correcte en points de pourcentage. Indique si 25,2 % signifie 25,2 % de tous les habitants du Québec.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.",
+        "reponse_attendue": "Population : ménages locataires du Québec répondant aux conditions du tableau. Valeurs 33,7 % (2016) et 25,2 % (2021); différence 33,7 − 25,2 = 8,5 points de pourcentage. Non, le pourcentage ne porte pas sur « tous les habitants » : l’unité d’analyse est le ménage locataire visé.",
+        "criteres": [
+          "Population et territoire explicitement corrects.",
+          "Deux taux associés aux années exactes.",
+          "Différence 8,5 points, sans prétendre à un résultat 2026."
+        ],
+        "feedback": "Si l’élève écrit −8,5 % sans qualification, expliquer la différence points/% relatifs; si la population est « tous les habitants », revenir au dénominateur.",
+        "difficulte": "initial",
+        "representation": "petit tableau numérique documenté; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Tolérer l’arrondi exact ou la notation ±8,5 points avec sens explicité, pas d’autres nombres. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-003",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Classe les trois phrases comme fait de portée, information institutionnelle, ou conclusion non démontrée; justifie chacune par B1 ou B2 : (a) « La politique concerne toutes les régions. » (b) « Un soutien au transport adapté est présenté. » (c) « Tous les villages ont un autobus quotidien. »",
+      "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si (c) est tenu pour un fait, demander où figure un horaire de village; aucun n’est présent. Séparer objectif général et fonctionnement local."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Classe les trois phrases comme fait de portée, information institutionnelle, ou conclusion non démontrée; justifie chacune par B1 ou B2 : (a) « La politique concerne toutes les régions. » (b) « Un soutien au transport adapté est présenté. » (c) « Tous les villages ont un autobus quotidien. »",
+        "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+        "reponse_attendue": "(a) fait sur la portée de la politique selon B1, pas garantie de desserte; (b) information institutionnelle sur des catégories d’aide selon B2, pas résultat; (c) conclusion non établie par les deux sources, qui ne fournissent aucun horaire local.",
+        "criteres": [
+          "Catégories a, b et c classées avec des motifs précis et conformes aux documents.",
+          "Une référence documentaire pertinente à chaque catégorie.",
+          "Limite explicite de la généralisation abusive à l’ensemble des villages du Québec."
+        ],
+        "feedback": "Si (c) est tenu pour un fait, demander où figure un horaire de village; aucun n’est présent. Séparer objectif général et fonctionnement local.",
+        "difficulte": "initial",
+        "representation": "classement commenté, non QCM isolé; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Réponse orale, tableau ou symboles et justification accessible; mêmes trois propositions. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-004",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare A1 et A2 : nomme au moins deux acteurs avec leur fonction et explique pourquoi les deux documents se complètent sans démontrer un effet du programme.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les ménages sont décrits comme auteurs du recensement ou si le programme est crédité d’une baisse passée, revoir auteur/date/but et reformuler."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare A1 et A2 : nomme au moins deux acteurs avec leur fonction et explique pourquoi les deux documents se complètent sans démontrer un effet du programme.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+        "reponse_attendue": "Acteur 1 : Statistique Canada, mesure/publication des statistiques de 2016/2021. Acteur 2 : Société d’habitation du Québec, organisme responsable de la présentation du programme de soutien au logement. D’autres acteurs cibles : ménages et organismes porteurs de projets, dont les rôles doivent être prudents. Croisement : situation observée à deux dates + programme décrit en 2026; aucun lien causal ni résultat 2026 établi.",
+        "criteres": [
+          "Au moins deux acteurs nommés avec fonctions correctement attribuées.",
+          "Distinction mesure passée / action présentée.",
+          "Au moins une limite de causalité ou de temps.",
+          "Territoire québécois nommé sans confusion avec une ville."
+        ],
+        "feedback": "Si les ménages sont décrits comme auteurs du recensement ou si le programme est crédité d’une baisse passée, revoir auteur/date/but et reformuler.",
+        "difficulte": "intermediaire",
+        "representation": "tableau acteurs-fonctions puis court paragraphe; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Forme textuelle/orale, aucune variation de l’auteur ou du corpus. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-005",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Explique comment « province », « municipalité » et « milieu rural » se rapportent à B1/B2. Indique une conclusion qu’on ne peut PAS tirer sur un village particulier.",
+      "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si politique provinciale = service partout, demander une mesure locale pertinente (horaires, trajets, personnes desservies) et signaler qu’elle manque."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Explique comment « province », « municipalité » et « milieu rural » se rapportent à B1/B2. Indique une conclusion qu’on ne peut PAS tirer sur un village particulier.",
+        "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+        "reponse_attendue": "B1 établit la portée provinciale : toutes les régions du Québec. B2 mentionne des organismes municipaux et une catégorie visant le transport collectif régional des aînés en milieu rural. On ne peut pas conclure que tous les villages disposent d’un service, ni sa fréquence ou son accessibilité réelle à partir de ces pages générales.",
+        "criteres": [
+          "Trois échelles/territoires reconnus.",
+          "Documents B1 et B2 correctement distingués.",
+          "Limite concrète sur l’absence de données locales.",
+          "Aucune invention d’horaire."
+        ],
+        "feedback": "Si politique provinciale = service partout, demander une mesure locale pertinente (horaires, trajets, personnes desservies) et signaler qu’elle manque.",
+        "difficulte": "intermediaire",
+        "representation": "schéma à trois échelles + justification; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Schéma linéarisable et réponse orale possibles; les échelles indiquées ne changent pas. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-006",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Réécris l’affirmation erronée « Grâce au programme de la SHQ, tous les Québécois paient moins cher en 2026 puisque le taux a baissé de 8,5 %. » en deux phrases factuelles et une limite.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’énoncé reste trop fort, faire comparer chaque groupe de mots aux sources et retirer toute affirmation sans appui."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Réécris l’affirmation erronée « Grâce au programme de la SHQ, tous les Québécois paient moins cher en 2026 puisque le taux a baissé de 8,5 %. » en deux phrases factuelles et une limite.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+        "reponse_attendue": "« Au Québec, la proportion des ménages locataires définis dans A1 consacrant ≥30 % de leur revenu au logement était de 33,7 % en 2016 et de 25,2 % en 2021, une différence de 8,5 points de pourcentage. Une page de 2026 présente le programme SHQ de soutien à des projets abordables [A2]. Ces deux documents n’établissent ni les coûts de chaque ménage en 2026 ni un effet causal du programme. »",
+        "criteres": [
+          "Population rectifiée : ménages locataires définis, non tous les citoyens.",
+          "Dates, deux valeurs et points de pourcentage exacts.",
+          "Causalité non démontrée explicitement refusée.",
+          "Rôle du programme précisé."
+        ],
+        "feedback": "Si l’énoncé reste trop fort, faire comparer chaque groupe de mots aux sources et retirer toute affirmation sans appui.",
+        "difficulte": "intermediaire",
+        "representation": "réécriture argumentée source par source; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Rédaction, audio ou dictée fidèle; aucune substitution des chiffres. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-007",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rédige trois phrases croisant B1 et B2 : une orientation sur le territoire, une mesure de soutien avec des acteurs et un besoin diversifié, puis la limite des informations.",
+      "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une phrase affirme l’égalité d’accès entre toutes les régions, demander des statistiques et horaires locaux non présents ici."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Rédige trois phrases croisant B1 et B2 : une orientation sur le territoire, une mesure de soutien avec des acteurs et un besoin diversifié, puis la limite des informations.",
+        "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+        "reponse_attendue": "Exemple valable : « La politique annoncée en 2018 concerne tous les modes de transport et toutes les régions du Québec [B1]. Le gouvernement présente en 2026 des soutiens aux organismes municipaux et aux transports adaptés ou régionaux d’aînés [B2], ce qui distingue plusieurs besoins et acteurs. Ces pages ne prouvent pas combien de déplacements ont effectivement eu lieu ni la fréquence locale d’un service. »",
+        "criteres": [
+          "Deux documents distinctement cités avec dates.",
+          "Enjeu territorial et diversité de besoins décrits sans stéréotype.",
+          "Institution et organisme ciblé correctement différenciés.",
+          "Limite d’absence de données de réalisation."
+        ],
+        "feedback": "Si une phrase affirme l’égalité d’accès entre toutes les régions, demander des statistiques et horaires locaux non présents ici.",
+        "difficulte": "intermediaire",
+        "representation": "paragraphe de synthèse en trois phrases; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Ordre et tournure libres, faits et leurs limites fixes. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-008",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Pour chacun des dossiers logement A1/A2 et mobilité B1/B2, propose UNE donnée supplémentaire précise à rechercher afin de mieux juger un effet. Précise pourquoi aucune des sources du dossier ne fournit ce résultat.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.\nB1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève demande une opinion vague plutôt qu’un indicateur, l’aider ensuite à formuler un nombre, un lieu, une population et une date à observer."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "Pour chacun des dossiers logement A1/A2 et mobilité B1/B2, propose UNE donnée supplémentaire précise à rechercher afin de mieux juger un effet. Précise pourquoi aucune des sources du dossier ne fournit ce résultat.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.\nB1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+        "reponse_attendue": "Pour logement : nombre et répartition géographique de logements abordables effectivement livrés et occupés à une date donnée, ou mesure fiable des dépenses de logement des mêmes groupes postérieure à 2021; A1 est antérieur et A2 décrit des objectifs. Pour mobilité : horaires et fréquentation réelle par municipalité à une date fixée, ou suivi d’accessibilité du transport adapté; B1 décrit une politique et B2 des catégories d’aide. Toute proposition contrôlable et pertinente est recevable; aucun chiffre inventé.",
+        "criteres": [
+          "Une donnée observable et datable par enjeu.",
+          "Justification du manque dans A1/A2 et B1/B2.",
+          "Aucune invention de nombres ou d’effets.",
+          "Les deux territoires/contextes ne sont pas confondus."
+        ],
+        "feedback": "Si l’élève demande une opinion vague plutôt qu’un indicateur, l’aider ensuite à formuler un nombre, un lieu, une population et une date à observer.",
+        "difficulte": "transfert",
+        "representation": "comparaison critique de besoins de données; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Indicateurs supplémentaires choisis librement sans fournir de résultat non vérifié. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-009",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME A — Logement : lis les documents A1 et A2. Sans modèle de paragraphe et sans aide sur le fond, rédige ou dicte une synthèse de 5 à 7 phrases expliquant l’enjeu québécois, un fait daté et correctement attribué, les rôles d’au moins deux acteurs, et deux limites dont celle portant sur la causalité ou l’actualité. Référence A1 et A2 explicitement.",
+      "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si M1 manque, réenseigner les populations/dates; si M2 manque, associer chaque phrase à A1/A2; si M4 manque, entraîner à nommer les informations absentes. Refaire plus tard une nouvelle preuve indépendante, sans corriger la prestation en cours."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME A — Logement : lis les documents A1 et A2. Sans modèle de paragraphe et sans aide sur le fond, rédige ou dicte une synthèse de 5 à 7 phrases expliquant l’enjeu québécois, un fait daté et correctement attribué, les rôles d’au moins deux acteurs, et deux limites dont celle portant sur la causalité ou l’actualité. Référence A1 et A2 explicitement.",
+        "stimulus": "A1 — Statistique Canada, tableau de recensement 2016/2021 (Québec, ménages locataires au seuil de 30 % ou plus du revenu consacré au logement) : 33,7 % (2016), 25,2 % (2021). Tableau modifié en novembre 2022. Population : ménages des logements privés hors ferme et hors réserve avec revenu > 0.\nA2 — SHQ / Gouvernement du Québec, page « Programme d’habitation abordable Québec », mise à jour 19 février 2026 : objectif de soutien financier à des projets locatifs abordables pour ménages à revenu faible/modeste et personnes ayant des besoins particuliers. Aucun résultat de programme n’est chiffré ici.",
+        "reponse_attendue": "Une production recevable : « L’accès à un logement abordable est un enjeu collectif au Québec. D’après Statistique Canada (A1), 25,2 % des ménages locataires visés consacraient au moins 30 % du revenu au logement en 2021, contre 33,7 % en 2016. L’institution statistique mesure une situation; la SHQ présente en 2026 un programme qui soutient financièrement des projets pour ménages modestes et autres besoins particuliers (A2). Les groupes ciblés et les organismes responsables ont des rôles différents. A1 ne décrit pas les coûts réels de 2026; A2 ne démontre ni logements effectivement produits ni effet causal sur la variation 2016–2021. » Réponses variées permises avec rubriques M1–M5; ne pas noter l’accord politique avec un programme.",
+        "criteres": [
+          "M1 Faits exacts : période 2016/2021, population ménages locataires visés et territoire Québec bien attribués.",
+          "M2 Croisement : utilisation réelle de A1 et de A2, en distinguant statistiques et programme.",
+          "M3 Deux acteurs et rôles : Statistique Canada/SHQ ou acteurs pertinents, groupes et échelle corrects.",
+          "M4 Limites : une sur actualité et une sur causalité/absence de résultats; pas de chiffres inventés.",
+          "M5 Synthèse autonome 5 à 7 phrases ou équivalent oral, sans indices directifs, sources nommées."
+        ],
+        "feedback": "Si M1 manque, réenseigner les populations/dates; si M2 manque, associer chaque phrase à A1/A2; si M4 manque, entraîner à nommer les informations absentes. Refaire plus tard une nouvelle preuve indépendante, sans corriger la prestation en cours.",
+        "difficulte": "transfert",
+        "representation": "écrit ou oral justifié, preuves A1/A2; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Aménagement du temps, police, lecteur d’écran et dictée fidèle autorisés avant l’essai; ni modèle, ni proposition de fait, ni reformulation par l’adulte pendant la preuve. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "A: synthèse autonome de l’enjeu du logement, sources Statistique Canada 2016/2021 et SHQ 2026."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-013-q-010",
+      "course_ref": "qc-pri-us-013",
+      "objective_ref": "qc-pri-us-013/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME B — Mobilité collective : lis les documents B1 et B2. Dans une nouvelle synthèse de 5 à 7 phrases, décris l’enjeu de mobilité au Québec, la portée de la politique, deux acteurs et besoins différenciés, puis deux limites de ce que ces pages prouvent. Cite B1 et B2 avec leurs dates. Ne transpose pas les chiffres du logement.",
+      "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève croit que toutes les régions sont desservies identiquement, entraîner l’échelle et la preuve de fréquentation; si un acteur est absent, construire un tableau de rôles hors épreuve; organiser une réévaluation indépendante après remédiation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-013/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:aa9e6248e42f4841b2c89f126fbce3e3740b5b8576eae45b0c6ad5702ae37147",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-013-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-013-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME B — Mobilité collective : lis les documents B1 et B2. Dans une nouvelle synthèse de 5 à 7 phrases, décris l’enjeu de mobilité au Québec, la portée de la politique, deux acteurs et besoins différenciés, puis deux limites de ce que ces pages prouvent. Cite B1 et B2 avec leurs dates. Ne transpose pas les chiffres du logement.",
+        "stimulus": "B1 — Gouvernement du Québec, Politique de mobilité durable – 2030, dévoilée 17 avril 2018 : porte sur tous les modes de transport, les déplacements des personnes et marchandises, et toutes les régions du Québec. Il s’agit d’une portée de politique.\nB2 — Gouvernement du Québec, « Aide financière pour le transport collectif », page mise à jour 13 juillet 2026 : dispositifs de soutien aux organismes municipaux, au transport adapté et au transport collectif régional des aînés en milieu rural. Aucune fréquence réelle de services municipaux n’est fournie.",
+        "reponse_attendue": "Une production recevable : « La mobilité collective pose une question d’accès aux déplacements sur des territoires variés au Québec. La politique présentée en 2018 couvre l’ensemble des régions et des modes de transport (B1), mais cela ne décrit pas les services réels de chaque municipalité. Le gouvernement présente en 2026 des soutiens, dont ceux destinés aux organismes municipaux, au transport adapté et aux aînés des milieux ruraux (B2). Le ministère/gouvernement définit des orientations et dispositifs; les organismes municipaux peuvent développer des services. Les documents ne donnent ni horaire local, ni résultat chiffré des aides. Il faudrait des données datées sur les services et leurs utilisateurs. » Variantes permises seulement si faits, institutions, portée et limites restent exacts.",
+        "criteres": [
+          "M1 Fait exact : politique du 17 avril 2018 et portée tous modes/régions correctement citée.",
+          "M2 Croisement : B1 (orientation 2018) et B2 (dispositifs 2026) tous deux exploités, sans présenter une aide comme résultat.",
+          "M3 Deux acteurs et rôles/territoires pertinents : gouvernement et organismes municipaux, diversité des besoins.",
+          "M4 Deux limites fondées : couverture d’une politique ≠ desserte réelle; résultats/fréquence locaux inconnus.",
+          "M5 Composition nouvelle, autonome et organisée en 5 à 7 phrases/équivalent oral, non recopiée de la preuve A."
+        ],
+        "feedback": "Si l’élève croit que toutes les régions sont desservies identiquement, entraîner l’échelle et la preuve de fréquentation; si un acteur est absent, construire un tableau de rôles hors épreuve; organiser une réévaluation indépendante après remédiation.",
+        "difficulte": "transfert",
+        "representation": "écrit/oral argumenté, preuve B1/B2; production personnelle vérifiable au moyen de références documentaires datées, sous une modalité écrite, orale ou dictée fidèle",
+        "variations_permises": "Même accessibilité et autonomie que A; seul le mode de présentation varie. Sources et contexte B sont verrouillés. Les aménagements de lecture, du rythme et du mode de communication ne doivent fournir aucune réponse ni modifier les documents.",
+        "contraintes": "Stimulus daté, sources fixes attribuées; ne changer aucune valeur, date, population, causalité ou politique. Présentation en texte, oral ou dictée fidèle permise; aucune correction libre par IA ni cas improvisé.",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "preuve_maitrise": "B: synthèse nouvelle de l’enjeu de mobilité, sources politique 2018 et aides collectives 2026."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

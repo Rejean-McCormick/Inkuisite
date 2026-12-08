@@ -1,0 +1,780 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-us-005-import",
+  "title": "Import à qualifier · qc-pri-us-005",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-us-005",
+    "family_id": "qc-pri-us-005-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-us-005-q-001",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Identifie auteur, date et type de chaque document. Cite une affirmation de chacun, puis dis ce qu’on peut et ne peut pas conclure sur les heures du marché.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Marché local fictif, 1904 (aucun document historique authentique).\nSource A — Avis affiché; auteur/créateur: Comité du marché; date de création: 1904-04-06; texte: « À compter de samedi, le marché ouvrira à 8 h. »\nSource B — Carnet personnel; auteur/créateur: Louise Gagnon; date de création: 1904-04-10; texte: « À 9 h ce samedi, j’ai vu trois étals ouverts. »\nNote B: Témoignage situé, non inventaire du marché.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu as écrit « tous les étals à 8 h », vérifie que B ne parle que de trois étals à 9 h. Le verbe « ouvrira » reste une annonce. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-001",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Identifie auteur, date et type de chaque document. Cite une affirmation de chacun, puis dis ce qu’on peut et ne peut pas conclure sur les heures du marché.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Marché local fictif, 1904 (aucun document historique authentique).\nSource A — Avis affiché; auteur/créateur: Comité du marché; date de création: 1904-04-06; texte: « À compter de samedi, le marché ouvrira à 8 h. »\nSource B — Carnet personnel; auteur/créateur: Louise Gagnon; date de création: 1904-04-10; texte: « À 9 h ce samedi, j’ai vu trois étals ouverts. »\nNote B: Témoignage situé, non inventaire du marché.",
+        "reponse_attendue": "A (Avis affiché, Comité du marché, 1904-04-06) et B (Carnet personnel, Louise Gagnon, 1904-04-10). A annonce une ouverture à 8 h à partir du samedi; B rapporte trois étals ouverts à 9 h un samedi. On ne peut pas déduire que tous les étals ouvraient chaque samedi dès 8 h. Point de vue comparé : Le comité prescrit une règle; Louise décrit ce qu’elle a observé à 9 h. Affirmation excessive à rejeter : « Tous les marchands sont arrivés à 8 h. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Si tu as écrit « tous les étals à 8 h », vérifie que B ne parle que de trois étals à 9 h. Le verbe « ouvrira » reste une annonce. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "diagnostic",
+        "representation": "avis public et carnet personnel",
+        "scenario_code": "D1",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-002",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sépare projet, inscription et participation réelle. Précise une question que les deux sources ne tranchent pas.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Fête locale fictive, 1922 (aucun document historique authentique).\nSource A — Affiche; auteur/créateur: Association du village; date de création: 1922-05-03; texte: « Une fête avec jeux est prévue le 12 mai sur la place. »\nSource B — Registre d’inscription; auteur/créateur: Responsable des activités; date de création: 1922-05-12; texte: « Inscrits aux jeux : 18 personnes. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La liste des inscrits n’est pas un relevé de présence : remplace « ont participé » par « ont été inscrits ». Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-002",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Sépare projet, inscription et participation réelle. Précise une question que les deux sources ne tranchent pas.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Fête locale fictive, 1922 (aucun document historique authentique).\nSource A — Affiche; auteur/créateur: Association du village; date de création: 1922-05-03; texte: « Une fête avec jeux est prévue le 12 mai sur la place. »\nSource B — Registre d’inscription; auteur/créateur: Responsable des activités; date de création: 1922-05-12; texte: « Inscrits aux jeux : 18 personnes. »",
+        "reponse_attendue": "A (Affiche, Association du village, 1922-05-03) et B (Registre d’inscription, Responsable des activités, 1922-05-12). L’affiche prévoit la fête et le registre note 18 personnes inscrites. Rien ne garantit que toutes les personnes inscrites ont participé ni que tous les jeux ont eu lieu. Point de vue comparé : L’association fait la promotion; le responsable consigne une inscription, pas l’ensemble de la fête. Affirmation excessive à rejeter : « Exactement 18 personnes ont joué toute la journée. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "La liste des inscrits n’est pas un relevé de présence : remplace « ont participé » par « ont été inscrits ». Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "diagnostic",
+        "representation": "affiche et registre",
+        "scenario_code": "D2",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-003",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Nomme les créateurs, relève une affirmation propre à chaque source et propose une interprétation prudente des horaires et de la fréquentation.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Bibliothèque locale fictive, 1909 (aucun document historique authentique).\nSource A — Note du bibliothécaire; auteur/créateur: M. Armand; date de création: 1909-09-01; texte: « La salle de lecture est ouverte les mardis de 16 h à 18 h. »\nSource B — Lettre; auteur/créateur: Élise Morel; date de création: 1909-09-08; texte: « Mardi, je suis arrivée à 17 h et j’ai trouvé deux personnes dans la salle. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Deux personnes vues à 17 h ne représentent pas l’ensemble des usagers; limite ta conclusion à la scène datée. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-003",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Nomme les créateurs, relève une affirmation propre à chaque source et propose une interprétation prudente des horaires et de la fréquentation.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Bibliothèque locale fictive, 1909 (aucun document historique authentique).\nSource A — Note du bibliothécaire; auteur/créateur: M. Armand; date de création: 1909-09-01; texte: « La salle de lecture est ouverte les mardis de 16 h à 18 h. »\nSource B — Lettre; auteur/créateur: Élise Morel; date de création: 1909-09-08; texte: « Mardi, je suis arrivée à 17 h et j’ai trouvé deux personnes dans la salle. »",
+        "reponse_attendue": "A (Note du bibliothécaire, M. Armand, 1909-09-01) et B (Lettre, Élise Morel, 1909-09-08). La note indique les heures annoncées du mardi; la lettre rapporte deux personnes vues à 17 h un mardi. Elles sont compatibles, mais ne mesurent pas la fréquentation de tous les mardis. Point de vue comparé : Gestionnaire (règle et organisation) contre lectrice (expérience ponctuelle). Affirmation excessive à rejeter : « La bibliothèque n’accueille jamais plus de deux personnes. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Deux personnes vues à 17 h ne représentent pas l’ensemble des usagers; limite ta conclusion à la scène datée. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "guidée",
+        "representation": "note de gestion et lettre",
+        "scenario_code": "G1",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-004",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare ce que l’avis annonce et ce que la carte raconte. Peut-on certifier que la passerelle était physiquement fermée le 6 juin?",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Pont fictif, 1915 (aucun document historique authentique).\nSource A — Avis administratif; auteur/créateur: Service des travaux; date de création: 1915-06-02; texte: « La passerelle sera fermée du 5 au 7 juin pour réparations. »\nSource B — Carte postale; auteur/créateur: Julien Roy; date de création: 1915-06-06; texte: « Ce matin, j’ai pris le chemin du moulin plutôt que la passerelle. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Un détour ne prouve pas la fermeture du pont : demande quelle trace attesterait directement son état. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-004",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Compare ce que l’avis annonce et ce que la carte raconte. Peut-on certifier que la passerelle était physiquement fermée le 6 juin?",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Pont fictif, 1915 (aucun document historique authentique).\nSource A — Avis administratif; auteur/créateur: Service des travaux; date de création: 1915-06-02; texte: « La passerelle sera fermée du 5 au 7 juin pour réparations. »\nSource B — Carte postale; auteur/créateur: Julien Roy; date de création: 1915-06-06; texte: « Ce matin, j’ai pris le chemin du moulin plutôt que la passerelle. »",
+        "reponse_attendue": "A (Avis administratif, Service des travaux, 1915-06-02) et B (Carte postale, Julien Roy, 1915-06-06). L’avis projette la fermeture des 5, 6 et 7 juin; Julien rapporte avoir emprunté un autre chemin le 6. Son détour est compatible avec la fermeture, sans en constituer une preuve directe. Point de vue comparé : Service des travaux (plan) contre usager (choix de trajet). Affirmation excessive à rejeter : « Le pont était absolument infranchissable toute la semaine. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Un détour ne prouve pas la fermeture du pont : demande quelle trace attesterait directement son état. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "guidée",
+        "representation": "avis municipal et carte postale",
+        "scenario_code": "G2",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-005",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Distingue la date de rédaction de B de la date évoquée. Qu’est-ce qui est concordant? Qu’est-ce qui exige une autre trace?",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Souvenir fictif d’une inauguration, 1920/1941 (aucun document historique authentique).\nSource A — Invitation; auteur/créateur: Comité de la salle; date de création: 1920-10-01; texte: « Inauguration de la salle prévue le 15 octobre 1920. »\nSource B — Souvenir rédigé plus tard; auteur/créateur: Noémie Petit; date de création: 1941-03-02; texte: « Je me souviens de l’inauguration de la salle en octobre 1920. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Sépare 1941 (écriture du souvenir) et octobre 1920 (événement évoqué) avant de comparer. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-005",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Distingue la date de rédaction de B de la date évoquée. Qu’est-ce qui est concordant? Qu’est-ce qui exige une autre trace?",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Souvenir fictif d’une inauguration, 1920/1941 (aucun document historique authentique).\nSource A — Invitation; auteur/créateur: Comité de la salle; date de création: 1920-10-01; texte: « Inauguration de la salle prévue le 15 octobre 1920. »\nSource B — Souvenir rédigé plus tard; auteur/créateur: Noémie Petit; date de création: 1941-03-02; texte: « Je me souviens de l’inauguration de la salle en octobre 1920. »",
+        "reponse_attendue": "A (Invitation, Comité de la salle, 1920-10-01) et B (Souvenir rédigé plus tard, Noémie Petit, 1941-03-02). A est une invitation datée de 1920 et annonce le 15 octobre. B, créée en 1941, se souvient d’une inauguration en octobre 1920. Les sources convergent sur un mois évoqué, mais ne prouvent pas à elles seules le déroulement exact le 15. Point de vue comparé : Organisateur prévoyant un événement contre témoin racontant après vingt ans. Affirmation excessive à rejeter : « Le souvenir a été écrit le 15 octobre 1920. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Sépare 1941 (écriture du souvenir) et octobre 1920 (événement évoqué) avant de comparer. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "guidée",
+        "representation": "invitation et souvenir rétrospectif",
+        "scenario_code": "G3",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-006",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rédige un court tableau comparatif : nature, auteur, date, affirmation, point de vue, limite. Énonce ce que les deux attestent sans transformer une affirmation en preuve totale.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — École fictive, 1907 (aucun document historique authentique).\nSource A — Bilan de projet; auteur/créateur: Enseignante Mme Côté; date de création: 1907-10-30; texte: « Notre classe a semé 12 rangs de légumes au printemps. »\nSource B — Carnet d’élève; auteur/créateur: Béatrice M.; date de création: 1907-06-11; texte: « Mon groupe a travaillé aux deux premiers rangs ce matin. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "« Semé » ne signifie ni « récolté » ni « participé de façon identique ». Reste au plus près du mot cité. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-006",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Rédige un court tableau comparatif : nature, auteur, date, affirmation, point de vue, limite. Énonce ce que les deux attestent sans transformer une affirmation en preuve totale.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — École fictive, 1907 (aucun document historique authentique).\nSource A — Bilan de projet; auteur/créateur: Enseignante Mme Côté; date de création: 1907-10-30; texte: « Notre classe a semé 12 rangs de légumes au printemps. »\nSource B — Carnet d’élève; auteur/créateur: Béatrice M.; date de création: 1907-06-11; texte: « Mon groupe a travaillé aux deux premiers rangs ce matin. »",
+        "reponse_attendue": "A (Bilan de projet, Enseignante Mme Côté, 1907-10-30) et B (Carnet d’élève, Béatrice M., 1907-06-11). Le bilan affirme que la classe a semé 12 rangs; le carnet situe le travail d’un groupe sur deux rangs un matin. Les deux parlent de jardinage scolaire, mais aucun ne permet de vérifier à lui seul la récolte totale ni la participation égale de chaque élève. Point de vue comparé : Enseignante (bilan collectif) contre élève (activité de groupe datée). Affirmation excessive à rejeter : « Tous les élèves ont récolté chacun 12 rangs. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "« Semé » ne signifie ni « récolté » ni « participé de façon identique ». Reste au plus près du mot cité. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "autonome",
+        "representation": "rapport et carnet",
+        "scenario_code": "A1",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-007",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Indique un accord de thème et une différence de portée entre A et B; formule une conclusion qui respecte les limites.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Service de bateau fictif, 1913 (aucun document historique authentique).\nSource A — Horaire diffusé; auteur/créateur: Compagnie du traversier; date de création: 1913-07-01; texte: « Départs annoncés : 7 h et 17 h, du lundi au samedi. »\nSource B — Carte postale; auteur/créateur: Rita Bélanger; date de création: 1913-07-17; texte: « Le bateau de 17 h est parti après 17 h 30 aujourd’hui. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une usagère rapporte un seul départ tardif; ne transforme pas l’incident en habitude quotidienne. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-007",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Indique un accord de thème et une différence de portée entre A et B; formule une conclusion qui respecte les limites.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Service de bateau fictif, 1913 (aucun document historique authentique).\nSource A — Horaire diffusé; auteur/créateur: Compagnie du traversier; date de création: 1913-07-01; texte: « Départs annoncés : 7 h et 17 h, du lundi au samedi. »\nSource B — Carte postale; auteur/créateur: Rita Bélanger; date de création: 1913-07-17; texte: « Le bateau de 17 h est parti après 17 h 30 aujourd’hui. »",
+        "reponse_attendue": "A (Horaire diffusé, Compagnie du traversier, 1913-07-01) et B (Carte postale, Rita Bélanger, 1913-07-17). A publie les départs prévus; B dit qu’un départ précis de 17 h a eu plus d’une demi-heure de retard le 17 juillet. Les horaires publiés ne garantissent pas tous les départs réels. Point de vue comparé : Compagnie (service annoncé) et usagère (incident précis). Affirmation excessive à rejeter : « Le bateau partait en retard chaque jour. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Une usagère rapporte un seul départ tardif; ne transforme pas l’incident en habitude quotidienne. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "autonome",
+        "representation": "horaire imprimé et carte",
+        "scenario_code": "A2",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-008",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare les sources et précise ce qu’une personne pourrait interpréter, puis les preuves supplémentaires qui seraient nécessaires pour confirmer la durée de fonctionnement.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Équipement communal fictif, 1928 (aucun document historique authentique).\nSource A — Registre de travaux; auteur/créateur: Équipe municipale; date de création: 1928-08-09; texte: « Joint de la pompe remplacé aujourd’hui. »\nSource B — Journal personnel; auteur/créateur: Émile D.; date de création: 1928-08-10; texte: « La pompe fonctionne de nouveau ce matin. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une réparation consignée et un fonctionnement observé le lendemain n’établissent ni une cause exclusive ni une durée. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-008",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Compare les sources et précise ce qu’une personne pourrait interpréter, puis les preuves supplémentaires qui seraient nécessaires pour confirmer la durée de fonctionnement.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Équipement communal fictif, 1928 (aucun document historique authentique).\nSource A — Registre de travaux; auteur/créateur: Équipe municipale; date de création: 1928-08-09; texte: « Joint de la pompe remplacé aujourd’hui. »\nSource B — Journal personnel; auteur/créateur: Émile D.; date de création: 1928-08-10; texte: « La pompe fonctionne de nouveau ce matin. »",
+        "reponse_attendue": "A (Registre de travaux, Équipe municipale, 1928-08-09) et B (Journal personnel, Émile D., 1928-08-10). Le registre rapporte un remplacement de joint le 9 août; le journal décrit une pompe qui fonctionne le lendemain matin. Il est raisonnable d’envisager un lien, mais sa cause et la durée de la réparation ne sont pas établies directement. Point de vue comparé : Technicien (travail consigné) et usager (constat ponctuel). Affirmation excessive à rejeter : « La réparation a réglé le problème pour les dix années suivantes. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Une réparation consignée et un fonctionnement observé le lendemain n’établissent ni une cause exclusive ni une durée. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "autonome",
+        "representation": "registre technique et journal",
+        "scenario_code": "A3",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-009",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Précise ce que chaque document renseigne. Peut-on conclure au succès de la foire ou même que le reçu a été émis sur le site de la foire?",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Foire fictive, 1934 (aucun document historique authentique).\nSource A — Programme; auteur/créateur: Comité de la foire; date de création: 1934-08-03; texte: « Concours et kiosques annoncés pour le 8 août. »\nSource B — Reçu de vente; auteur/créateur: Commerce Lavoie; date de création: 1934-08-08; texte: « Vente : une miche et deux pommes, 8 août 1934. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Le même jour ne garantit pas le même endroit; il faut une mention explicite du kiosque de foire. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-009",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Précise ce que chaque document renseigne. Peut-on conclure au succès de la foire ou même que le reçu a été émis sur le site de la foire?",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Foire fictive, 1934 (aucun document historique authentique).\nSource A — Programme; auteur/créateur: Comité de la foire; date de création: 1934-08-03; texte: « Concours et kiosques annoncés pour le 8 août. »\nSource B — Reçu de vente; auteur/créateur: Commerce Lavoie; date de création: 1934-08-08; texte: « Vente : une miche et deux pommes, 8 août 1934. »",
+        "reponse_attendue": "A (Programme, Comité de la foire, 1934-08-03) et B (Reçu de vente, Commerce Lavoie, 1934-08-08). Le programme annonce une activité pour le 8 août; le reçu atteste une transaction enregistrée le 8 août au commerce indiqué. Rien ne rattache explicitement la vente au site de la foire; le succès collectif n’est pas établi. Point de vue comparé : Comité qui invite et commerçant qui consigne une opération. Affirmation excessive à rejeter : « La foire a été un immense succès commercial. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Le même jour ne garantit pas le même endroit; il faut une mention explicite du kiosque de foire. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "autonome",
+        "representation": "programme et reçu",
+        "scenario_code": "A4",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-010",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide : cite auteur, date et nature de chaque source; distingue l’annonce, l’action documentée et une hypothèse sur les bénéficiaires. Compare les points de vue, nomme une limite et propose une vérification.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Organisation d’entraide fictive, 1916 (aucun document historique authentique).\nSource A — Avis de l’association; auteur/créateur: Association des voisins; date de création: 1916-01-12; texte: « Des livraisons de bois aux familles inscrites commenceront le 15 janvier. »\nSource B — Feuille de remise; auteur/créateur: Samir Beaulieu, bénévole; date de création: 1916-01-16; texte: « Hier, j’ai remis trois paniers de petit bois au dépôt. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Distingue début annoncé, dépôt attesté et livraisons aux familles non documentées; une liste de remise aiderait. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-010",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Sans aide : cite auteur, date et nature de chaque source; distingue l’annonce, l’action documentée et une hypothèse sur les bénéficiaires. Compare les points de vue, nomme une limite et propose une vérification.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Organisation d’entraide fictive, 1916 (aucun document historique authentique).\nSource A — Avis de l’association; auteur/créateur: Association des voisins; date de création: 1916-01-12; texte: « Des livraisons de bois aux familles inscrites commenceront le 15 janvier. »\nSource B — Feuille de remise; auteur/créateur: Samir Beaulieu, bénévole; date de création: 1916-01-16; texte: « Hier, j’ai remis trois paniers de petit bois au dépôt. »",
+        "reponse_attendue": "A (Avis de l’association, Association des voisins, 1916-01-12) et B (Feuille de remise, Samir Beaulieu, bénévole, 1916-01-16). A annonce des livraisons futures dès le 15 janvier; B consigne trois paniers de bois remis au dépôt la veille du 16 janvier. On ne sait pas à partir de ces seuls textes quelles familles ont reçu du bois ni si toutes les livraisons prévues ont eu lieu. Point de vue comparé : Association (promesse et organisation) contre bénévole (geste local documenté). Affirmation excessive à rejeter : « Toutes les familles inscrites ont reçu leur livraison le 15 janvier. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Distingue début annoncé, dépôt attesté et livraisons aux familles non documentées; une liste de remise aiderait. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "maitrise",
+        "representation": "avis collectif et feuille de distribution",
+        "scenario_code": "M1",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": "Organisation d’entraide fictive, 1916"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-011",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans aide : identifie qui écrit et quand, relève les affirmations distinctes, compare annonce et observation, explique un point de vue et délimite ce qui demeure inconnu. Donne une source complémentaire souhaitable.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Transport ferroviaire fictif, 1931 (aucun document historique authentique).\nSource A — Avis de gare; auteur/créateur: Administration de la gare; date de création: 1931-04-21; texte: « À partir du 25 avril, le train de 10 h sera annoncé au quai 2. »\nSource B — Lettre de voyage; auteur/créateur: Marcelle O.; date de création: 1931-04-26; texte: « Hier, j’ai attendu au quai 2; notre train de 10 h est arrivé avec vingt minutes de retard. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Annuler une généralisation demande de citer la date et le train particuliers, pas de tout extrapoler. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-011",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Sans aide : identifie qui écrit et quand, relève les affirmations distinctes, compare annonce et observation, explique un point de vue et délimite ce qui demeure inconnu. Donne une source complémentaire souhaitable.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Transport ferroviaire fictif, 1931 (aucun document historique authentique).\nSource A — Avis de gare; auteur/créateur: Administration de la gare; date de création: 1931-04-21; texte: « À partir du 25 avril, le train de 10 h sera annoncé au quai 2. »\nSource B — Lettre de voyage; auteur/créateur: Marcelle O.; date de création: 1931-04-26; texte: « Hier, j’ai attendu au quai 2; notre train de 10 h est arrivé avec vingt minutes de retard. »",
+        "reponse_attendue": "A (Avis de gare, Administration de la gare, 1931-04-21) et B (Lettre de voyage, Marcelle O., 1931-04-26). A annonce un changement de quai pour le train de 10 h à partir du 25 avril; B rapporte avoir attendu au quai 2 et un train arrivé en retard le 25 avril. Ces traces concordent sur le quai indiqué/observé; elles ne prouvent pas que tous les trains ont ensuite respecté cette règle. Point de vue comparé : Gare (directive officielle) et voyageuse (expérience datée). Affirmation excessive à rejeter : « Tous les trains étaient ponctuels et prenaient le quai 2. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Annuler une généralisation demande de citer la date et le train particuliers, pas de tout extrapoler. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "maitrise",
+        "representation": "avis de service et récit de voyage",
+        "scenario_code": "M2",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": "Transport ferroviaire fictif, 1931"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-us-005-q-012",
+      "course_ref": "qc-pri-us-005",
+      "objective_ref": "qc-pri-us-005/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare le plan de 1926 et le témoignage transcrit en 1952. Explique en quoi plan et mémoire répondent à des questions différentes et ce qu’on ne peut établir sur les chemins utilisés par tous.",
+      "stimulus": "Corpus DIDACTIQUE FICTIF — Chemins d’une localité fictive, 1926 (aucun document historique authentique).\nSource A — Plan simplifié légendé; auteur/créateur: Bureau des chemins; date de création: 1926-05-20; texte: « École — chemin du Nord — atelier. Le plan montre un chemin reliant l’école à l’atelier. »\nSource B — Souvenir oral retranscrit; auteur/créateur: Témoin Ada R., propos recueillis par É. Martin; date de création: 1952-11-14; texte: « Quand j’allais à l’atelier vers 1926, je prenais parfois le sentier près du ruisseau. »\nNote B: Date de transcription 1952; temps évoqué approximatif.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Un plan indique un parcours représenté; un souvenir évoque un usage individuel. Ne confonds pas date de transcription et date racontée. Réécris une conclusion limitée appuyée sur les deux extraits."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-us-005/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:edfde213f2ff62038bb761ed6fedeaa31d549f2179e835f79ce5820d6a60cfae",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-us-005-q-012",
+        "objectif_id": "obj-1",
+        "mode": "scenario_controle",
+        "consigne": "Compare le plan de 1926 et le témoignage transcrit en 1952. Explique en quoi plan et mémoire répondent à des questions différentes et ce qu’on ne peut établir sur les chemins utilisés par tous.",
+        "stimulus": "Corpus DIDACTIQUE FICTIF — Chemins d’une localité fictive, 1926 (aucun document historique authentique).\nSource A — Plan simplifié légendé; auteur/créateur: Bureau des chemins; date de création: 1926-05-20; texte: « École — chemin du Nord — atelier. Le plan montre un chemin reliant l’école à l’atelier. »\nSource B — Souvenir oral retranscrit; auteur/créateur: Témoin Ada R., propos recueillis par É. Martin; date de création: 1952-11-14; texte: « Quand j’allais à l’atelier vers 1926, je prenais parfois le sentier près du ruisseau. »\nNote B: Date de transcription 1952; temps évoqué approximatif.",
+        "reponse_attendue": "A (Plan simplifié légendé, Bureau des chemins, 1926-05-20) et B (Souvenir oral retranscrit, Témoin Ada R., propos recueillis par É. Martin, 1952-11-14). Le plan présente un chemin reliant école et atelier en 1926; le souvenir transcrit en 1952 évoque un sentier emprunté parfois vers 1926. L’un décrit un trajet représenté, l’autre un usage personnel rappelé plus tard; on ne connaît pas la fréquence réelle des trajets de tous les habitants. Point de vue comparé : Administration qui cartographie un trajet et témoin qui rapporte une pratique personnelle a posteriori. Affirmation excessive à rejeter : « Tous les élèves empruntaient toujours le sentier. »; elle n’est pas contenue ni corroborée par les deux sources. Pour établir le fait externe correspondant, rechercher un relevé contemporain indépendant et daté (registre de présence ou d’exécution, autre témoin ou pièce d’archive selon le cas). Une formulation équivalente et étayée est acceptable; exiger que la limite et la distinction entre énoncé de source et événement confirmé restent explicites.",
+        "criteres": [
+          "R1 : identifier correctement la nature, le créateur et la date de création de A et B, sans attribuer une date racontée à la création.",
+          "R2 : relever et attribuer une affirmation exacte par source, avec mots/indices précis et distinction annoncé/constaté/inscrit si nécessaire.",
+          "R3 : séparer document et événement externe, formuler une inférence prudente et signaler au moins une limite ou conclusion non démontrée.",
+          "R4 : comparer les positions des deux auteurs et proposer une pièce indépendante utile à la vérification."
+        ],
+        "feedback": "Un plan indique un parcours représenté; un souvenir évoque un usage individuel. Ne confonds pas date de transcription et date racontée. Réécris une conclusion limitée appuyée sur les deux extraits.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-us-005-ev-01",
+        "phase": "transfert",
+        "representation": "plan textuel et souvenir oral retranscrit",
+        "scenario_code": "T1",
+        "barreme_ou_rubrique": "R1, R2, R3, R4 : chacun 0, 1 ou 2 selon evaluation/GRILLE_MAITRISE.md; correction sur indices cités, sans inférence automatisée libre.",
+        "variabilite_permises": "Reformulation de réponse ou modalité d’expression équivalente. Corpus et dates figés; aucune génération de nouveaux documents, de nouvelles attributions ou de réponses sans validation humaine.",
+        "contexte_maitrise": null
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,782 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ale-012-import",
+  "title": "Import à qualifier · qc-pri-ale-012",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ale-012",
+    "family_id": "qc-pri-ale-012-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ale-012-q-001",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Name the first revision problem (meaning or conventions), then give an annotated revision and one reason. Do not invent a fact.",
+      "stimulus": "Fictional class note for families: `Please bring it tomorrow. our class will meet in Room 4.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "If you supplied a book or bag, where was it in the draft? Mark a question for the writer before fixing `our`."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Name the first revision problem (meaning or conventions), then give an annotated revision and one reason. Do not invent a fact.",
+        "stimulus": "Fictional class note for families: `Please bring it tomorrow. our class will meet in Room 4.`",
+        "reponse_attendue": "[M] The word `it` does not identify an object. Write `Question for the writer: What should families bring?` rather than naming an object. [F] `our` → `Our` in `Our class will meet in Room 4.` One safe interim copy is `Our class will meet in Room 4. [Writer must clarify what to bring.]`. Reason: clarity about the missing object comes before capitalization.",
+        "criteres": [
+          "Identifies unresolved meaning before form.",
+          "Does not invent the object to bring.",
+          "Fixes the sentence-initial capital or correctly explains the form check.",
+          "Gives reader-focused justification."
+        ],
+        "feedback": "If you supplied a book or bag, where was it in the draft? Mark a question for the writer before fixing `our`.",
+        "difficulte": "initial",
+        "representation": "brouillon avec note de lecteur",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Avis de classe : sens avant forme",
+        "variation_admissible": "Equivalent clear clarification questions and equivalent interim annotations; no invented objects.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-002",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Reorder the sentences, mark one [M/C] change and one [F] check, and explain why sequence comes first.",
+      "stimulus": "Fictional draft: `Finally, the class closed the box. first, the class put the notes inside. Then the class folded the lid.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Read the procedure as a person following it: does your first line really describe the first action?"
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Reorder the sentences, mark one [M/C] change and one [F] check, and explain why sequence comes first.",
+        "stimulus": "Fictional draft: `Finally, the class closed the box. first, the class put the notes inside. Then the class folded the lid.`",
+        "reponse_attendue": "`First, the class put the notes inside. Then the class folded the lid. Finally, the class closed the box.` [M/C] place the stated steps in sequence; [F] `first` → `First`. All three actions stay.",
+        "criteres": [
+          "Preserves three given actions.",
+          "Makes the sequence easy to follow.",
+          "Uses a correct capital at sentence start.",
+          "Justifies doing meaning/sequence before form."
+        ],
+        "feedback": "Read the procedure as a person following it: does your first line really describe the first action?",
+        "difficulte": "initial",
+        "representation": "cartes de phrases + texte annoté",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Procédure : ordre temporel",
+        "variation_admissible": "Connectors `Next` and `Then` are interchangeable if the order remains accurate.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-003",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Explain which information is missing; annotate an honest interim revision without deciding who the pronoun means. Check one convention.",
+      "stimulus": "Fictional narrative: `Lena spoke to Ava after class. She carried the poster home. the class waited.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Correct spelling will not tell the reader who carried the poster. A question is an appropriate revision step."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Explain which information is missing; annotate an honest interim revision without deciding who the pronoun means. Check one convention.",
+        "stimulus": "Fictional narrative: `Lena spoke to Ava after class. She carried the poster home. the class waited.`",
+        "reponse_attendue": "[M/C] `She` may mean Lena or Ava: `Question for the writer: Did Lena or Ava carry the poster home?` Do not choose without evidence. [F] `the class waited` → `The class waited.` Preserve both named people and the existence of the poster.",
+        "criteres": [
+          "Recognizes at least two possible antecedents.",
+          "Asks for clarification instead of guessing.",
+          "Checks the sentence-initial capital.",
+          "Justifies the decision for a future reader."
+        ],
+        "feedback": "Correct spelling will not tell the reader who carried the poster. A question is an appropriate revision step.",
+        "difficulte": "initial",
+        "representation": "annotation de référence",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Pronom ambigu : clarification",
+        "variation_admissible": "Alternative unambiguous clarification questions accepted; assigning the poster to either person without confirmation is not.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-004",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Revise the newsletter note. Preserve distinct facts, remove needless repetition, and mark an appropriate form check.",
+      "stimulus": "Fictional note: `The chess club meets on Monday. The chess club meets on Monday. we use the library tables.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Notice what is stated and what is only implied. We know the tables are used; we do not know precisely where every club meeting happens."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Revise the newsletter note. Preserve distinct facts, remove needless repetition, and mark an appropriate form check.",
+        "stimulus": "Fictional note: `The chess club meets on Monday. The chess club meets on Monday. we use the library tables.`",
+        "reponse_attendue": "`The chess club meets on Monday. We use the library tables.` [M] remove the repeated meeting sentence; [F] `we` → `We`. A smoother equivalent: `On Monday, the chess club meets at the library tables` is NOT guaranteed to preserve meaning (the original says tables are used, not necessarily that the meeting is at them), so avoid that inference.",
+        "criteres": [
+          "Retains Monday meeting and table use as separate facts.",
+          "Removes repetition.",
+          "Repairs or justifies a form check.",
+          "Avoids unsupported claims about the meeting location."
+        ],
+        "feedback": "Notice what is stated and what is only implied. We know the tables are used; we do not know precisely where every club meeting happens.",
+        "difficulte": "initial",
+        "representation": "avant/après + tags",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Bulletin : supprimer une répétition",
+        "variation_admissible": "Different punctuation and sentence connections accepted if the two stated facts remain clear.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-005",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Revise this two-sentence record. Explain why `because` would not be justified and give one honest connective.",
+      "stimulus": "Fictional observation: `The window was open. A paper fell from the table.` A suggested editor wrote: `A paper fell because the window was open.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "What evidence links the open window to the falling paper? Without that evidence, do not claim the cause."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Revise this two-sentence record. Explain why `because` would not be justified and give one honest connective.",
+        "stimulus": "Fictional observation: `The window was open. A paper fell from the table.` A suggested editor wrote: `A paper fell because the window was open.`",
+        "reponse_attendue": "Accept `The window was open. A paper fell from the table.` or `The window was open. Then a paper fell from the table.` only if the writer confirms chronological order. [M/C] remove unsupported `because`; it introduces a cause not established by the two facts. [F] check the two full sentences and end punctuation.",
+        "criteres": [
+          "Rejects unsupported cause.",
+          "Keeps the location: from the table.",
+          "Chooses a relationship supported by the text or preserves two sentences.",
+          "Explains the higher-order choice before proofreading."
+        ],
+        "feedback": "What evidence links the open window to the falling paper? Without that evidence, do not claim the cause.",
+        "difficulte": "intermediaire",
+        "representation": "choix raisonné de liaison",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Logique des connecteurs",
+        "variation_admissible": "Preserving two sentences or explicitly requesting author confirmation is valid; adding wind or weather is not.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-006",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Explain whether meaning or conventions is the main issue, then make the smallest useful revision and justify it.",
+      "stimulus": "Fictional note: `Sam wrote a short poem. sam shared the poem with the class.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Good revisers also know when not to rewrite a clear sentence. Check the reader before changing content."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Explain whether meaning or conventions is the main issue, then make the smallest useful revision and justify it.",
+        "stimulus": "Fictional note: `Sam wrote a short poem. sam shared the poem with the class.`",
+        "reponse_attendue": "`Sam wrote a short poem. Sam shared the poem with the class.` [M] message already makes sense, so no invention or restructuring needed. [C] `the poem` is a clear reference to the poem named earlier. [F] capitalize second `sam`. Justification: fixing form is appropriate once meaning and cohesion are clear.",
+        "criteres": [
+          "Recognizes the meaning is already coherent.",
+          "Corrects sentence-initial proper name.",
+          "Does not add unsupported details.",
+          "Explains why revision need not change every stage."
+        ],
+        "feedback": "Good revisers also know when not to rewrite a clear sentence. Check the reader before changing content.",
+        "difficulte": "intermediaire",
+        "representation": "correction annotée de deux phrases",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Conventions après cohésion",
+        "variation_admissible": "May combine sentences while retaining both facts, but simply capitalizing the proper name is sufficient.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-007",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Revise this message to a new member. Identify any missing information that cannot be supplied from the draft, and explain a cohesion choice.",
+      "stimulus": "Fictional draft: `Welcome to our team! The next meeting is Tuesday. it will be fun. Come there at 3 p.m.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "`There` is not a place name. Ask where the meeting is; do not invent a classroom."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Revise this message to a new member. Identify any missing information that cannot be supplied from the draft, and explain a cohesion choice.",
+        "stimulus": "Fictional draft: `Welcome to our team! The next meeting is Tuesday. it will be fun. Come there at 3 p.m.`",
+        "reponse_attendue": "`Welcome to our team! The next meeting is on Tuesday at 3 p.m. It will be fun. [Question for the writer: Where will the meeting take place?]` [M] ask for place because `there` lacks a location; [C] combine known day and time; [F] original `it` at sentence opening needs `It` if retained. Keep the author’s original positive prediction as a prediction, not a verified fact.",
+        "criteres": [
+          "Combines or keeps known time/day accurately.",
+          "Flags absent meeting location.",
+          "Clarifies reader-facing references.",
+          "Checks a convention and explains decisions."
+        ],
+        "feedback": "`There` is not a place name. Ask where the meeting is; do not invent a classroom.",
+        "difficulte": "intermediaire",
+        "representation": "texte de message + questions",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Message à un nouveau membre : information manquante",
+        "variation_admissible": "It is equally acceptable to keep `It will be fun.` if the intended tone is preserved; various faithful layouts allowed.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-008",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Produce an annotated two- or three-sentence report; preserve all facts, and describe why you made your largest change first.",
+      "stimulus": "Fictional report: `Finally, the group showed its drawing. First, the group chose a theme. the group made the drawing. The drawing was about rivers.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Which event happened before the drawing could be shown? Start there; then polish."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Produce an annotated two- or three-sentence report; preserve all facts, and describe why you made your largest change first.",
+        "stimulus": "Fictional report: `Finally, the group showed its drawing. First, the group chose a theme. the group made the drawing. The drawing was about rivers.`",
+        "reponse_attendue": "`First, the group chose a theme. The group made a drawing about rivers. Finally, the group showed its drawing.` [M/C] put events in order; merge the topic with the drawing sentence, retaining rivers; [F] original `the` → `The` if its sentence remains or the revision starts it with `The`. Explain sense before form.",
+        "criteres": [
+          "Maintains choosing a theme, making a river drawing, and showing it.",
+          "Orders events coherently.",
+          "Resolves lowercase sentence start where applicable.",
+          "Provides specific before/after explanation."
+        ],
+        "feedback": "Which event happened before the drawing could be shown? Start there; then polish.",
+        "difficulte": "intermediaire",
+        "representation": "paragraphes réorganisés",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Compte rendu : ordre et voix",
+        "variation_admissible": "Alternative logical sentences and pronouns with a clear antecedent accepted; no additional river facts.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-009",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Keep the original events, reorder for the reader, correct forms, and explain at least two annotated changes.",
+      "stimulus": "Fictional story: `At last, Noor opened the letter. First Noor found an envelope near the door. She pick it up. Noor opened the letter at last.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "You have told the ending twice; use that space to make the sequence readable. Fix verb form after arranging the events."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Keep the original events, reorder for the reader, correct forms, and explain at least two annotated changes.",
+        "stimulus": "Fictional story: `At last, Noor opened the letter. First Noor found an envelope near the door. She pick it up. Noor opened the letter at last.`",
+        "reponse_attendue": "`First, Noor found an envelope near the door and picked it up. At last, Noor opened the letter.` [M] remove the duplicated final action; [C] put discovery before opening; [F] `pick` → `picked` and comma after `First`. An optional author clarification: whether the envelope contained the letter is only implied; do not claim that as a new stated fact.",
+        "criteres": [
+          "Keeps the reported discovery, picking up and opening.",
+          "Uses a coherent event order.",
+          "Corrects past verb form and at least one convention.",
+          "Annotates and justifies two meaningful changes."
+        ],
+        "feedback": "You have told the ending twice; use that space to make the sequence readable. Fix verb form after arranging the events.",
+        "difficulte": "intermediaire",
+        "representation": "récit annoté et réécrit",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Mini-récit : édition argumentée",
+        "variation_admissible": "Other past-tense narrations retaining actions accepted; no named addressee or invented contents.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-010",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Revise the notice for pupils joining an art activity. Annotate a meaning improvement, a cohesion improvement, and a form check. Preserve its facts.",
+      "stimulus": "Fictional invitation: `This is an invitation to make paper flags. We make paper flags in the art room. We make paper flags in the art room. come after lunch.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Keep what the reader needs: activity, place, and time. Remove the extra copy without inventing a date."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "Revise the notice for pupils joining an art activity. Annotate a meaning improvement, a cohesion improvement, and a form check. Preserve its facts.",
+        "stimulus": "Fictional invitation: `This is an invitation to make paper flags. We make paper flags in the art room. We make paper flags in the art room. come after lunch.`",
+        "reponse_attendue": "`Join us to make paper flags in the art room after lunch.` [M] remove duplication; [C] join the activity, location, and time into a single helpful message; [F] original `come` → `Come` if kept as a separate sentence. Alternative: `We are making paper flags in the art room. Come after lunch.` The time of the activity may be implied by the invitation, but do not invent a calendar date.",
+        "criteres": [
+          "Keeps paper flags, art room and after lunch.",
+          "Removes repetition and groups related details.",
+          "Identifies a sentence capitalization correction or checked convention.",
+          "Explains the benefit to invited pupils."
+        ],
+        "feedback": "Keep what the reader needs: activity, place, and time. Remove the extra copy without inventing a date.",
+        "difficulte": "intermediaire",
+        "representation": "message avec destinataire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "Invitation : adapter au lecteur",
+        "variation_admissible": "Accept a concise imperative invitation and other clear wording that preserves the given facts.",
+        "usage": "formative",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-011",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Independent mastery proof A.** Revise this short narrative for classmates. Submit the original with [M]/[C]/[F] annotations, a clean revised version, and at least three precise before→after→because explanations, including one about meaning, one about cohesion, and one about conventions. Work without prompts about which lines to change.",
+      "stimulus": "**Fictional original:** `At the end, Maya returned the map to the hiking club. First, Maya saw a map beside the club door. She put it in her bag. the next day, Maya returned the map. At the end, Maya returned the map to the hiking club.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "First assess the sequence and the repeated ending, then connect actions, and only then check `the next day`. An unexplained polished rewrite is not sufficient evidence."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-011",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "**Independent mastery proof A.** Revise this short narrative for classmates. Submit the original with [M]/[C]/[F] annotations, a clean revised version, and at least three precise before→after→because explanations, including one about meaning, one about cohesion, and one about conventions. Work without prompts about which lines to change.",
+        "stimulus": "**Fictional original:** `At the end, Maya returned the map to the hiking club. First, Maya saw a map beside the club door. She put it in her bag. the next day, Maya returned the map. At the end, Maya returned the map to the hiking club.`",
+        "reponse_attendue": "**One acceptable revised narrative:** `First, Maya saw a map beside the hiking club door and put it in her bag. The next day, she returned the map to the hiking club.` **Required trace example:** [M] remove the repeated final sentence so the reader sees the ending once; [C] move the discovery before the return and group the bag action with the discovery; [F] `the next day` → `The next day` to capitalize the sentence opening. **Fidelity:** retain discovery near the club door, bag, next-day return to club; do NOT claim who owned the map. **Accept other accurate voices and sentence structures.**",
+        "criteres": [
+          "Maintains every distinct event and does not invent ownership or other facts.",
+          "Clarifies sequence/discovery/return and makes references clear.",
+          "Checks and repairs conventions appropriately.",
+          "Provides at least three localized before/after/why annotations including sense, cohesion, form.",
+          "Completed independently without item-specific teacher hints."
+        ],
+        "feedback": "First assess the sequence and the repeated ending, then connect actions, and only then check `the next day`. An unexplained polished rewrite is not sufficient evidence.",
+        "difficulte": "transfert",
+        "representation": "récit autonome annoté et justifié",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "PREUVE A : narration de la carte égarée",
+        "variation_admissible": "Multiple faithful story structures and connectors accepted; event order must be clear; do not assume the map was stolen or who owned it.",
+        "usage": "preuve_autonome_A",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ale-012-q-012",
+      "course_ref": "qc-pri-ale-012",
+      "objective_ref": "qc-pri-ale-012/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "**Independent mastery proof B (different genre/audience).** Revise the informational message for families. Submit the original annotated, a clean version or clearly marked version awaiting factual confirmation, and at least three precise before→after→because comments. Preserve stated times and places; **flag** a missing referent rather than inventing an object.",
+      "stimulus": "**Fictional original:** `Dear families, The class trip is on Thursday. The class trip is on Thursday. we meet by the main door at 8:30 a.m. Bring them. Thank you, Planning Team.`",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "The audience can use the time and door details, but cannot know what `them` means. Ask the author before sending the final notice."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ale-012/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:78a566a4c179deff1395a450fa45321b6c57faa94fec2a0bb3e4abcae9137fdb",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ale-012-q-012",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ale-012-ev-01",
+        "mode": "fixe",
+        "consigne": "**Independent mastery proof B (different genre/audience).** Revise the informational message for families. Submit the original annotated, a clean version or clearly marked version awaiting factual confirmation, and at least three precise before→after→because comments. Preserve stated times and places; **flag** a missing referent rather than inventing an object.",
+        "stimulus": "**Fictional original:** `Dear families, The class trip is on Thursday. The class trip is on Thursday. we meet by the main door at 8:30 a.m. Bring them. Thank you, Planning Team.`",
+        "reponse_attendue": "**One acceptable draft awaiting author confirmation:** `Dear families,\n\nThe class trip is on Thursday. We meet by the main door at 8:30 a.m. [Question for the writer: What should families bring?]\n\nThank you,\nPlanning Team` **Trace:** [M] remove the repeated Thursday sentence; [C] group known time/place with the trip notice and ask about ambiguous `them`; [F] `we` → `We`. **No invented materials** (lunch, forms, boots, etc.). This remains *awaiting writer confirmation*, not a publishable invitation, until `them` is resolved.",
+        "criteres": [
+          "Preserves Thursday, main door and 8:30 a.m. exactly.",
+          "Removes duplicate information and communicates known logistics clearly.",
+          "Flags unresolved `them` with a question rather than guessing.",
+          "Fixes conventions and provides three reasoned annotation traces.",
+          "Completed independently in a context distinct from proof A."
+        ],
+        "feedback": "The audience can use the time and door details, but cannot know what `them` means. Ask the author before sending the final notice.",
+        "difficulte": "transfert",
+        "representation": "message autonome avec commentaire de clarification",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "contexte": "PREUVE B : message informatif de sortie",
+        "variation_admissible": "Equivalent messages and polite formatting accepted; an explicit unresolved query is mandatory unless author clarification is actually supplied.",
+        "usage": "preuve_autonome_B",
+        "rubrique_ref": "evaluation/GRILLE_MAITRISE.md",
+        "source_ref": "sources/REFERENCES_CONTENU.md#productions-originales"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

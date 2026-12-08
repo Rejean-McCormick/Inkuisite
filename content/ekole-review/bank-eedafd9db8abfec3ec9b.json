@@ -1,0 +1,669 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-st-002-import",
+  "title": "Import à qualifier · qc-pri-st-002",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-st-002",
+    "family_id": "qc-pri-st-002-ev-01",
+    "selection_controlee": {
+      "corpus": "st002_corpus_fixe_v1_20261008",
+      "ordre": [
+        "qc-pri-st-002-q-001",
+        "qc-pri-st-002-q-002",
+        "qc-pri-st-002-q-003",
+        "qc-pri-st-002-q-004",
+        "qc-pri-st-002-q-005",
+        "qc-pri-st-002-q-006",
+        "qc-pri-st-002-q-007",
+        "qc-pri-st-002-q-008",
+        "qc-pri-st-002-q-009",
+        "qc-pri-st-002-q-010"
+      ],
+      "regle": "sélection par ID exact, aucun générateur libre; preuves A puis B dans deux moments séparés",
+      "modes_acceptes": [
+        "fixe",
+        "scenario_controle"
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "qc-pri-st-002-q-001",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Réécris « le papier est le meilleur » sous forme d’une question à deux conditions qui pourrait être vérifiée, et précise une mesure.",
+      "stimulus": "Deux bandes de papier de même nature, l’une large de 2 cm, l’autre de 4 cm; il est possible de les disposer sur les mêmes appuis.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la question reste subjective, remplacer « meilleur » par le nom de la grandeur à observer : flèche, longueur ou nombre, avec unité."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Question testable",
+        "consigne": "Réécris « le papier est le meilleur » sous forme d’une question à deux conditions qui pourrait être vérifiée, et précise une mesure.",
+        "stimulus": "Deux bandes de papier de même nature, l’une large de 2 cm, l’autre de 4 cm; il est possible de les disposer sur les mêmes appuis.",
+        "reponse_attendue": "Exemple : « La largeur de la bande (2 ou 4 cm) change-t-elle la flèche centrale, en mm, après pose de la même gomme pendant 5 s ? » Accepter une autre mesure objective décrite. Rejeter le jugement « meilleur » sans définition.",
+        "criteres": [
+          "Une question conditionnelle comparable est formulée.",
+          "La largeur est le seul facteur proposé comme variable changée.",
+          "Une grandeur mesurable est définie avec unité et protocole de repérage."
+        ],
+        "feedback": "Si la question reste subjective, remplacer « meilleur » par le nom de la grandeur à observer : flèche, longueur ou nombre, avec unité.",
+        "difficulte": "initial",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Possibilité de répondre oralement; les deux largeurs et le thème sont fixes.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-002",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Classe ces trois phrases en observation, hypothèse et conclusion prématurée; réécris la conclusion en prédiction motivée : A « le dessin montre un papier courbé »; B « si la bande est plus large, sa flèche pourrait changer »; C « donc la largeur a prouvé son effet ».",
+      "stimulus": "Les phrases décrivent un dessin fictif; aucune mesure réelle n’a été effectuée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une prédiction est appelée preuve, distinguer ce que l’on pense avant l’essai de ce que l’on pourra conclure après mesures."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Hypothèse ou observation",
+        "consigne": "Classe ces trois phrases en observation, hypothèse et conclusion prématurée; réécris la conclusion en prédiction motivée : A « le dessin montre un papier courbé »; B « si la bande est plus large, sa flèche pourrait changer »; C « donc la largeur a prouvé son effet ».",
+        "stimulus": "Les phrases décrivent un dessin fictif; aucune mesure réelle n’a été effectuée.",
+        "reponse_attendue": "A = observation du dessin (pas observation empirique); B = hypothèse/prédiction testable, motif à ajouter « car la géométrie change »; C = conclusion prématurée car aucune donnée n’existe. Correction : « Si la largeur change, je prévois une flèche différente car…; le test pourrait réfuter cette prévision. »",
+        "criteres": [
+          "Le statut des trois phrases est correctement identifié.",
+          "La correction est conditionnelle, motivée et réfutable.",
+          "Aucune donnée inexistante n’est traitée comme résultat réel."
+        ],
+        "feedback": "Si une prédiction est appelée preuve, distinguer ce que l’on pense avant l’essai de ce que l’on pourra conclure après mesures.",
+        "difficulte": "initial",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Formulations verrouillées; variation de support de réponse seulement.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-003",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Pour le test « une étiquette de 10 ou 15 cm repliée en deux », identifie X, Y et au moins deux paramètres constants; indique un instrument de mesure.",
+      "stimulus": "Le pliage se fait selon la même procédure par un adulte; seules les longueurs initiales diffèrent.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si Y est « le papier », demander quelle propriété du papier la règle enregistrera réellement."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Choisir X et Y",
+        "consigne": "Pour le test « une étiquette de 10 ou 15 cm repliée en deux », identifie X, Y et au moins deux paramètres constants; indique un instrument de mesure.",
+        "stimulus": "Le pliage se fait selon la même procédure par un adulte; seules les longueurs initiales diffèrent.",
+        "reponse_attendue": "X = longueur initiale 10/15 cm; Y = largeur finale en cm après pliage, mesurée à la règle; constantes = même type de papier, même nombre de plis, même position de règle. Ne pas écrire que le résultat mesuré est forcément 5 ou 7,5 cm avant observation : ce ne sont que des valeurs géométriques idéales.",
+        "criteres": [
+          "X est la longueur initiale et a exactement deux valeurs définies.",
+          "Y est la longueur mesurée avec l’unité cm.",
+          "Deux constantes pertinentes sont nommées."
+        ],
+        "feedback": "Si Y est « le papier », demander quelle propriété du papier la règle enregistrera réellement.",
+        "difficulte": "initial",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Papiers 10/15 cm fixés; règle, schéma ou verbalisation permis.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-004",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Un camarade compare deux bandes, mais change à la fois leur largeur et leur type de papier. Décris pourquoi la comparaison n’isole pas la largeur et propose une procédure réparée.",
+      "stimulus": "Bande A : largeur 2 cm et papier cartonné; bande B : largeur 4 cm et papier ordinaire, avec même charge annoncée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une cause est affirmée sur la base du plan initial, rappeler qu’un résultat peut provenir de plusieurs facteurs changeants."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Corriger des constantes",
+        "consigne": "Un camarade compare deux bandes, mais change à la fois leur largeur et leur type de papier. Décris pourquoi la comparaison n’isole pas la largeur et propose une procédure réparée.",
+        "stimulus": "Bande A : largeur 2 cm et papier cartonné; bande B : largeur 4 cm et papier ordinaire, avec même charge annoncée.",
+        "reponse_attendue": "Les facteurs largeur et sorte de papier changent ensemble. Utiliser deux bandes du même papier/épaisseur/longueur libre, avec largeurs 2 et 4 cm seulement; maintenir mêmes supports, charge et point de mesure, puis relever la flèche centrale en mm après 5 s, deux fois par largeur. Le résultat attendu n’est pas connu.",
+        "criteres": [
+          "Le confondant « type de papier » est identifié.",
+          "Au moins deux paramètres sont maintenus identiques.",
+          "Une variable changée et une mesure avec unité sont proposées."
+        ],
+        "feedback": "Si une cause est affirmée sur la base du plan initial, rappeler qu’un résultat peut provenir de plusieurs facteurs changeants.",
+        "difficulte": "intermediaire",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Aucune autre combinaison de matière et largeur n’est ajoutée sans validation.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-005",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Conçois le tableau de prise de mesures d’un test de deux longueurs de papier (10 et 15 cm). Il doit avoir deux essais par condition, une grandeur Y avec unité, et toutes les cases de résultats vides.",
+      "stimulus": "On mesure la largeur finale du papier après un pli identique; une règle est disponible, aucune mesure n’a encore été faite.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une valeur prévue a été placée comme mesure, la déplacer dans la phrase d’hypothèse et laisser la grille vide."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Préparer une grille de mesures",
+        "consigne": "Conçois le tableau de prise de mesures d’un test de deux longueurs de papier (10 et 15 cm). Il doit avoir deux essais par condition, une grandeur Y avec unité, et toutes les cases de résultats vides.",
+        "stimulus": "On mesure la largeur finale du papier après un pli identique; une règle est disponible, aucune mesure n’a encore été faite.",
+        "reponse_attendue": "Tableau recevable : « longueur initiale (cm) | largeur finale essai 1 (cm) | largeur finale essai 2 (cm) », lignes « 10 | ___ | ___ » et « 15 | ___ | ___ ». Noter la mesure après le pli complet, avec même papier et pli. Aucun chiffre de Y renseigné avant l’essai.",
+        "criteres": [
+          "Les deux conditions 10 et 15 cm apparaissent.",
+          "Deux colonnes d’essai enregistrent Y en cm.",
+          "Résultats laissés vierges avant mesure; moment précisé."
+        ],
+        "feedback": "Si une valeur prévue a été placée comme mesure, la déplacer dans la phrase d’hypothèse et laisser la grille vide.",
+        "difficulte": "intermediaire",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Tableau manuscrit, numérique, oral dicté ou schéma compatible; conditions et unités fixes.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-006",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Le plan prévoit découper une bande au cutter, puis placer une petite lampe chaude sous du papier. Corrige le plan pour conserver une question mesurable sans ces risques et ajoute une condition d’arrêt.",
+      "stimulus": "Les objectifs de comparaison restent « forme/largeur de papier »; aucune manipulation n’est obligatoire.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse se limite à « faire attention », demander quel geste interdit, quelle protection et quel signe oblige à arrêter."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "fixe",
+        "titre": "Sécurité intégrée au protocole",
+        "consigne": "Le plan prévoit découper une bande au cutter, puis placer une petite lampe chaude sous du papier. Corrige le plan pour conserver une question mesurable sans ces risques et ajoute une condition d’arrêt.",
+        "stimulus": "Les objectifs de comparaison restent « forme/largeur de papier »; aucune manipulation n’est obligatoire.",
+        "reponse_attendue": "Le travail au cutter par enfant et la lampe chaude sont supprimés; bande prédécoupée par adulte, schéma et règle ou bande témoin en papier uniquement. Plan possible : X largeur 2/4 cm, Y flèche en mm à 5 s avec même petite gomme et mêmes supports, deux essais; arrêt si instabilité, aucun circuit secteur ou chaleur. Un plan sur papier seul est acceptable.",
+        "criteres": [
+          "Les deux risques sont identifiés et éliminés.",
+          "Une méthode sûre et observable remplace les risques, sans abandonner la question.",
+          "Une règle d’arrêt ou d’exécution encadrée est précisée."
+        ],
+        "feedback": "Si la réponse se limite à « faire attention », demander quel geste interdit, quelle protection et quel signe oblige à arrêter.",
+        "difficulte": "intermediaire",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Une simulation papier peut entièrement remplacer la manipulation dangereuse.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-007",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Étudie le scénario fixe : deux gommes identiques sont lâchées sur une rampe; le groupe change simultanément l’angle et la hauteur de départ. Propose une correction ou explique la limite restant impossible à éliminer.",
+      "stimulus": "Scénario R7 verrouillé : angle 5°/10°, point de départ vertical non identique; distance horizontale depuis sortie de rampe jusqu’à l’arrêt prévue en cm.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une limite expérimentale reconnue et accompagnée d’une nouvelle question est recevable; ne pas feindre le contrôle d’un paramètre impossible à stabiliser."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Réparer une investigation injuste",
+        "consigne": "Étudie le scénario fixe : deux gommes identiques sont lâchées sur une rampe; le groupe change simultanément l’angle et la hauteur de départ. Propose une correction ou explique la limite restant impossible à éliminer.",
+        "stimulus": "Scénario R7 verrouillé : angle 5°/10°, point de départ vertical non identique; distance horizontale depuis sortie de rampe jusqu’à l’arrêt prévue en cm.",
+        "reponse_attendue": "La variation d’angle et de hauteur de départ empêche d’isoler l’angle. Revoir le support pour garder la hauteur/point de départ et la surface identiques si c’est réalisable; sinon reformuler la question comme comparaison de « deux configurations de rampe » sans prétendre attribuer l’effet à l’angle seul. Deux essais par condition, même gomme, tapis, départ sans poussée, tableau vierge, sécurité de la zone de chute.",
+        "criteres": [
+          "Deux facteurs changeants sont explicités.",
+          "Révision des constantes OU reconnaissance de la limite causale est motivée.",
+          "Mesure en cm, comparabilité, répétitions et sécurité sont prévues."
+        ],
+        "feedback": "Une limite expérimentale reconnue et accompagnée d’une nouvelle question est recevable; ne pas feindre le contrôle d’un paramètre impossible à stabiliser.",
+        "difficulte": "intermediaire",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Scénario R7 fixe; supports oraux/visuels modifiables, mais aucune nouvelle donnée non révisée.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-008",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "À partir de deux ouvertures prédécoupées dans un écran de carton (1 cm et 2 cm), prépare un test qui compare la largeur d’un dessin visible derrière elles. Précise prédiction, variables, observations, contrôles et sécurité.",
+      "stimulus": "Scénario R8 verrouillé : deux ouvertures distinctes, même dessin et même distance écran-dessin, aucun découpage enfant, usage d’une règle simple.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les deux écrans ne sont pas au même endroit, rappeler que la comparaison peut mesurer un déplacement plutôt que la seule ouverture."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Protocole d’affichage",
+        "consigne": "À partir de deux ouvertures prédécoupées dans un écran de carton (1 cm et 2 cm), prépare un test qui compare la largeur d’un dessin visible derrière elles. Précise prédiction, variables, observations, contrôles et sécurité.",
+        "stimulus": "Scénario R8 verrouillé : deux ouvertures distinctes, même dessin et même distance écran-dessin, aucun découpage enfant, usage d’une règle simple.",
+        "reponse_attendue": "Prévision conditionnelle : « l’ouverture de 2 cm pourrait montrer une partie plus large du dessin car le passage est plus large ». X=ouverture 1/2 cm; Y=largeur visible du dessin en cm avec règle, après placement à distance fixe; C=écran/dessin, distance, alignement, même repère; 2 essais par ouverture et tableau vierge. Prévoir un arrêt si carton instable. Aucun résultat présenté comme observé.",
+        "criteres": [
+          "Hypothèse motivée et réfutable.",
+          "X, Y, au moins deux constantes et méthode instrumentée sont explicites.",
+          "Deux conditions, deux répétitions et tableau de mesures sont prévus.",
+          "Sécurité et limite d’alignement prises en compte."
+        ],
+        "feedback": "Si les deux écrans ne sont pas au même endroit, rappeler que la comparaison peut mesurer un déplacement plutôt que la seule ouverture.",
+        "difficulte": "transfert",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "Scénario R8 et ouvertures 1/2 cm fixes; modalité de réponse adaptable.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "formatif",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-009",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans utiliser un protocole déjà présenté, conçois seul une investigation qui compare l’étalement d’une petite goutte d’eau sur **deux types de papier**. Prépare une hypothèse motivée, deux conditions clairement désignées, une mesure observable du diamètre de tache **20 secondes** après dépôt, des contrôles, deux essais par type, un tableau vierge et les précautions. Aucun essai réel n’est demandé.",
+      "stimulus": "Scène A fixe et inédite par rapport aux exercices : papier ordinaire et essuie-tout non parfumé, petites gouttes déposées par adulte sur plateau sec; instruments possibles : pipette graduée/adulte, chronomètre et règle. Mesure = diamètre maximal visible en mm après 20 s, même définition de bord de tache; l’absorption et les contours irréguliers limitent la méthode. Pas d’affirmation préalable sur le diamètre vrai.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la prédiction est présentée comme une observation, séparer les deux; si la goutte n’a pas le même volume, remédier à la comparaison; si « plus absorbant » remplace une mesure, exiger le diamètre en mm à 20 s. Nouvelle preuve à replanifier, pas modification en temps réel."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Maîtrise A — Comparateur de papiers",
+        "consigne": "Sans utiliser un protocole déjà présenté, conçois seul une investigation qui compare l’étalement d’une petite goutte d’eau sur **deux types de papier**. Prépare une hypothèse motivée, deux conditions clairement désignées, une mesure observable du diamètre de tache **20 secondes** après dépôt, des contrôles, deux essais par type, un tableau vierge et les précautions. Aucun essai réel n’est demandé.",
+        "stimulus": "Scène A fixe et inédite par rapport aux exercices : papier ordinaire et essuie-tout non parfumé, petites gouttes déposées par adulte sur plateau sec; instruments possibles : pipette graduée/adulte, chronomètre et règle. Mesure = diamètre maximal visible en mm après 20 s, même définition de bord de tache; l’absorption et les contours irréguliers limitent la méthode. Pas d’affirmation préalable sur le diamètre vrai.",
+        "reponse_attendue": "Production recevable : question « le type de papier change-t-il le diamètre maximal d’une tache 20 s après une goutte identique ? »; hypothèse « je prévois une différence car la structure du papier peut modifier l’étalement », sans imposer le sens; X=ordinaire/essuie-tout, Y=diamètre maximal visible en mm à t=20 s par règle et critère de bord; C=volume de goutte, position, éclairage, plateau, temps, taille des échantillons; étapes numérotées, 2 essais séparés par type; tableau vierge `papier/essai1 mm/essai2 mm`; adulte gère eau sur plateau, essuyer renversement et arrêter si sol mouillé. Une autre hypothèse réfutable est acceptée. L’instrument disponible et les contours non circulaires sont des limites à mentionner.",
+        "criteres": [
+          "M1 Prédiction conditionnelle, plausible, justifiée, et reconnue comme provisoire.",
+          "M2 X papier ordinaire/essuie-tout; Y diamètre maximal de la tache en mm après exactement 20 s.",
+          "M3 Deux conditions comparables avec au moins deux constantes pertinentes et 2 essais par papier.",
+          "M4 Procédure ordonnée, règle/chronomètre et tableau vierge à 2 lignes et 2 essais; aucune donnée inventée.",
+          "M5 Eau minime sur plateau, aucun contact électrique et règle d’arrêt en cas de renversement/instabilité.",
+          "M6 Plan élaboré sans indices directifs, accessible en écrit/oral/schéma; limites de mesure reconnues."
+        ],
+        "feedback": "Si la prédiction est présentée comme une observation, séparer les deux; si la goutte n’a pas le même volume, remédier à la comparaison; si « plus absorbant » remplace une mesure, exiger le diamètre en mm à 20 s. Nouvelle preuve à replanifier, pas modification en temps réel.",
+        "difficulte": "transfert",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "THÈME A et mesures fixés; supports et temps de préparation modulables, mais ne changer ni variable, ni cible, ni durée 20 s; aucun contenu généré librement.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "preuve_A",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-st-002-q-010",
+      "course_ref": "qc-pri-st-002",
+      "objective_ref": "qc-pri-st-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans un AUTRE CONTEXTE, imagine un écran fixe, un petit objet opaque et une lampe LED **à piles** à faible intensité. Élabore sans modèle un plan pour voir si la **distance lampe–objet** (10 ou 20 cm) modifie la **largeur de l’ombre** sur l’écran en cm. Hypothèse justifiée, constantes, mesures, deux essais par distance, tableau vierge, sécurité. Aucun essai réel n’est demandé.",
+      "stimulus": "Scène B fixe et différente de A : objet opaque et écran vertical immobiles, objet–écran=20 cm, lampe LED à piles, deux positions 10/20 cm entre source lumineuse et objet sur une ligne, largeur de l’ombre en cm au plus large endroit après stabilisation, règle; pas de laser, ni lampe secteur/chaude, ni lumière dirigée vers des yeux.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la distance de l’écran bouge, reprendre le contrôle des variables; si l’élève prédit une largeur sans unité, préciser la mesure à la règle. L’absence de matériel réel n’est pas un échec : la preuve est le plan autonome."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-st-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c7c68b0feff6e3b7892cae49f8101b799b8220bd97a763514e63c832b2b158f3",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-st-002-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-st-002-ev-01",
+        "mode": "scenario_controle",
+        "titre": "Maîtrise B — Atelier d’ombres",
+        "consigne": "Dans un AUTRE CONTEXTE, imagine un écran fixe, un petit objet opaque et une lampe LED **à piles** à faible intensité. Élabore sans modèle un plan pour voir si la **distance lampe–objet** (10 ou 20 cm) modifie la **largeur de l’ombre** sur l’écran en cm. Hypothèse justifiée, constantes, mesures, deux essais par distance, tableau vierge, sécurité. Aucun essai réel n’est demandé.",
+        "stimulus": "Scène B fixe et différente de A : objet opaque et écran vertical immobiles, objet–écran=20 cm, lampe LED à piles, deux positions 10/20 cm entre source lumineuse et objet sur une ligne, largeur de l’ombre en cm au plus large endroit après stabilisation, règle; pas de laser, ni lampe secteur/chaude, ni lumière dirigée vers des yeux.",
+        "reponse_attendue": "Plan recevable : hypothèse conditionnelle « à distance lampe–objet différente, la largeur de l’ombre pourrait changer car les rayons éclairent l’objet selon une géométrie différente »; X = 10/20 cm; Y = largeur au plus large de l’ombre en cm sur écran fixe après stabilisation, à la règle; C = même objet, hauteur/alignement, distance objet–écran 20 cm, même lampe et même écran, éclairage ambiant; deux essais par distance, tableau vierge. Risques : ne jamais orienter lampe vers les yeux, utiliser piles et arrêter si échauffement/instabilité. Le sens de variation peut être anticipé, mais aucun résultat n’est présumé mesuré. Une justification géométrique approximative est acceptable si réfutable.",
+        "criteres": [
+          "M1 Hypothèse conditionnelle réfutable et raison plausible sur la géométrie lumineuse, sans résultat inventé.",
+          "M2 X distance lampe–objet 10/20 cm; Y largeur de l’ombre en cm après stabilisation.",
+          "M3 Au moins deux constantes pertinentes, objet–écran 20 cm fixe et deux essais par distance.",
+          "M4 Étapes ordonnées, règle, repère de largeur, tableau vierge à 2 lignes et 2 essais; plan testable.",
+          "M5 Lampe LED à piles non chaude, aucune visée des yeux/laser/secteur, arrêt si échauffement.",
+          "M6 Plan autonome nouveau par rapport à A, sans indices sur variables ou méthode pendant l’épreuve."
+        ],
+        "feedback": "Si la distance de l’écran bouge, reprendre le contrôle des variables; si l’élève prédit une largeur sans unité, préciser la mesure à la règle. L’absence de matériel réel n’est pas un échec : la preuve est le plan autonome.",
+        "difficulte": "transfert",
+        "representation": "réponse argumentée + schéma ou tableau de protocole; oral/scribe/pictogrammes neutres acceptés",
+        "variations_permises": "THÈME B verrouillé avec distances 10/20 et objet–écran 20 cm; supports accessibles possibles, aucun changement de critères.",
+        "limites_variation": "Corpus fermé et contrôlé : ne pas substituer un fait, une grandeur ou un seuil sans revue humaine; aucun résultat expérimental supposé, aucune génération libre.",
+        "conditions_passation": "Conception seulement, sans manipulation obligatoire; l’adulte peut lire la consigne mais ne fournit ni X, ni Y, ni hypothèse. Sécurité : aucune expérience dangereuse ni sur sujet vivant; arrêt et supervision si exécution.",
+        "evidence_role": "preuve_B",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,620 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-fls-010-import",
+  "title": "Import à qualifier · qc-pri-fls-010",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-fls-010",
+    "family_id": "qc-pri-fls-010-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-fls-010-q-001",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Corrige la phrase, puis explique l’accord entre le sujet et le verbe.",
+      "stimulus": "Les enfants joue dans la cour.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si « joue » demeure, entoure « les enfants » et demande combien de personnes jouent; vérifie sur une phrase inédite."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Corrige la phrase, puis explique l’accord entre le sujet et le verbe.",
+        "stimulus": "Les enfants joue dans la cour.",
+        "reponse_attendue": "Les enfants jouent dans la cour. Justification : « les enfants » est pluriel; au présent, on écrit « jouent ».",
+        "criteres": [
+          "Sujet pluriel identifié",
+          "Forme « jouent » correcte",
+          "Justification relie sujet pluriel et verbe"
+        ],
+        "feedback": "Si « joue » demeure, entoure « les enfants » et demande combien de personnes jouent; vérifie sur une phrase inédite.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "phrase",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-002",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "La fiche fait foi. Corrige le message puis justifie le changement de sens.",
+      "stimulus": "Fiche : rencontre MARDI à 9 h. Brouillon : La rencontre est jeudi à 9 h.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si un autre jour est choisi, demander quelle information l’autorise; ne pas changer l’heure donnée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "La fiche fait foi. Corrige le message puis justifie le changement de sens.",
+        "stimulus": "Fiche : rencontre MARDI à 9 h. Brouillon : La rencontre est jeudi à 9 h.",
+        "reponse_attendue": "La rencontre est mardi à 9 h. Justification : la fiche fixe mardi; on ne change pas l’heure.",
+        "criteres": [
+          "Jour conforme à la fiche",
+          "Heure 9 h conservée",
+          "Justification basée sur la fiche"
+        ],
+        "feedback": "Si un autre jour est choisi, demander quelle information l’autorise; ne pas changer l’heure donnée.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "fiche_plus_phrase",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-003",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Corrige le groupe de mots et justifie les accords.",
+      "stimulus": "trois affiche jaune",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Repère « trois », puis le noyau « affiches » et l’adjectif « jaunes »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Corrige le groupe de mots et justifie les accords.",
+        "stimulus": "trois affiche jaune",
+        "reponse_attendue": "trois affiches jaunes. Justification : trois indique le pluriel; affiches est féminin pluriel, jaunes s’accorde avec affiches.",
+        "criteres": [
+          "« affiches » pluriel",
+          "« jaunes » pluriel",
+          "Raison : accord avec trois affiches"
+        ],
+        "feedback": "Repère « trois », puis le noyau « affiches » et l’adjectif « jaunes ».",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "groupe_nominal",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-004",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Corrige uniquement les deux mots mal écrits; explique comment tu as vérifié.",
+      "stimulus": "Je vais à la biblioteque puis à l’ecole.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Faire vérifier les formes écrites dans le lexique; la prononciation ne décide pas de l’accent graphique."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Corrige uniquement les deux mots mal écrits; explique comment tu as vérifié.",
+        "stimulus": "Je vais à la biblioteque puis à l’ecole.",
+        "reponse_attendue": "Je vais à la bibliothèque puis à l’école. Bibliothèque contient è et th; école contient é; mots vérifiables dans le lexique.",
+        "criteres": [
+          "« bibliothèque » correctement écrit",
+          "« école » correctement écrit",
+          "Vérification lexicale ou explication recevable"
+        ],
+        "feedback": "Faire vérifier les formes écrites dans le lexique; la prononciation ne décide pas de l’accent graphique.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "phrase",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-005",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Révise les accords, sans changer la date correcte; justifie deux modifications.",
+      "stimulus": "Fiche : jeudi. Brouillon : Les visiteur regarde les affiche jeudi.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si jeudi est remplacé, relire la fiche; si « regarde » reste, pointer « les visiteurs »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Révise les accords, sans changer la date correcte; justifie deux modifications.",
+        "stimulus": "Fiche : jeudi. Brouillon : Les visiteur regarde les affiche jeudi.",
+        "reponse_attendue": "Les visiteurs regardent les affiches jeudi. Motifs : visiteurs pluriel; regardent s’accorde au sujet; affiches pluriel. Jeudi est déjà confirmé.",
+        "criteres": [
+          "Trois corrections de nombre pertinentes",
+          "Jeudi conservé",
+          "Justification G et reconnaissance d’une information correcte"
+        ],
+        "feedback": "Si jeudi est remplacé, relire la fiche; si « regarde » reste, pointer « les visiteurs ».",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "fiche_plus_phrase",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-006",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Le brouillon contredit deux faits de la fiche. Corrige-le et justifie le sens sans inventer de nouveaux renseignements.",
+      "stimulus": "Fiche : visite au parc VENDREDI; entrée GRATUITE. Brouillon : La visite au parc est lundi. L’entrée est payante.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ne pas accepter une correction du calendrier ou du prix sans citation de la fiche."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Le brouillon contredit deux faits de la fiche. Corrige-le et justifie le sens sans inventer de nouveaux renseignements.",
+        "stimulus": "Fiche : visite au parc VENDREDI; entrée GRATUITE. Brouillon : La visite au parc est lundi. L’entrée est payante.",
+        "reponse_attendue": "La visite au parc est vendredi. L’entrée est gratuite. Motifs : les deux corrections s’appuient sur la fiche.",
+        "criteres": [
+          "Vendredi conforme",
+          "Gratuite conforme",
+          "Justifications citant explicitement les deux faits",
+          "Aucune information étrangère ajoutée"
+        ],
+        "feedback": "Ne pas accepter une correction du calendrier ou du prix sans citation de la fiche.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "fiche_plus_message",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-007",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Réécris ces deux phrases, corrige l’accord et l’orthographe, puis justifie chaque type de correction.",
+      "stimulus": "Les élève prépare les affiche près de la biblioteque.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tout est présenté comme une faute d’accent, distinguer l’accord dans la phrase de la graphie du mot."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Réécris ces deux phrases, corrige l’accord et l’orthographe, puis justifie chaque type de correction.",
+        "stimulus": "Les élève prépare les affiche près de la biblioteque.",
+        "reponse_attendue": "Les élèves préparent les affiches près de la bibliothèque. G : pluriels élèves/affiches et accord préparent. O : bibliothèque.",
+        "criteres": [
+          "Pluriels justes",
+          "Verbe « préparent »",
+          "« bibliothèque » correctement écrit",
+          "Une justification G et une O"
+        ],
+        "feedback": "Si tout est présenté comme une faute d’accent, distinguer l’accord dans la phrase de la graphie du mot.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "phrase",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-008",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Un camarade propose de tout réécrire. Corrige seulement l’erreur démontrable et explique pourquoi une modification stylistique proposée n’est pas nécessaire.",
+      "stimulus": "Fiche : affiche BLEUE. Texte : L’affiche est verte. Il fait beau. Proposition du camarade : remplacer « Il fait beau » par « Le temps est magnifique ».",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Demander : quelle preuve établit que « Il fait beau » serait faux ? Aucune."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "Un camarade propose de tout réécrire. Corrige seulement l’erreur démontrable et explique pourquoi une modification stylistique proposée n’est pas nécessaire.",
+        "stimulus": "Fiche : affiche BLEUE. Texte : L’affiche est verte. Il fait beau. Proposition du camarade : remplacer « Il fait beau » par « Le temps est magnifique ».",
+        "reponse_attendue": "L’affiche est bleue. Il fait beau. Justification : bleue selon la fiche; remplacer une phrase correcte par un synonyme sans nécessité n’est pas une correction exigée.",
+        "criteres": [
+          "Bleue conforme à la fiche",
+          "Phrase correcte « Il fait beau » conservée ou reformulée sans prétendre qu’elle est fautive",
+          "Justification distinguant fait et préférence stylistique"
+        ],
+        "feedback": "Demander : quelle preuve établit que « Il fait beau » serait faux ? Aucune.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "fiche_choix_argumente",
+        "variabilite_permises": "Aucune substitution automatique; accepter une paraphrase fidèle au contexte et grammaticalement correcte.",
+        "rubrique": "Vérifier les corrections cibles et la justification, sans sanctionner les formulations équivalentes correctes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-009",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE A — Sans indice de correction : compare les données au brouillon, écris un message final complet, puis présente au moins trois changements justifiés (au moins un de sens, un de grammaire, un d’orthographe). Utilise au besoin la fiche de relecture S-G-O neutre. Ne reçois aucune indication sur les mots à corriger.",
+      "stimulus": "Données de référence : atelier de lecture à la bibliothèque de quartier; JEUDI à 16 h; activité gratuite; AUCUNE réservation nécessaire.\nBrouillon : Bonjour! L’atelier de lecture a lieu vendredi à 16 h à la biblioteque de quartier. Les élèves apporte un livre préféré. Cette atelier est gratuit. Vous devez réserver une place. À bientot!",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une donnée erronée reste, retourner à la fiche de référence après correction; si une forme erronée reste, faire reprendre G ou O sur un nouveau texte sans suggérer les réponses pendant l’épreuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE A — Sans indice de correction : compare les données au brouillon, écris un message final complet, puis présente au moins trois changements justifiés (au moins un de sens, un de grammaire, un d’orthographe). Utilise au besoin la fiche de relecture S-G-O neutre. Ne reçois aucune indication sur les mots à corriger.",
+        "stimulus": "Données de référence : atelier de lecture à la bibliothèque de quartier; JEUDI à 16 h; activité gratuite; AUCUNE réservation nécessaire.\nBrouillon : Bonjour! L’atelier de lecture a lieu vendredi à 16 h à la biblioteque de quartier. Les élèves apporte un livre préféré. Cette atelier est gratuit. Vous devez réserver une place. À bientot!",
+        "reponse_attendue": "Bonjour! L’atelier de lecture a lieu jeudi à 16 h à la bibliothèque de quartier. Les élèves apportent un livre préféré. Cet atelier est gratuit. Vous n’avez pas besoin de réserver une place. À bientôt!\nCorrections vérifiables : S vendredi→jeudi; obligation de réserver→aucune réservation; G apporte→apportent, Cette atelier→Cet atelier; O biblioteque→bibliothèque, bientot→bientôt. Les justifications doivent relier chaque correction à la fiche, à l’accord ou au lexique.",
+        "criteres": [
+          "Respect des deux faits contradits (jeudi, absence de réservation)",
+          "Accord élèves/apportent",
+          "Déterminant cet atelier",
+          "Orthographe bibliothèque et bientôt",
+          "Au moins une justification S, une G et une O",
+          "Message final intelligible sans ajout inventé"
+        ],
+        "feedback": "Si une donnée erronée reste, retourner à la fiche de référence après correction; si une forme erronée reste, faire reprendre G ou O sur un nouveau texte sans suggérer les réponses pendant l’épreuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "avis_de_bibliotheque",
+        "variabilite_permises": "Accepter « aucune réservation n’est nécessaire », « nul besoin de réserver », et autres équivalents exacts. Ne pas changer la date, l’heure, le lieu ou les conditions; aucune substitution automatique de stimulus.",
+        "rubrique": "Grille analytique par preuve (six dimensions) : S1 — jour/lieu/condition ou consigne en accord avec la fiche; S2 — aucune invention ni inversion du sens; G1 — accords sujet-verbe cibles corrects; G2 — accords déterminant/nom/adjectif cibles corrects; O — mots de lexique ciblés correctement écrits; J — justifications ancrées dans données et/ou règles. Chaque dimension = 0 (non démontrée), 1 (partielle), 2 (autonome exacte). Condition de preuve satisfaisante : S1=S2=2; G1=G2=2; O=2; J=2 avec au moins une explication S et une explication G/O; mode autonome documenté, sans guidage correctif. Voir GRILLE_MAITRISE.md. Variantes équivalentes admises si toutes les données et cibles restent exactes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fls-010-q-010",
+      "course_ref": "qc-pri-fls-010",
+      "objective_ref": "qc-pri-fls-010/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE B — Dans un autre contexte et sans indication sur les erreurs : révise intégralement la consigne du coin de tri. Réécris le message et justifie au moins trois corrections (S, G, O); explique les décisions de vérification.",
+      "stimulus": "Données de référence : au coin de tri, les feuilles PROPRES vont dans le BAC BLEU; les bouteilles réutilisables vont sur l’étagère; la collecte a lieu MARDI.\nBrouillon : Pour le coin de tri, les élèves dépose les feuille propre dans le bac vert. Les bouteilles réutilisables vont sur l’etagere. La collecte est mercredi. Une etiquette indique le contenu des bacs.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la correction d’un fait vient d’une supposition sur le tri réel de la municipalité, rappeler que seule la fiche fictive fait foi. Reprendre sur une situation nouvelle."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fls-010/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:108dd6c650a56889c19cc836ca23e9d4db13dc8acd544a46617cb04dc52d957d",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fls-010-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fls-010-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE B — Dans un autre contexte et sans indication sur les erreurs : révise intégralement la consigne du coin de tri. Réécris le message et justifie au moins trois corrections (S, G, O); explique les décisions de vérification.",
+        "stimulus": "Données de référence : au coin de tri, les feuilles PROPRES vont dans le BAC BLEU; les bouteilles réutilisables vont sur l’étagère; la collecte a lieu MARDI.\nBrouillon : Pour le coin de tri, les élèves dépose les feuille propre dans le bac vert. Les bouteilles réutilisables vont sur l’etagere. La collecte est mercredi. Une etiquette indique le contenu des bacs.",
+        "reponse_attendue": "Pour le coin de tri, les élèves déposent les feuilles propres dans le bac bleu. Les bouteilles réutilisables vont sur l’étagère. La collecte est mardi. Une étiquette indique le contenu des bacs.\nCorrections vérifiables : S bac vert→bac bleu, mercredi→mardi; G dépose→déposent, feuille→feuilles, propre→propres; O etagere→étagère, etiquette→étiquette. Motiver les choix par les faits de la fiche et les accords/graphies visés.",
+        "criteres": [
+          "Respect du bac bleu et de mardi",
+          "Accord élèves/déposent",
+          "Pluriel feuilles propres",
+          "Orthographe étagère et étiquette",
+          "Au moins une justification S, une G et une O",
+          "Consigne finale intelligible et fidèle aux données"
+        ],
+        "feedback": "Si la correction d’un fait vient d’une supposition sur le tri réel de la municipalité, rappeler que seule la fiche fictive fait foi. Reprendre sur une situation nouvelle.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "consigne_coin_de_tri",
+        "variabilite_permises": "Accepter « déposent les feuilles propres dans le bac bleu » ou reformulation de même sens. Préserver destination des bouteilles et autres faits; aucune substitution automatique de stimulus.",
+        "rubrique": "Grille analytique par preuve (six dimensions) : S1 — jour/lieu/condition ou consigne en accord avec la fiche; S2 — aucune invention ni inversion du sens; G1 — accords sujet-verbe cibles corrects; G2 — accords déterminant/nom/adjectif cibles corrects; O — mots de lexique ciblés correctement écrits; J — justifications ancrées dans données et/ou règles. Chaque dimension = 0 (non démontrée), 1 (partielle), 2 (autonome exacte). Condition de preuve satisfaisante : S1=S2=2; G1=G2=2; O=2; J=2 avec au moins une explication S et une explication G/O; mode autonome documenté, sans guidage correctif. Voir GRILLE_MAITRISE.md. Variantes équivalentes admises si toutes les données et cibles restent exactes."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

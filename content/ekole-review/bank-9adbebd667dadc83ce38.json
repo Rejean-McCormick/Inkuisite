@@ -1,0 +1,741 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-mu-001-import",
+  "title": "Import à qualifier · qc-pri-mu-001",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-mu-001",
+    "family_id": "qc-pri-mu-001-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-mu-001-q-001",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Quel son dure le plus longtemps ? Montre quand chaque son se termine.",
+      "stimulus": "Jouer D1 puis D2 : sinusoïde 440 Hz à gain 0,16, respectivement 1,20 s et 0,40 s; matériel contrôlé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si D2 a été choisi, repère les débuts identiques puis écoute les deux fins; refaire une paire inédite après la correction."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Quel son dure le plus longtemps ? Montre quand chaque son se termine.",
+        "stimulus": "Jouer D1 puis D2 : sinusoïde 440 Hz à gain 0,16, respectivement 1,20 s et 0,40 s; matériel contrôlé.",
+        "reponse_attendue": "D1; la note D1 reste audible pendant 1,20 s, D2 seulement 0,40 s. Une formulation sans secondes mais fondée sur les fins est valable.",
+        "criteres": [
+          "Identifie D1 comme plus long.",
+          "Justifie par le maintien/la fin du son, pas par le volume."
+        ],
+        "feedback": "Si D2 a été choisi, repère les débuts identiques puis écoute les deux fins; refaire une paire inédite après la correction.",
+        "difficulte": "initial",
+        "representation": "ecoute_et_ligne_du_temps",
+        "contexte": "diagnostic : durées",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-002",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Quel extrait comporte un silence entre deux sons ? Représente les trois étapes.",
+      "stimulus": "Jouer D3 puis D4 : D3 son 0,45 s + silence 0,60 s + son 0,45 s; D4 son continu 1,50 s; même fréquence.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Un son très doux n’est pas un silence et la fin d’un extrait n’est pas une pause intérieure; réécouter D3 en suivant la ligne du temps."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Quel extrait comporte un silence entre deux sons ? Représente les trois étapes.",
+        "stimulus": "Jouer D3 puis D4 : D3 son 0,45 s + silence 0,60 s + son 0,45 s; D4 son continu 1,50 s; même fréquence.",
+        "reponse_attendue": "D3 = son–silence–son; D4 = note continue, sans pause intérieure.",
+        "criteres": [
+          "Choisit D3.",
+          "Place le silence entre deux émissions et non après leur fin."
+        ],
+        "feedback": "Un son très doux n’est pas un silence et la fin d’un extrait n’est pas une pause intérieure; réécouter D3 en suivant la ligne du temps.",
+        "difficulte": "initial",
+        "representation": "chronologie_son_silence",
+        "contexte": "diagnostic : silence",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-003",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Les deux sons durent aussi longtemps. Lequel paraît plus marqué ? Explique le critère.",
+      "stimulus": "Faire écouter E1 puis E3 : tous deux 440 Hz, sinusoïde 0,50 s; gain 0,08 puis 0,24, volume principal stable.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La durée est égale; si la différence n’est pas audible, interrompre l’item et revoir le matériel plutôt que forcer le volume."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Les deux sons durent aussi longtemps. Lequel paraît plus marqué ? Explique le critère.",
+        "stimulus": "Faire écouter E1 puis E3 : tous deux 440 Hz, sinusoïde 0,50 s; gain 0,08 puis 0,24, volume principal stable.",
+        "reponse_attendue": "E3 paraît plus marqué que E1 si le contraste de niveau a été audiblement confirmé localement; durée identique, donc le critère pertinent est l’intensité relative.",
+        "criteres": [
+          "E3 désigné comme plus marqué après contrôle du matériel.",
+          "Justification sur l’intensité relative, pas sur hauteur ou durée."
+        ],
+        "feedback": "La durée est égale; si la différence n’est pas audible, interrompre l’item et revoir le matériel plutôt que forcer le volume.",
+        "difficulte": "initial",
+        "representation": "ecoute_comparative_cartes",
+        "contexte": "formation : intensité",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-004",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Quelle note est plus aiguë ? Quelle note est plus grave ? Donne une raison sans confondre le volume.",
+      "stimulus": "Jouer Q1 (sine 330 Hz 1 s gain 0,14) puis Q2 (sine 660 Hz 1 s gain 0,14), au même réglage.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une note plus aiguë n’est pas automatiquement plus forte; réécouter à volume stable et isoler grave/aigu."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Quelle note est plus aiguë ? Quelle note est plus grave ? Donne une raison sans confondre le volume.",
+        "stimulus": "Jouer Q1 (sine 330 Hz 1 s gain 0,14) puis Q2 (sine 660 Hz 1 s gain 0,14), au même réglage.",
+        "reponse_attendue": "Q2 plus aiguë (660 Hz) et Q1 plus grave (330 Hz); l’écart relève de la hauteur, non d’une amplitude programmée différente.",
+        "criteres": [
+          "Classe Q2 aigu et Q1 grave.",
+          "Distingue hauteur et intensité."
+        ],
+        "feedback": "Une note plus aiguë n’est pas automatiquement plus forte; réécouter à volume stable et isoler grave/aigu.",
+        "difficulte": "initial",
+        "representation": "contraste_hauteur",
+        "contexte": "formation : hauteur",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-005",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ces sons ont-ils la même sonorité ? Qu’est-ce qui change si hauteur et durée programmées restent égales ?",
+      "stimulus": "Jouer U1 (440 Hz sine, 1 s gain 0,14) et U2 (440 Hz triangle, 1 s gain 0,14). Vérifier que le contraste est perceptible.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La forme change sans changer la fondamentale; si l’appareil rend U1 et U2 indiscernables, déclarer le stimulus non valide et retester."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Ces sons ont-ils la même sonorité ? Qu’est-ce qui change si hauteur et durée programmées restent égales ?",
+        "stimulus": "Jouer U1 (440 Hz sine, 1 s gain 0,14) et U2 (440 Hz triangle, 1 s gain 0,14). Vérifier que le contraste est perceptible.",
+        "reponse_attendue": "La sonorité/timbre diffère en raison de la forme d’onde, mais la hauteur fondamentale (440 Hz) et la durée (1 s) programmées sont identiques. Qualificatifs libres et descriptifs sans note de goût.",
+        "criteres": [
+          "Identifie une différence de timbre/sonorité.",
+          "N’invente ni changement obligatoire de hauteur ni instrument d’origine ni préférence esthétique comme preuve."
+        ],
+        "feedback": "La forme change sans changer la fondamentale; si l’appareil rend U1 et U2 indiscernables, déclarer le stimulus non valide et retester.",
+        "difficulte": "intermediaire",
+        "representation": "ecoute_description_timbre",
+        "contexte": "formation : timbre",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-006",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans lequel entends-tu une interruption au milieu ? Trace son–silence–son.",
+      "stimulus": "Jouer S1 puis S2 : S1 deux segments 440 Hz de 0,50 s séparés par 0,60 s de silence; S2 un son 440 Hz continu 1,60 s.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Repère le moment central où aucune note intentionnelle n’est émise, puis essaie une autre paire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Dans lequel entends-tu une interruption au milieu ? Trace son–silence–son.",
+        "stimulus": "Jouer S1 puis S2 : S1 deux segments 440 Hz de 0,50 s séparés par 0,60 s de silence; S2 un son 440 Hz continu 1,60 s.",
+        "reponse_attendue": "S1 comporte la pause centrale; S2 n’en comporte pas. Une faible intensité n’équivaut pas à du silence.",
+        "criteres": [
+          "S1 correctement repéré.",
+          "Pause bien localisée entre deux sons, pas en fin de piste."
+        ],
+        "feedback": "Repère le moment central où aucune note intentionnelle n’est émise, puis essaie une autre paire.",
+        "difficulte": "intermediaire",
+        "representation": "chronologie_son_silence",
+        "contexte": "formation : silence",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-007",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Classe chaque son dans une matrice à deux critères : durée (court/long) et intensité (doux/plus marqué). Explique un indice par axe.",
+      "stimulus": "Jouer dans cet ordre P3,P1,P4,P2 : sons sine 494 Hz; P1 court/doux; P2 long/doux; P3 court/marqué; P4 long/marqué; masquer cette clé pendant la passation.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si un seul axe est utilisé, dessiner d’abord les colonnes de durée puis les lignes d’intensité; réessayer avec une nouvelle série après correction."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Classe chaque son dans une matrice à deux critères : durée (court/long) et intensité (doux/plus marqué). Explique un indice par axe.",
+        "stimulus": "Jouer dans cet ordre P3,P1,P4,P2 : sons sine 494 Hz; P1 court/doux; P2 long/doux; P3 court/marqué; P4 long/marqué; masquer cette clé pendant la passation.",
+        "reponse_attendue": "P3 = court/marqué; P1 = court/doux; P4 = long/marqué; P2 = long/doux. Indices : fin plus proche ou éloignée, puis niveau sonore relatif à réglage stable.",
+        "criteres": [
+          "Quatre classements doubles sur deux axes observables (corrigé ci-dessus).",
+          "Au moins une justification pertinente de durée et une d’intensité.",
+          "Absence d’argument purement esthétique."
+        ],
+        "feedback": "Si un seul axe est utilisé, dessiner d’abord les colonnes de durée puis les lignes d’intensité; réessayer avec une nouvelle série après correction.",
+        "difficulte": "intermediaire",
+        "representation": "matrice_2x2",
+        "contexte": "pratique autonome : classement croisé",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-008",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Crée une carte postale sonore de quatre événements dont une pause. Classe au moins deux sons produits selon deux propriétés audibles et explique un choix d’organisation, puis montre ton tracé des événements.",
+      "stimulus": "Matériel libre sûr : voix parlée confortable, percussion douce ou synthèse originale; produire quatre événements comprenant une pause intérieure et au moins deux sons contrastés. Aucun enregistrement élève inclus.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les deux axes choisis ne s’entendent pas, modifier un événement et documenter le contraste; expliquer précisément quel événement devait être court, marqué ou séparé par une pause."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Crée une carte postale sonore de quatre événements dont une pause. Classe au moins deux sons produits selon deux propriétés audibles et explique un choix d’organisation, puis montre ton tracé des événements.",
+        "stimulus": "Matériel libre sûr : voix parlée confortable, percussion douce ou synthèse originale; produire quatre événements comprenant une pause intérieure et au moins deux sons contrastés. Aucun enregistrement élève inclus.",
+        "reponse_attendue": "Production ouverte recevable si quatre événements repérables, au moins une pause interne, deux sons réellement contrastés chacun avec deux propriétés cohérentes et justifications ancrées dans l’écoute; ex. note courte douce → pause → longue douce → courte plus marquée. Corrigé par observation, pas par QCM.",
+        "criteres": [
+          "Trace quatre événements et l’emplacement d’au moins une pause intentionnelle.",
+          "Décrit au moins deux sons par deux critères réellement perceptibles.",
+          "Explique une intention d’organisation et montre qu’il a écouté/corrigé au besoin.",
+          "N’évalue ni beauté, puissance physique, justesse vocale, morphologie ni préférences personnelles."
+        ],
+        "feedback": "Si les deux axes choisis ne s’entendent pas, modifier un événement et documenter le contraste; expliquer précisément quel événement devait être court, marqué ou séparé par une pause.",
+        "difficulte": "transfert",
+        "representation": "production_observee_partition",
+        "contexte": "transfert : composition personnelle",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-009",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans cet atelier musical, classe les quatre notes selon DEUX critères : court/long ET doux/plus marqué. Pour deux placements, donne une raison sur la durée et une autre sur l’intensité. Travaille sans indice sur la place à choisir.",
+      "stimulus": "PREUVE A. Atelier de répétition musicale : jouer A1,A2,A3,A4 (sine 523,25 Hz). A1 0,40 s/0,08; A2 1,40 s/0,24; A3 0,40 s/0,24; A4 1,40 s/0,08. Matrice vierge 2 × 2; masquer la clé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si durée et niveau sont confondus, rejouer ultérieurement une paire où un seul axe varie puis tester de nouveaux sons; ne pas redonner cette série après dévoilement de la clé."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Dans cet atelier musical, classe les quatre notes selon DEUX critères : court/long ET doux/plus marqué. Pour deux placements, donne une raison sur la durée et une autre sur l’intensité. Travaille sans indice sur la place à choisir.",
+        "stimulus": "PREUVE A. Atelier de répétition musicale : jouer A1,A2,A3,A4 (sine 523,25 Hz). A1 0,40 s/0,08; A2 1,40 s/0,24; A3 0,40 s/0,24; A4 1,40 s/0,08. Matrice vierge 2 × 2; masquer la clé.",
+        "reponse_attendue": "A1 = court/doux; A2 = long/marqué; A3 = court/marqué; A4 = long/doux. Réponse = quatre placements doubles + raison fondée sur début/fin + raison fondée sur niveau relatif à réglage constant.",
+        "criteres": [
+          "PREUVE A : au moins 3 classements doubles corrects sur 4, indépendamment de l’ordre.",
+          "Une justification de durée correcte et une justification d’intensité correcte, fondées sur un indice audible.",
+          "Aucune aide de classement ni indication des bonnes cases.",
+          "Fichiers diffusés et vérifiés localement à volume confortable; sinon preuve non interprétable."
+        ],
+        "feedback": "Si durée et niveau sont confondus, rejouer ultérieurement une paire où un seul axe varie puis tester de nouveaux sons; ne pas redonner cette série après dévoilement de la clé.",
+        "difficulte": "transfert",
+        "representation": "matrice_2x2_deux_raisons",
+        "contexte": "MAITRISE A : atelier musical",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-010",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ces signaux servent à un jeu de jardin imaginaire. Classe B1–B4 selon DEUX critères : grave/aigu ET pause intérieure/son continu. Explique par quel indice tu repères la hauteur et la pause, sans aide au placement.",
+      "stimulus": "PREUVE B. Jeu fictif de signaux au jardin : jouer B1,B2,B3,B4 à timbre triangulaire, gain 0,15. B1 330 Hz continu 1,60 s; B2 660 Hz note 0,50 s + silence 0,60 s + note 0,50 s; B3 660 Hz continu 1,60 s; B4 330 Hz avec pause 0,60 s; masquer la clé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la hauteur est confondue avec la pause, isoler une seule caractéristique à la fois dans de nouveaux sons; remédier puis recueillir une autre preuve inconnue."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Ces signaux servent à un jeu de jardin imaginaire. Classe B1–B4 selon DEUX critères : grave/aigu ET pause intérieure/son continu. Explique par quel indice tu repères la hauteur et la pause, sans aide au placement.",
+        "stimulus": "PREUVE B. Jeu fictif de signaux au jardin : jouer B1,B2,B3,B4 à timbre triangulaire, gain 0,15. B1 330 Hz continu 1,60 s; B2 660 Hz note 0,50 s + silence 0,60 s + note 0,50 s; B3 660 Hz continu 1,60 s; B4 330 Hz avec pause 0,60 s; masquer la clé.",
+        "reponse_attendue": "B1 = grave/sans pause; B2 = aigu/avec pause; B3 = aigu/sans pause; B4 = grave/avec pause. Deux raisons : différence de hauteur entre 330 et 660 Hz; un intervalle sans signal intérieur pour B2 et B4.",
+        "criteres": [
+          "PREUVE B : au moins 3 classements doubles corrects sur 4.",
+          "Une justification de hauteur et une justification de silence intérieur correctes.",
+          "Autonomie : aucune aide au placement; supports de communication neutres possibles.",
+          "Audio vérifié localement et contexte distinct de q-009; sinon preuve non interprétable."
+        ],
+        "feedback": "Si la hauteur est confondue avec la pause, isoler une seule caractéristique à la fois dans de nouveaux sons; remédier puis recueillir une autre preuve inconnue.",
+        "difficulte": "transfert",
+        "representation": "matrice_2x2_deux_raisons",
+        "contexte": "MAITRISE B : jeu de signaux au jardin fictif",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-011",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans une autre scène de signaux imaginaires, classe les quatre extraits selon grave/aigu ET pause interne/continu. Explique deux indices, un pour chaque axe.",
+      "stimulus": "Jouer X1,X2,X3,X4 : onde triangulaire gain 0,13; hauteurs 370/740 Hz; motifs continus 1,60 s ou notes 0,50 s + silence central 0,60 s + note 0,50 s.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Au besoin, reprendre une paire nouvelle avec fréquence stable puis une autre avec organisation stable; ce transfert ne remplace pas automatiquement la preuve B."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-011",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Dans une autre scène de signaux imaginaires, classe les quatre extraits selon grave/aigu ET pause interne/continu. Explique deux indices, un pour chaque axe.",
+        "stimulus": "Jouer X1,X2,X3,X4 : onde triangulaire gain 0,13; hauteurs 370/740 Hz; motifs continus 1,60 s ou notes 0,50 s + silence central 0,60 s + note 0,50 s.",
+        "reponse_attendue": "X1 = grave/avec pause; X2 = aigu/sans pause; X3 = grave/sans pause; X4 = aigu/avec pause. Justifier par comparaison de hauteur et localisation d’une coupure interne.",
+        "criteres": [
+          "Quatre étiquettes doubles comparables à la clé, avec preuve documentaire.",
+          "Deux explications différenciant hauteur et organisation du silence.",
+          "Aucun classement déduit d’une préférence ou d’une alarme réelle."
+        ],
+        "feedback": "Au besoin, reprendre une paire nouvelle avec fréquence stable puis une autre avec organisation stable; ce transfert ne remplace pas automatiquement la preuve B.",
+        "difficulte": "transfert",
+        "representation": "matrice_2x2",
+        "contexte": "transfert : autre scène sonore",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-001-q-012",
+      "course_ref": "qc-pri-mu-001",
+      "objective_ref": "qc-pri-mu-001/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans revoir l’ancienne leçon, place les quatre extraits dans une matrice durée (court/long) et intensité (doux/plus marqué). Donne un indice d’écoute pour chaque critère.",
+      "stimulus": "Après 3 à 7 jours, jouer R3,R4,R1,R2 (onde triangle 440 Hz). R1 long/doux; R2 court/marqué; R3 long/marqué; R4 court/doux. Aucun support corrigé ancien visible.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une confusion après quelques jours appelle une révision espacée des deux axes puis un essai sur d’autres sons; elle n’annule pas mécaniquement les preuves antérieures."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-001/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:77dbd974ddf2eb871f25949bcd97bab99b30b69d86658af44d89de71b7390027",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-001-q-012",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-mu-001-ev-01",
+        "mode": "fixe",
+        "consigne": "Sans revoir l’ancienne leçon, place les quatre extraits dans une matrice durée (court/long) et intensité (doux/plus marqué). Donne un indice d’écoute pour chaque critère.",
+        "stimulus": "Après 3 à 7 jours, jouer R3,R4,R1,R2 (onde triangle 440 Hz). R1 long/doux; R2 court/marqué; R3 long/marqué; R4 court/doux. Aucun support corrigé ancien visible.",
+        "reponse_attendue": "R3 = long/marqué; R4 = court/doux; R1 = long/doux; R2 = court/marqué; explications sur durée et niveau relatif.",
+        "criteres": [
+          "Positions doubles vérifiables pour les quatre extraits.",
+          "Deux raisons justifiées (durée, intensité).",
+          "Essai enregistré comme rappel différé, pas comme unique preuve de maîtrise."
+        ],
+        "feedback": "Une confusion après quelques jours appelle une révision espacée des deux axes puis un essai sur d’autres sons; elle n’annule pas mécaniquement les preuves antérieures.",
+        "difficulte": "intermediaire",
+        "representation": "matrice_2x2_rappel",
+        "contexte": "rappel différé 3 à 7 jours",
+        "variation_permise": "réécoute neutre (max. 2) et modalité de réponse orale, gestuelle, cartes ou tableau accessible; ordre et fichiers son fixes; aucune substitution audio non validée",
+        "source": "contenu/01_NOTIONS_ET_EXEMPLES.md (recettes originales; vérifier la diffusion locale); evaluation/PLAN_EVALUATION.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

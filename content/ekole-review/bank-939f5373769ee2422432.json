@@ -1,0 +1,628 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ilss-004-import",
+  "title": "Import à qualifier · qc-pri-ilss-004",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ilss-004",
+    "family_id": "qc-pri-ilss-004-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ilss-004-q-001",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Indique le jour, l’heure et le local du jeu de construction. Montre les cases contenant les réponses.",
+      "stimulus": "Horaire fictif : Jour | Activité | Heure | Local\nLundi | Jeu de construction | 9 h 25 | A4",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si A4 est pris pour l’heure, comparer l’en-tête Local à Heure; réessayer avec une autre ligne de tableau."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Indique le jour, l’heure et le local du jeu de construction. Montre les cases contenant les réponses.",
+        "stimulus": "Horaire fictif : Jour | Activité | Heure | Local\nLundi | Jeu de construction | 9 h 25 | A4",
+        "reponse_attendue": "Jour = lundi (colonne Jour); heure = 9 h 25 (colonne Heure); local = A4 (colonne Local).",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si A4 est pris pour l’heure, comparer l’en-tête Local à Heure; réessayer avec une autre ligne de tableau.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "horaire à une ligne + repérage de cellules",
+        "variations_permises": "Agrandissement ou lecture fidèle du tableau; aucun changement de valeur.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-002",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Dans le message, trouve l’objet à apporter et le moment de l’activité. Indique les mots qui donnent ces informations.",
+      "stimulus": "Message fictif : « Pour l’atelier de pliage, apporte une feuille carrée. Nous commençons mercredi à 10 h 15. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse est seulement « feuille », demander de vérifier quel type de feuille est écrit; le qualificatif carrée importe."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Dans le message, trouve l’objet à apporter et le moment de l’activité. Indique les mots qui donnent ces informations.",
+        "stimulus": "Message fictif : « Pour l’atelier de pliage, apporte une feuille carrée. Nous commençons mercredi à 10 h 15. »",
+        "reponse_attendue": "Objet = une feuille carrée (« apporte une feuille carrée »); début = mercredi à 10 h 15 (« commençons mercredi à 10 h 15 »).",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si la réponse est seulement « feuille », demander de vérifier quel type de feuille est écrit; le qualificatif carrée importe.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "message de deux phrases, oral/pointage/texte",
+        "variations_permises": "Modes de réponse adaptés; texte et réponses fixes.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-003",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis le symbole et sa légende. Indique le nom de l’activité et dis si l’heure est indiquée.",
+      "stimulus": "[symbole décrit : ballon ; légende : jeu collectif] Aucune autre information sur le document.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une heure est proposée, rappeler qu’un symbole ne contient pas l’heure; chercher une valeur écrite avant de répondre."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis le symbole et sa légende. Indique le nom de l’activité et dis si l’heure est indiquée.",
+        "stimulus": "[symbole décrit : ballon ; légende : jeu collectif] Aucune autre information sur le document.",
+        "reponse_attendue": "Activité = jeu collectif (d’après la légende); heure = non indiquée, puisqu’aucun horaire ou heure ne figure sur le document.",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si une heure est proposée, rappeler qu’un symbole ne contient pas l’heure; chercher une valeur écrite avant de répondre.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "symbole textuel légendé + absence de donnée",
+        "variations_permises": "Aucun dessin protégé; description et légende inchangées.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-004",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Repère les champs d’un formulaire : où indique-t-on son choix, quelle est la date limite, et l’heure de l’activité est-elle donnée?",
+      "stimulus": "Formulaire fictif « Atelier de maquettes »\nChoix : ☐ participer ☐ ne pas participer\nRéponse avant : jeudi\nHeure de l’atelier : non indiquée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si jeudi est donné comme heure ou jour de l’atelier, relire l’en-tête « Réponse avant »; aucune date d’activité n’est fournie."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Repère les champs d’un formulaire : où indique-t-on son choix, quelle est la date limite, et l’heure de l’activité est-elle donnée?",
+        "stimulus": "Formulaire fictif « Atelier de maquettes »\nChoix : ☐ participer ☐ ne pas participer\nRéponse avant : jeudi\nHeure de l’atelier : non indiquée.",
+        "reponse_attendue": "Le choix est donné dans le champ « Choix » à deux cases; délai = avant jeudi; heure de l’atelier = non indiquée. Aucune case ne doit être cochée à la place de l’élève.",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si jeudi est donné comme heure ou jour de l’atelier, relire l’en-tête « Réponse avant »; aucune date d’activité n’est fournie.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "formulaire fictif avec champs et cases",
+        "variations_permises": "On peut pointer une case, sans devoir réellement s’inscrire; contenu verrouillé.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-005",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Quel jour a lieu la répétition et avant quel jour le coupon doit-il être remis? Montre les deux expressions.",
+      "stimulus": "Message fictif : « Répétition de chorale : vendredi à 14 h. Remets le coupon avant mercredi. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond mercredi pour la répétition, souligner après la réponse le verbe « Remets », puis proposer un nouveau couple événement/échéance."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Quel jour a lieu la répétition et avant quel jour le coupon doit-il être remis? Montre les deux expressions.",
+        "stimulus": "Message fictif : « Répétition de chorale : vendredi à 14 h. Remets le coupon avant mercredi. »",
+        "reponse_attendue": "Répétition = vendredi à 14 h (« Répétition ... vendredi à 14 h »). Coupon = avant mercredi (« Remets le coupon avant mercredi »). Les échéances ne sont pas interchangeables.",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si l’élève répond mercredi pour la répétition, souligner après la réponse le verbe « Remets », puis proposer un nouveau couple événement/échéance.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "message contenant événement et date limite",
+        "variations_permises": "Lecture orale neutre autorisée; dates et réponses invariantes.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-006",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Utilise les deux documents : donne l’heure et le lieu de l’activité, puis l’objet à apporter. Indique de quel document vient chaque réponse.",
+      "stimulus": "Horaire fictif : Mardi | Dessin géométrique | 13 h 40 | Local D5\nMessage fictif : « Pour Dessin géométrique, apporte une règle. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’objet est cherché dans l’horaire, rappeler que le matériel se trouve dans le message; reprendre sur un autre duo documentaire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Utilise les deux documents : donne l’heure et le lieu de l’activité, puis l’objet à apporter. Indique de quel document vient chaque réponse.",
+        "stimulus": "Horaire fictif : Mardi | Dessin géométrique | 13 h 40 | Local D5\nMessage fictif : « Pour Dessin géométrique, apporte une règle. »",
+        "reponse_attendue": "Heure = 13 h 40 (horaire, colonne heure); lieu = local D5 (horaire, colonne local); objet = une règle (message).",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage.",
+          "L’élève associe correctement chaque réponse au document qui la contient."
+        ],
+        "feedback": "Si l’objet est cherché dans l’horaire, rappeler que le matériel se trouve dans le message; reprendre sur un autre duo documentaire.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "horaire tabulaire accompagné d’un message fonctionnel complémentaire",
+        "variations_permises": "Supports réordonnés visuellement sans changer leur contenu, et aucun surlignage directif.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-007",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis le formulaire. Dis à qui transmettre la réponse, à quelle date limite, et si le début de l’activité est indiqué.",
+      "stimulus": "Formulaire fictif « Club nature »\nDestinataire du retour : responsable du Club nature\nDate limite : avant lundi\nJour et heure de rencontre : non indiqués\nChoix : ☐ oui ☐ non",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si lundi est présenté comme jour du club, faire distinguer « Date limite » de « Jour et heure de rencontre » dans un nouveau formulaire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis le formulaire. Dis à qui transmettre la réponse, à quelle date limite, et si le début de l’activité est indiqué.",
+        "stimulus": "Formulaire fictif « Club nature »\nDestinataire du retour : responsable du Club nature\nDate limite : avant lundi\nJour et heure de rencontre : non indiqués\nChoix : ☐ oui ☐ non",
+        "reponse_attendue": "Destinataire = responsable du Club nature; limite = avant lundi; jour et heure du club = non indiqués. Aucune obligation de révéler une information personnelle.",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage."
+        ],
+        "feedback": "Si lundi est présenté comme jour du club, faire distinguer « Date limite » de « Jour et heure de rencontre » dans un nouveau formulaire.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "formulaire avec destinataire, échéance et donnée absente",
+        "variations_permises": "Cases facultatives dans cette tâche; aucune donnée personnelle demandée.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-008",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare les informations : trouve quand commence l’atelier, où il se tient et ce qu’il faut apporter. Une information se trouve seulement dans le second document.",
+      "stimulus": "Document 1, horaire fictif : Jeudi | Atelier de cartes | 11 h 50 | Salle E7\nDocument 2, message fictif : « À l’atelier de cartes, apporte un crayon de couleur. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève ne trouve pas le matériel dans l’horaire, souligner après la tentative que les documents ont des fonctions différentes."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare les informations : trouve quand commence l’atelier, où il se tient et ce qu’il faut apporter. Une information se trouve seulement dans le second document.",
+        "stimulus": "Document 1, horaire fictif : Jeudi | Atelier de cartes | 11 h 50 | Salle E7\nDocument 2, message fictif : « À l’atelier de cartes, apporte un crayon de couleur. »",
+        "reponse_attendue": "Moment = jeudi à 11 h 50; lieu = salle E7 (horaire); objet = un crayon de couleur (message). Le matériel n’apparaît que dans le second document.",
+        "criteres": [
+          "La réponse correspond à une information explicite du document.",
+          "Le segment ou le champ d’origine est identifié par pointage, oral, texte ou CAA.",
+          "Aucune information absente n’est inventée et la modalité langagière ne pénalise pas la précision du repérage.",
+          "La réponse sur le matériel est attribuée au document 2."
+        ],
+        "feedback": "Si l’élève ne trouve pas le matériel dans l’horaire, souligner après la tentative que les documents ont des fonctions différentes.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "lecture croisée d’un horaire tabulaire et d’un message de matériel complémentaire",
+        "variations_permises": "Ordre d’affichage possible, jamais modification d’informations.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-009",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME A — Bibliothèque. D’après le tableau et l’avis, réponds : quel jour, à quelle heure et où a lieu le rendez-vous? Quel objet faut-il apporter? Puis indique le segment du document qui prouve au moins deux de tes réponses.",
+      "stimulus": "DOC-A-BIBLIOTHEQUE — DOCUMENT FICTIF, INTÉGRAL\n[symbole décrit : livre ; légende : bibliothèque de l’école]\nTableau :\nJour | Activité | Heure | Lieu\nMardi | Rencontre lecture | 10 h 20 | Salle A12\nAvis : « Pour la rencontre lecture, apporte ton livre. »",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une donnée est erronée, noter précisément le champ confondu (jour/heure/local/objet); entraîner ultérieurement ce type de document, puis recueillir une nouvelle preuve autonome, non corrigée à chaud."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME A — Bibliothèque. D’après le tableau et l’avis, réponds : quel jour, à quelle heure et où a lieu le rendez-vous? Quel objet faut-il apporter? Puis indique le segment du document qui prouve au moins deux de tes réponses.",
+        "stimulus": "DOC-A-BIBLIOTHEQUE — DOCUMENT FICTIF, INTÉGRAL\n[symbole décrit : livre ; légende : bibliothèque de l’école]\nTableau :\nJour | Activité | Heure | Lieu\nMardi | Rencontre lecture | 10 h 20 | Salle A12\nAvis : « Pour la rencontre lecture, apporte ton livre. »",
+        "reponse_attendue": "Jour = mardi (ligne Rencontre lecture, colonne Jour); heure = 10 h 20 (colonne Heure); lieu = salle A12 (colonne Lieu); objet = son livre (avis « apporte ton livre »). Le symbole légendé identifie la bibliothèque, sans donner l’heure. Au moins deux réponses sont associées explicitement à leur cellule ou segment.",
+        "criteres": [
+          "M1 Les quatre informations demandées sont exactes : mardi; 10 h 20; salle A12; son livre.",
+          "M2 Deux réponses au minimum sont reliées à la cellule ou au segment qui les justifie.",
+          "M3 L’élève repère de façon autonome le bon document pour chaque information, sans indice sur la ligne-réponse.",
+          "M4 L’élève ne prête pas au pictogramme une heure ou un objet non inscrit; la modalité orale/écrite/pointée est équivalente."
+        ],
+        "feedback": "Si une donnée est erronée, noter précisément le champ confondu (jour/heure/local/objet); entraîner ultérieurement ce type de document, puis recueillir une nouvelle preuve autonome, non corrigée à chaud.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "tableau de bibliothèque + avis de matériel; repérage autonome",
+        "variations_permises": "Adaptations de présentation et communication convenues avant l’épreuve; interdiction d’indices sur les quatre réponses, de modifier les valeurs, ou de remplacer le contexte.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine.",
+        "preuve_maitrise": "A — bibliothèque de l’école; première manifestation indépendante, distincte de B."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ilss-004-q-010",
+      "course_ref": "qc-pri-ilss-004",
+      "objective_ref": "qc-pri-ilss-004/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "ÉPREUVE AUTONOME B — Atelier de sciences. Lis le message et la fiche. Donne le jour et l’heure de l’atelier, son local, la date limite de réponse et ce qu’il faut apporter. Montre les passages précis qui prouvent au moins deux réponses. Dis si les cases de participation sont déjà remplies.",
+      "stimulus": "DOC-B-ATELIER-SCIENCES — DOCUMENT FICTIF, INTÉGRAL\nMessage : « L’atelier de sciences commence jeudi à 13 h 15, en salle 4. Apporte un crayon. »\nFormulaire :\nAtelier : Sciences\nRéponse à remettre : avant mardi\nParticipation : ☐ oui ☐ non\nAucune case n’est cochée.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève mélange mardi et jeudi, réenseigner la distinction « événement » / « date limite » avec un autre document, puis reprendre une épreuve validée dans un contexte réellement différent; ne pas souffler la correction pendant la preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ilss-004/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:e7e2cecf18639527b053a469e488f18c3a256644402dcc9f03e8713e8bf681a3",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ilss-004-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ilss-004-ev-01",
+        "mode": "fixe",
+        "consigne": "ÉPREUVE AUTONOME B — Atelier de sciences. Lis le message et la fiche. Donne le jour et l’heure de l’atelier, son local, la date limite de réponse et ce qu’il faut apporter. Montre les passages précis qui prouvent au moins deux réponses. Dis si les cases de participation sont déjà remplies.",
+        "stimulus": "DOC-B-ATELIER-SCIENCES — DOCUMENT FICTIF, INTÉGRAL\nMessage : « L’atelier de sciences commence jeudi à 13 h 15, en salle 4. Apporte un crayon. »\nFormulaire :\nAtelier : Sciences\nRéponse à remettre : avant mardi\nParticipation : ☐ oui ☐ non\nAucune case n’est cochée.",
+        "reponse_attendue": "Jour = jeudi; heure = 13 h 15; local = salle 4; apporter = un crayon (toutes ces données figurent dans le message); limite de réponse = avant mardi (formulaire); cases = aucune cochée. Deux segments minimum sont pointés à titre de preuve. Mardi n’est PAS le jour de l’atelier.",
+        "criteres": [
+          "M1 Les informations utiles jour/heure/local/matériel/échéance sont exactes et distinctes.",
+          "M2 Au moins deux réponses sont reliées au champ ou passage qui les contient.",
+          "M3 L’élève choisit seul les éléments du message et du formulaire sans aide sur les réponses.",
+          "M4 Il distingue mardi (échéance) de jeudi (atelier) et reconnaît qu’aucune case n’est cochée."
+        ],
+        "feedback": "Si l’élève mélange mardi et jeudi, réenseigner la distinction « événement » / « date limite » avec un autre document, puis reprendre une épreuve validée dans un contexte réellement différent; ne pas souffler la correction pendant la preuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "message d’atelier + formulaire fictif vierge; transfert et pointage de preuves",
+        "variations_permises": "Seuls la taille, l’oralisation fidèle, l’accessibilité et le mode de réponse varient; valeurs et cas inchangés; ne jamais exiger de cocher une participation réelle.",
+        "contraintes_passation": "Document fictif fourni intégralement. Aides d’accès non directives possibles (lecture fidèle, agrandissement, cartes, pointage, communication assistée). Aucune aide sur la cellule ou le segment de la réponse pendant une preuve autonome.",
+        "limites_variation": "Texte, chiffres, dates, lieux et corrigés verrouillés; ne pas substituer de données, ne pas générer librement de variantes ni supposer une signification universelle de pictogramme. Toute nouvelle forme requiert une validation humaine.",
+        "preuve_maitrise": "B — atelier de sciences; seconde manifestation indépendante avec nouvel assemblage documentaire."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

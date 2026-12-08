@@ -1,0 +1,641 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ap-008-import",
+  "title": "Import à qualifier · qc-pri-ap-008",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ap-008",
+    "family_id": "qc-pri-ap-008-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ap-008-q-001",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décrire deux éléments visibles, puis indiquer laquelle des deux phrases est une observation et laquelle est une préférence : « Le rouge est au centre » ; « Je préfère le rouge ». Ajoute une phrase reliant un détail à ton avis.",
+      "stimulus": "Planche A — « Centre rouge » (Composition abstraite sur quadrillage, 3 × 3 cases; création originale didactique).\n\n🟦 🟨 🟦\n🟨 🟥 🟨\n🟦 🟨 🟦\n\n*Description textuelle équivalente (sans interprétation) :* Une case rouge occupe le milieu, quatre jaunes ses côtés, quatre bleues les coins.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Nomme deux faits que quelqu’un peut vérifier sur la planche; ta préférence est recevable, qu’elle soit positive ou négative."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Décrire deux éléments visibles, puis indiquer laquelle des deux phrases est une observation et laquelle est une préférence : « Le rouge est au centre » ; « Je préfère le rouge ». Ajoute une phrase reliant un détail à ton avis.",
+        "stimulus": "Planche A — « Centre rouge » (Composition abstraite sur quadrillage, 3 × 3 cases; création originale didactique).\n\n🟦 🟨 🟦\n🟨 🟥 🟨\n🟦 🟨 🟦\n\n*Description textuelle équivalente (sans interprétation) :* Une case rouge occupe le milieu, quatre jaunes ses côtés, quatre bleues les coins.",
+        "reponse_attendue": "Deux détails correctement localisés; première phrase vérifiable et deuxième subjective; phrase personnelle argumentée. Exemple : « Le rouge est au centre, le bleu aux coins. Le centre rouge attire mon regard, alors je préfère cette disposition. »",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Nomme deux faits que quelqu’un peut vérifier sur la planche; ta préférence est recevable, qu’elle soit positive ou négative.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-002",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Observe la progression du vert, puis propose un effet qu’elle peut produire sur toi et explique pourquoi. Nomme un critère utilisable.",
+      "stimulus": "Planche B — « Escalier vert » (Composition de surfaces, 3 × 3 cases; création originale didactique).\n\n🟩 ⬜ ⬜\n🟩 🟩 ⬜\n🟩 🟩 🟩\n\n*Description textuelle équivalente (sans interprétation) :* Les cases vertes augmentent de une à trois de haut en bas; les autres sont blanches.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Décris la répartition du vert avant de proposer ce qu’elle te fait imaginer; une impression n’est pas universelle."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Observe la progression du vert, puis propose un effet qu’elle peut produire sur toi et explique pourquoi. Nomme un critère utilisable.",
+        "stimulus": "Planche B — « Escalier vert » (Composition de surfaces, 3 × 3 cases; création originale didactique).\n\n🟩 ⬜ ⬜\n🟩 🟩 ⬜\n🟩 🟩 🟩\n\n*Description textuelle équivalente (sans interprétation) :* Les cases vertes augmentent de une à trois de haut en bas; les autres sont blanches.",
+        "reponse_attendue": "Le vert occupe une, puis deux, puis trois cases selon les rangées. Exemple : « Cela ressemble pour moi à un escalier parce que les cases vertes augmentent vers le bas; j’emploie le critère de la progression. » L’effet inverse ou autre est recevable si relié à un fait.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement."
+        ],
+        "feedback": "Décris la répartition du vert avant de proposer ce qu’elle te fait imaginer; une impression n’est pas universelle.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-003",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais une appréciation de deux à quatre phrases : donne deux observations, un effet lié à l’une d’elles, un critère et ton avis personnel, même si le motif ne te plaît pas.",
+      "stimulus": "Planche C — « Rythme bleu » (Motif sur quadrillage, 3 × 4 cases; création originale didactique).\n\n🟦 ⬜ 🟦 ⬜\n⬜ 🟦 ⬜ 🟦\n🟦 ⬜ 🟦 ⬜\n\n*Description textuelle équivalente (sans interprétation) :* Les cases bleues alternent avec les blanches dans chaque ligne, en décalage entre les lignes.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ton avis n’a pas à être positif. Montre deux cases pertinentes et nomme le critère qui explique ton jugement."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Fais une appréciation de deux à quatre phrases : donne deux observations, un effet lié à l’une d’elles, un critère et ton avis personnel, même si le motif ne te plaît pas.",
+        "stimulus": "Planche C — « Rythme bleu » (Motif sur quadrillage, 3 × 4 cases; création originale didactique).\n\n🟦 ⬜ 🟦 ⬜\n⬜ 🟦 ⬜ 🟦\n🟦 ⬜ 🟦 ⬜\n\n*Description textuelle équivalente (sans interprétation) :* Les cases bleues alternent avec les blanches dans chaque ligne, en décalage entre les lignes.",
+        "reponse_attendue": "Exemple : « Les cases bleues et blanches alternent; les rangées sont décalées. Leur répétition me donne une impression de mouvement. Je juge le rythme régulier; personnellement, je préfère d’autres couleurs. » Autres préférences recevables.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Ton avis n’a pas à être positif. Montre deux cases pertinentes et nomme le critère qui explique ton jugement.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-004",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Explique la disposition des couleurs; formule une opinion sur la clarté de cette organisation et distingue-la de ton goût des couleurs.",
+      "stimulus": "Planche D — « Deux côtés » (Composition de couleurs, 3 × 4 cases; création originale didactique).\n\n🟧 🟧 🟪 🟪\n🟧 🟧 🟪 🟪\n🟧 🟧 🟪 🟪\n\n*Description textuelle équivalente (sans interprétation) :* La moitié gauche comprend uniquement de l’orange; la moitié droite uniquement du violet.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Tu peux apprécier la distinction des zones sans aimer les couleurs; cite des positions pour soutenir ton point de vue."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Explique la disposition des couleurs; formule une opinion sur la clarté de cette organisation et distingue-la de ton goût des couleurs.",
+        "stimulus": "Planche D — « Deux côtés » (Composition de couleurs, 3 × 4 cases; création originale didactique).\n\n🟧 🟧 🟪 🟪\n🟧 🟧 🟪 🟪\n🟧 🟧 🟪 🟪\n\n*Description textuelle équivalente (sans interprétation) :* La moitié gauche comprend uniquement de l’orange; la moitié droite uniquement du violet.",
+        "reponse_attendue": "Exemple : « Les deux colonnes de gauche sont orange, les deux de droite violettes. Selon le critère de l’organisation en zones, la séparation est facile à suivre. Je préfère pourtant les images aux couleurs mélangées. » Le contraire, justifié, convient aussi.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Tu peux apprécier la distinction des zones sans aimer les couleurs; cite des positions pour soutenir ton point de vue.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-005",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Une personne dit « l’artiste est triste parce qu’il a mis du rouge ». Explique ce qui n’est pas vérifiable; remplace-le par deux observations et une impression prudente.",
+      "stimulus": "Planche E — « Coin d’azur » (Composition sur quadrillage, 3 × 3 cases; création originale didactique).\n\n🟦 🟦 ⬜\n🟦 ⬜ ⬜\n⬜ ⬜ 🟥\n\n*Description textuelle équivalente (sans interprétation) :* Trois cases bleues forment un angle en haut à gauche; une case rouge est isolée en bas à droite.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ne déduis pas l’émotion de l’artiste d’une couleur. Parle de la place des cases, puis de l’impression que tu en retires."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Une personne dit « l’artiste est triste parce qu’il a mis du rouge ». Explique ce qui n’est pas vérifiable; remplace-le par deux observations et une impression prudente.",
+        "stimulus": "Planche E — « Coin d’azur » (Composition sur quadrillage, 3 × 3 cases; création originale didactique).\n\n🟦 🟦 ⬜\n🟦 ⬜ ⬜\n⬜ ⬜ 🟥\n\n*Description textuelle équivalente (sans interprétation) :* Trois cases bleues forment un angle en haut à gauche; une case rouge est isolée en bas à droite.",
+        "reponse_attendue": "On ne sait pas ce que ressent l’artiste. Exemple : « Trois cases bleues font un angle en haut à gauche, et une case rouge est seule en bas à droite; ce rouge isolé me frappe. » Une interprétation personnelle non péremptoire est recevable.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice."
+        ],
+        "feedback": "Ne déduis pas l’émotion de l’artiste d’une couleur. Parle de la place des cases, puis de l’impression que tu en retires.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-006",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Deux personnes n’ont pas le même goût : l’une aime la symétrie, l’autre non. Décris deux éléments visibles et exprime un jugement que l’on peut justifier sans obliger l’autre à être d’accord.",
+      "stimulus": "Planche F — « Portes en miroir » (Motif symétrique, 3 × 4 cases; création originale didactique).\n\n🟨 🟦 🟦 🟨\n🟥 ⬜ ⬜ 🟥\n🟨 🟦 🟦 🟨\n\n*Description textuelle équivalente (sans interprétation) :* Les première et quatrième colonnes se correspondent; les colonnes centrales se correspondent aussi.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Ton raisonnement peut être recevable même si la personne d’en face préfère le contraire. Appuie ton jugement sur l’image."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Deux personnes n’ont pas le même goût : l’une aime la symétrie, l’autre non. Décris deux éléments visibles et exprime un jugement que l’on peut justifier sans obliger l’autre à être d’accord.",
+        "stimulus": "Planche F — « Portes en miroir » (Motif symétrique, 3 × 4 cases; création originale didactique).\n\n🟨 🟦 🟦 🟨\n🟥 ⬜ ⬜ 🟥\n🟨 🟦 🟦 🟨\n\n*Description textuelle équivalente (sans interprétation) :* Les première et quatrième colonnes se correspondent; les colonnes centrales se correspondent aussi.",
+        "reponse_attendue": "Exemple : « La première colonne reflète la dernière; les deux colonnes centrales se correspondent aussi. Selon le critère de la symétrie, le motif paraît équilibré pour moi. Je préfère des images moins symétriques; un autre avis est possible. »",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Ton raisonnement peut être recevable même si la personne d’en face préfère le contraire. Appuie ton jugement sur l’image.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-007",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Avec le critère de la répétition, explique l’effet possible de cette disposition de disques. Puis donne une préférence distincte de l’observation.",
+      "stimulus": "Planche G — « Points qui dialoguent » (Composition en points noirs et blancs, 3 × 4 positions; création originale didactique).\n\n⚫ ⚪ ⚪ ⚫\n⚪ ⚫ ⚫ ⚪\n⚫ ⚪ ⚪ ⚫\n\n*Description textuelle équivalente (sans interprétation) :* Des disques noirs occupent les deux coins de la première et dernière ligne; deux noirs sont réunis au milieu.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Une bonne réponse décrit la disposition des disques et justifie son impression; elle n’est pas jugée selon l’opinion exprimée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Avec le critère de la répétition, explique l’effet possible de cette disposition de disques. Puis donne une préférence distincte de l’observation.",
+        "stimulus": "Planche G — « Points qui dialoguent » (Composition en points noirs et blancs, 3 × 4 positions; création originale didactique).\n\n⚫ ⚪ ⚪ ⚫\n⚪ ⚫ ⚫ ⚪\n⚫ ⚪ ⚪ ⚫\n\n*Description textuelle équivalente (sans interprétation) :* Des disques noirs occupent les deux coins de la première et dernière ligne; deux noirs sont réunis au milieu.",
+        "reponse_attendue": "Exemple : « Des disques noirs reviennent aux extrémités des première et troisième rangées et deux noirs sont ensemble au milieu. La répétition me donne une impression de pulsation; je préfère les images avec moins de contrastes. »",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Une bonne réponse décrit la disposition des disques et justifie son impression; elle n’est pas jugée selon l’opinion exprimée.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-008",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Choisis un critère d’organisation ou de contraste. Produis un avis nuancé en relevant deux relations visibles entre les couleurs.",
+      "stimulus": "Planche H — « Bandes croisées » (Composition de bandes colorées, 4 × 4 cases; création originale didactique).\n\n🟥 🟥 🟥 🟥\n⬜ 🟦 🟦 ⬜\n⬜ 🟦 🟦 ⬜\n🟨 🟨 🟨 🟨\n\n*Description textuelle équivalente (sans interprétation) :* La première rangée est rouge, la dernière jaune, et le centre forme un carré de quatre cases bleues.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si ton appréciation est trop générale, précise quelles bandes ou quelles cases expliquent ta perception."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Choisis un critère d’organisation ou de contraste. Produis un avis nuancé en relevant deux relations visibles entre les couleurs.",
+        "stimulus": "Planche H — « Bandes croisées » (Composition de bandes colorées, 4 × 4 cases; création originale didactique).\n\n🟥 🟥 🟥 🟥\n⬜ 🟦 🟦 ⬜\n⬜ 🟦 🟦 ⬜\n🟨 🟨 🟨 🟨\n\n*Description textuelle équivalente (sans interprétation) :* La première rangée est rouge, la dernière jaune, et le centre forme un carré de quatre cases bleues.",
+        "reponse_attendue": "Exemple : « La bande rouge occupe le haut et la bande jaune le bas; quatre cases bleues se groupent au centre. L’encadrement attire mon attention vers le centre. Je trouve cette organisation facile à suivre sans préférer ces couleurs. »",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "Si ton appréciation est trop générale, précise quelles bandes ou quelles cases expliquent ta perception.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-009",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve autonome 1 — Dans une exposition d’atelier, présente un avis sur cette composition destinée aux visiteurs. Cite au moins deux éléments observables, explique un effet possible lié à ces éléments, nomme un critère et distingue ton avis de ton goût. Sans canevas ni suggestions de critères.",
+      "stimulus": "Planche I — « Les quatre fenêtres » (Étude de composition pour une exposition d’atelier, 4 × 4 cases; création originale didactique).\n\n🟩 🟦 🟦 🟩\n🟩 ⬜ ⬜ 🟩\n🟩 ⬜ ⬜ 🟩\n🟩 🟦 🟦 🟩\n\n*Description textuelle équivalente (sans interprétation) :* Deux colonnes latérales vertes encadrent deux zones centrales blanches; des cases bleues bordent ces zones en haut et en bas.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "À communiquer après l’épreuve : montre les indices précis soutenant ton avis; différencie ce que tu vois de ce que tu préfères; reconnais des perceptions différentes."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Preuve autonome 1 — Dans une exposition d’atelier, présente un avis sur cette composition destinée aux visiteurs. Cite au moins deux éléments observables, explique un effet possible lié à ces éléments, nomme un critère et distingue ton avis de ton goût. Sans canevas ni suggestions de critères.",
+        "stimulus": "Planche I — « Les quatre fenêtres » (Étude de composition pour une exposition d’atelier, 4 × 4 cases; création originale didactique).\n\n🟩 🟦 🟦 🟩\n🟩 ⬜ ⬜ 🟩\n🟩 ⬜ ⬜ 🟩\n🟩 🟦 🟦 🟩\n\n*Description textuelle équivalente (sans interprétation) :* Deux colonnes latérales vertes encadrent deux zones centrales blanches; des cases bleues bordent ces zones en haut et en bas.",
+        "reponse_attendue": "Rubrique 0–2 par axe O/L/C/J (8 points descriptifs, sans note unique décisive). Réponse possible non unique : « Des colonnes vertes encadrent deux zones blanches centrales; des cases bleues les bordent en haut et en bas. Cet encadrement me guide vers le milieu. Selon l’organisation des espaces, je trouve la composition lisible. Je préfère pourtant des couleurs plus chaudes. » Deux observations vérifiables, lien effet-indices, critère applicable, goût personnel séparé suffisent; autre interprétation recevable.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "À communiquer après l’épreuve : montre les indices précis soutenant ton avis; différencie ce que tu vois de ce que tu préfères; reconnais des perceptions différentes.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md.",
+        "preuve_maitrise": "contexte-1: exposition d’atelier (œuvre de composition)",
+        "conditions_autonomie": "Sans indice cognitif, sans canevas d’appréciation, sans correction pendant la production. Aides d’accès neutres autorisées et tracées.",
+        "decision": "Vérifier O=2, L=2, C>=1, J=2, total>=7/8 dans cette prestation et indépendamment dans l’autre contexte; nécessité d’un autre essai si un axe insuffisant. Pas de compensation entre preuves."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ap-008-q-010",
+      "course_ref": "qc-pri-ap-008",
+      "objective_ref": "qc-pri-ap-008/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Preuve autonome 2 — Pour un comité d’affiche d’une fête imaginaire, présente une appréciation de cette maquette. Distingue un critère d’organisation et ta préférence; cite au moins deux éléments visibles et un effet lié à l’un d’eux. Sans canevas ni suggestion de réponse.",
+      "stimulus": "Planche J — « Affiche des lanternes » (Essai d’affiche artistique pour une fête fictive, 4 × 4 cases; création originale didactique).\n\n🟨 🟧 🟧 🟨\n🟧 🟦 🟦 🟧\n🟧 🟦 🟦 🟧\n🟨 🟧 🟧 🟨\n\n*Description textuelle équivalente (sans interprétation) :* Un bloc bleu de quatre cases est au centre; des cases orange l’entourent sur les côtés et des jaunes occupent les quatre coins.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "À communiquer après l’épreuve : indique un détail que tu pourrais encore préciser pour justifier ton jugement; la préférence n’a pas de valeur de bonne ou mauvaise réponse."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ap-008/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:eb498805beb2b2cc90e9e5da3c93034ce02dcc19fa9f4d4768f4955755a14381",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ap-008-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ap-008-ev-01",
+        "mode": "fixe",
+        "consigne": "Preuve autonome 2 — Pour un comité d’affiche d’une fête imaginaire, présente une appréciation de cette maquette. Distingue un critère d’organisation et ta préférence; cite au moins deux éléments visibles et un effet lié à l’un d’eux. Sans canevas ni suggestion de réponse.",
+        "stimulus": "Planche J — « Affiche des lanternes » (Essai d’affiche artistique pour une fête fictive, 4 × 4 cases; création originale didactique).\n\n🟨 🟧 🟧 🟨\n🟧 🟦 🟦 🟧\n🟧 🟦 🟦 🟧\n🟨 🟧 🟧 🟨\n\n*Description textuelle équivalente (sans interprétation) :* Un bloc bleu de quatre cases est au centre; des cases orange l’entourent sur les côtés et des jaunes occupent les quatre coins.",
+        "reponse_attendue": "Rubrique 0–2 par axe O/L/C/J. Réponse possible non unique : « Quatre cases bleues occupent le centre; des cases orange sont sur leurs côtés et les jaunes aux quatre coins. Le contraste me fait d’abord regarder le centre. Selon le critère de l’organisation, je trouve le point central facile à repérer, même si je préfère moins de couleurs. » Ne pas exiger d’aimer l’affiche; d’autres effets rattachés à des faits sont recevables.",
+        "criteres": [
+          "Observation : 2 = au moins deux indices visibles exacts et localisables; 1 = un indice exact (ou deux dont un est imprécis); 0 = aucun indice vérifiable ou observations fausses.",
+          "Lien observation–effet : 2 = effet/interprétation présenté comme possible et lié explicitement à un indice; 1 = effet plausible mais lien partiel; 0 = effet ou intention imposée sans indice.",
+          "Critère : 2 = critère visuel explicite, pertinent et mobilisé pour soutenir le jugement; 1 = critère pertinent seulement nommé ou implicite; 0 = aucune base de jugement.",
+          "Jugement et préférence : 2 = avis argumenté, goût explicitement distingué et pas de norme imposée aux autres; 1 = avis personnel sans imposition mais distinction incomplète; 0 = goût imposé ou aucune appréciation."
+        ],
+        "feedback": "À communiquer après l’épreuve : indique un détail que tu pourrais encore préciser pour justifier ton jugement; la préférence n’a pas de valeur de bonne ou mauvaise réponse.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "grille visuelle à symboles et description spatiale neutre; possibilité d’une maquette tactile équivalente",
+        "variations_permissibles": "Aucune modification du motif, de ses couleurs, de sa disposition ou de sa légende sans nouvelle revue; seul le canal de réponse (oral, écrit, dictée, pointage expliqué) ou un accès visuel/tactile neutre est adaptable.",
+        "limites": "Ne pas évaluer le goût, la conformité à un style, l’habileté graphique, les intentions supposées de l’artiste ni la qualité de la diction.",
+        "preuve_observable": "Production ou observation documentée par le correcteur; non automatisée. Les réponses modèles ne sont pas exhaustives.",
+        "source": "Compositions originales didactiques de ce Kristal, voir contenu/01_NOTIONS_ET_EXEMPLES.md et sources/REFERENCES_CONTENU.md.",
+        "preuve_maitrise": "contexte-2: comité d’affiche pour fête fictive (maquette de communication visuelle)",
+        "conditions_autonomie": "Sans indice cognitif, sans canevas d’appréciation, sans correction pendant la production. Aides d’accès neutres autorisées et tracées.",
+        "decision": "Vérifier O=2, L=2, C>=1, J=2, total>=7/8 dans cette prestation et indépendamment dans l’autre contexte; nécessité d’un autre essai si un axe insuffisant. Pas de compensation entre preuves."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

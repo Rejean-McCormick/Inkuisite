@@ -1,0 +1,596 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-als-006-import",
+  "title": "Import à qualifier · qc-pri-als-006",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-als-006",
+    "family_id": "qc-pri-als-006-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-als-006-q-001",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Regarde ou écoute la scène. Dis en anglais qui est présent, ce que les personnes font et un autre détail de la scène. Tu peux utiliser deux courtes phrases.",
+      "stimulus": "Scène fictive à illustrer ou à décrire oralement (ne présenter aucune phrase anglaise modèle) : Ana et Rui dessinent deux étoiles à une table en classe. Rui colore ensuite une étoile en jaune.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la personne manque : demande « Who? ». Si seul « stars, yellow » est donné : montrer le verbe *draw* dans une autre scène. Corriger *Rui colour* en *Rui colours* seulement après le message."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Regarde ou écoute la scène. Dis en anglais qui est présent, ce que les personnes font et un autre détail de la scène. Tu peux utiliser deux courtes phrases.",
+        "stimulus": "Scène fictive à illustrer ou à décrire oralement (ne présenter aucune phrase anglaise modèle) : Ana et Rui dessinent deux étoiles à une table en classe. Rui colore ensuite une étoile en jaune.",
+        "reponse_attendue": "“Ana and Rui draw stars at a classroom table. Then Rui colours one star yellow.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Si la personne manque : demande « Who? ». Si seul « stars, yellow » est donné : montrer le verbe *draw* dans une autre scène. Corriger *Rui colour* en *Rui colours* seulement après le message.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Ana et Rui participent",
+          "ils dessinent des étoiles",
+          "la table se trouve en classe",
+          "Rui colore une étoile en jaune"
+        ],
+        "variabilite_permise": "Présent progressif approprié; ordre des informations; pronoms après identification; deux ou trois phrases. Acceptation par observation humaine, pas égalité textuelle.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-002",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Raconte la scène à quelqu’un qui ne la voit pas. Donne au moins trois informations en anglais simple.",
+      "stimulus": "Scène fictive : Bela choisit un casse-tête dans un salon imaginaire. Son frère Owen place les pièces sur la table près du canapé.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève dit “Bela choose”, reformuler doucement “Bela chooses” après l’essai. Si la scène se transforme en autre jeu, rappeler de s’appuyer sur les éléments fournis."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Raconte la scène à quelqu’un qui ne la voit pas. Donne au moins trois informations en anglais simple.",
+        "stimulus": "Scène fictive : Bela choisit un casse-tête dans un salon imaginaire. Son frère Owen place les pièces sur la table près du canapé.",
+        "reponse_attendue": "“Bela chooses a puzzle in the living room. Owen puts the pieces on the table near the sofa.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Si l’élève dit “Bela choose”, reformuler doucement “Bela chooses” après l’essai. Si la scène se transforme en autre jeu, rappeler de s’appuyer sur les éléments fournis.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Bela choisit un casse-tête",
+          "la scène se déroule au salon",
+          "Owen dispose les pièces",
+          "les pièces sont sur une table près du canapé"
+        ],
+        "variabilite_permise": "Choix de *puzzle* ou *jigsaw puzzle*, ordre des personnages, connecteur *and*, présent progressif pertinent.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-003",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décris oralement en anglais les deux enfants et ce qu’ils font. Ajoute un détail ou la suite.",
+      "stimulus": "Scène fictive : Keira plie une carte rouge pendant un atelier d’art. Amir écrit une invitation sur sa carte à la même table; ils montrent ensuite leurs cartes à l’animatrice.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Faire nommer Keira et Amir pour éviter un *he/she* ambigu. Si *then* arrive sans suite, demander une action supplémentaire après remédiation."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Décris oralement en anglais les deux enfants et ce qu’ils font. Ajoute un détail ou la suite.",
+        "stimulus": "Scène fictive : Keira plie une carte rouge pendant un atelier d’art. Amir écrit une invitation sur sa carte à la même table; ils montrent ensuite leurs cartes à l’animatrice.",
+        "reponse_attendue": "“Keira folds a red card at the art table. Amir writes an invitation, and then they show the cards to the teacher.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Faire nommer Keira et Amir pour éviter un *he/she* ambigu. Si *then* arrive sans suite, demander une action supplémentaire après remédiation.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Keira plie une carte rouge",
+          "Amir écrit une invitation",
+          "ils sont à une table d’art",
+          "ils montrent ensuite leurs cartes"
+        ],
+        "variabilite_permise": "*The instructor* ou *the teacher* dans ce contexte fictif; deux ou trois phrases; présent en cours approprié.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-004",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Raconte ce qui se passe en anglais. Fais entendre qui agit, une ou plusieurs actions et un détail de contexte.",
+      "stimulus": "Scène fictive : Noah et Suri sont assis dans un autobus scolaire arrêté. Noah lit une BD et Suri regarde par la fenêtre. Ils descendent lorsque l’autobus arrive à l’école.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève emploie “He reads” sans identifier qui, inviter à nommer Noah au prochain essai; ne pas pénaliser un accent sur *comic* si le sens reste clair."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Raconte ce qui se passe en anglais. Fais entendre qui agit, une ou plusieurs actions et un détail de contexte.",
+        "stimulus": "Scène fictive : Noah et Suri sont assis dans un autobus scolaire arrêté. Noah lit une BD et Suri regarde par la fenêtre. Ils descendent lorsque l’autobus arrive à l’école.",
+        "reponse_attendue": "“Noah reads a comic on the school bus, and Suri looks out of the window. Then they get off at school.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Si l’élève emploie “He reads” sans identifier qui, inviter à nommer Noah au prochain essai; ne pas pénaliser un accent sur *comic* si le sens reste clair.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Noah lit une BD",
+          "Suri regarde par la fenêtre",
+          "ils sont dans un autobus scolaire",
+          "ils descendent à l’école"
+        ],
+        "variabilite_permise": "*Comic book* ou *comic*; *bus* ou *school bus*; présent progressif pour l’action en cours.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-005",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais une description orale en anglais destinée à un camarade : qui? quelle action? quel détail supplémentaire?",
+      "stimulus": "Scène fictive : Ivy et Sol décorent une fenêtre avec des autocollants au centre communautaire. Ivy colle une étoile; Sol place un cercle bleu au-dessus.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève liste seulement “window, star, blue circle”, montrer sur une autre scène le schéma personne + action; si “they decorates”, corriger en “they decorate” après l’essai."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Fais une description orale en anglais destinée à un camarade : qui? quelle action? quel détail supplémentaire?",
+        "stimulus": "Scène fictive : Ivy et Sol décorent une fenêtre avec des autocollants au centre communautaire. Ivy colle une étoile; Sol place un cercle bleu au-dessus.",
+        "reponse_attendue": "“Ivy and Sol decorate a window at the community centre. Ivy sticks on a star, and Sol adds a blue circle.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Si l’élève liste seulement “window, star, blue circle”, montrer sur une autre scène le schéma personne + action; si “they decorates”, corriger en “they decorate” après l’essai.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Ivy et Sol décorent une fenêtre",
+          "ils sont au centre communautaire",
+          "Ivy ajoute une étoile",
+          "Sol place un cercle bleu"
+        ],
+        "variabilite_permise": "*Put a star on the window*, *add a sticker* ou *stick on a star*; anglais canadien/anglais international intelligible.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-006",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Présente la scène oralement en anglais à une personne qui vient d’arriver. Indique trois faits distincts.",
+      "stimulus": "Scène fictive : une animatrice nommée Ada montre un dessin de baleine à un petit groupe dans une salle d’exposition. Max pose une question, puis Ada montre une autre image.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si “asks a question” est remplacé par une question improvisée hors-scène, rappeler que la tâche est de décrire des actions observées. Si le vocabulaire bloque, reprendre avec image différente et un verbe familier."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Présente la scène oralement en anglais à une personne qui vient d’arriver. Indique trois faits distincts.",
+        "stimulus": "Scène fictive : une animatrice nommée Ada montre un dessin de baleine à un petit groupe dans une salle d’exposition. Max pose une question, puis Ada montre une autre image.",
+        "reponse_attendue": "“Ada shows a whale picture in the exhibition room. Max asks a question, and then Ada shows another picture.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Les aides éventuelles sont consignées; une production accompagnée sert au feedback, pas à la décision de maîtrise."
+        ],
+        "feedback": "Si “asks a question” est remplacé par une question improvisée hors-scène, rappeler que la tâche est de décrire des actions observées. Si le vocabulaire bloque, reprendre avec image différente et un verbe familier.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Ada montre un dessin de baleine",
+          "un groupe se trouve dans une salle d’exposition",
+          "Max pose une question",
+          "Ada montre ensuite une autre image"
+        ],
+        "variabilite_permise": "*Picture of a whale*, *drawing of a whale*, *another image*; varier l’ordre mais ne pas inventer de réponse à la question.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. En contexte formatif, relances possibles si elles sont consignées, sans confondre l’essai guidé avec une maîtrise autonome.",
+        "preuve_maitrise_reservee": false,
+        "contexte_maitrise": null,
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-007",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Décris la scène oralement en anglais pour un camarade absent. Fais comprendre au moins trois informations distinctes. Tu peux regarder ou écouter la description de la scène; personne ne fournira de mots ou de modèles anglais pendant ta réponse.",
+      "stimulus": "Scène d’évaluation réservée, inconnue de l’élève avant l’épreuve : Zoé remet un livre sur une étagère de la bibliothèque. Eli choisit une bande dessinée près de la fenêtre. Puis les deux s’assoient à une table de lecture.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après collecte de la preuve seulement : « J’ai entendu Zoé, son action et le lieu; je n’ai pas compris ce que fait Eli. » Prévoir une remédiation puis une nouvelle scène, sans modifier rétroactivement le verdict de cette preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Décris la scène oralement en anglais pour un camarade absent. Fais comprendre au moins trois informations distinctes. Tu peux regarder ou écouter la description de la scène; personne ne fournira de mots ou de modèles anglais pendant ta réponse.",
+        "stimulus": "Scène d’évaluation réservée, inconnue de l’élève avant l’épreuve : Zoé remet un livre sur une étagère de la bibliothèque. Eli choisit une bande dessinée près de la fenêtre. Puis les deux s’assoient à une table de lecture.",
+        "reponse_attendue": "Exemple de performance recevable, non divulgué avant l’observation : “Zoé puts a book on the shelf in the library. Eli chooses a comic near the window, and then they sit at a table.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Sans formulation, traduction, correction ou amorce anglaise fournie durant la production; au moins une autre preuve satisfaisante dans un contexte différent est indispensable."
+        ],
+        "feedback": "Après collecte de la preuve seulement : « J’ai entendu Zoé, son action et le lieu; je n’ai pas compris ce que fait Eli. » Prévoir une remédiation puis une nouvelle scène, sans modifier rétroactivement le verdict de cette preuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Zoé remet un livre sur une étagère",
+          "la scène se passe à la bibliothèque",
+          "Eli choisit une BD près de la fenêtre",
+          "ils s’assoient ensuite ensemble"
+        ],
+        "variabilite_permise": "Autoriser *returns/puts back a book*, *comic/comic book*, *sit down* et ordre différent. Aucun indice lexical en prestation. Ne pas accepter des actes contradictoires avec la scène.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. Prestation sans phrase modèle, lexique soufflé ou relance de contenu; observation indépendante et consignation des aides.",
+        "preuve_maitrise_reservee": true,
+        "contexte_maitrise": "bibliothèque — rangement et choix de livres",
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-006-q-008",
+      "course_ref": "qc-pri-als-006",
+      "objective_ref": "qc-pri-als-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Présente oralement en anglais cette autre scène fictive avec au moins trois informations pertinentes. Fais-le sans mots soufflés, ni phrases à lire; seules les adaptations d’accès non linguistiques habituelles sont autorisées.",
+      "stimulus": "Scène d’évaluation réservée distincte, inconnue avant l’épreuve : Luca et Mina sautent à la corde près de la glissoire dans une cour d’école. Mina compte les sauts, puis ils boivent de l’eau sur un banc.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après la prestation : nommer les faits réellement compris, puis cibler seulement l’éventuel manque (personne/action/lieu/suite). Aucun bonus à la rapidité ou à l’accent natif; reprendre dans un autre contexte après soutien."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:6a4a8e5fc85bcb3e6679e370d4ef57efb290e6291d079f004088ac234c70ebd6",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-006-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-006-ev-01",
+        "mode": "fixe",
+        "consigne": "Présente oralement en anglais cette autre scène fictive avec au moins trois informations pertinentes. Fais-le sans mots soufflés, ni phrases à lire; seules les adaptations d’accès non linguistiques habituelles sont autorisées.",
+        "stimulus": "Scène d’évaluation réservée distincte, inconnue avant l’épreuve : Luca et Mina sautent à la corde près de la glissoire dans une cour d’école. Mina compte les sauts, puis ils boivent de l’eau sur un banc.",
+        "reponse_attendue": "Exemple de performance recevable, non divulgué : “Luca and Mina jump rope near the slide. Mina counts the jumps, and then they drink water on a bench.” Réponse ouverte : toute production orale anglaise intelligible et sémantiquement fidèle, présentant au moins trois faits distincts, est évaluée par la grille ci-dessous; aucune reproduction mot pour mot n’est exigée.",
+        "criteres": [
+          "Une personne ou un groupe clairement identifié est associé à au moins une action dans la scène.",
+          "Au moins trois informations factuelles distinctes de la scène sont formulées en anglais; un connecteur isolé ne compte pas.",
+          "Au moins une phrase anglaise simple au présent pertinent est intelligible; hésitations et accent non natif n’annulent pas le sens.",
+          "Les liens de succession, ajout ou causalité, s’ils sont employés, restent cohérents avec la scène.",
+          "Sans formulation, traduction, correction ou amorce anglaise fournie durant la production; au moins une autre preuve satisfaisante dans un contexte différent est indispensable."
+        ],
+        "feedback": "Après la prestation : nommer les faits réellement compris, puis cibler seulement l’éventuel manque (personne/action/lieu/suite). Aucun bonus à la rapidité ou à l’accent natif; reprendre dans un autre contexte après soutien.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "representation": "production orale sur scène fictive, accessible visuellement ou par description audio neutre",
+        "faits_source_observables": [
+          "Luca et Mina sautent à la corde",
+          "ils sont près de la glissoire dans la cour",
+          "Mina compte les sauts",
+          "les deux boivent de l’eau sur un banc"
+        ],
+        "variabilite_permise": "Autoriser *skip rope/jump rope*, *slide*, *playground*, présent en cours et phrases séparées. Ne pas laisser une répétition du modèle de bibliothèque compter comme seconde manifestation.",
+        "variabilite_interdite": "Aucune génération libre de scène par IA; ne pas remplacer le stimulus sans nouvel item/revue; ne pas exiger des faits non décrits; pas de QCM ni d’obligation de divulgation personnelle.",
+        "conditions_passation": "Scène accessible visuellement et/ou oralement, consignes en français autorisées, réponse en anglais oral; aides techniques non linguistiques permises. Prestation sans phrase modèle, lexique soufflé ou relance de contenu; observation indépendante et consignation des aides.",
+        "preuve_maitrise_reservee": true,
+        "contexte_maitrise": "terrain de jeu — corde et pause",
+        "type_reponse": "performance_orale_grille_criteriee",
+        "source": "production originale; voir sources/REFERENCES_CONTENU.md"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,622 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-als-011-import",
+  "title": "Import à qualifier · qc-pri-als-011",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-als-011",
+    "family_id": "qc-pri-als-011-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-als-011-q-001",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Aria,\nI is ready for the game at 3. we can play.\nFrom Lou",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si « I are » apparaît, comparer I am / we are. Si « we » reste minuscule après le point, relire les débuts de phrases. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Aria,\nI is ready for the game at 3. we can play.\nFrom Lou",
+        "reponse_attendue": "Hi Aria,\nI am ready for the game at 3. We can play.\nFrom Lou\n\nDeux explications attendues : (1) I is → I am : avec I, la forme de be est am. (2) we → We : la nouvelle phrase commence par une majuscule.\nContrôle du sens : La personne est prête à 3 h; invitation à jouer; ne pas changer l’heure.",
+        "criteres": [
+          "S : La personne est prête à 3 h; invitation à jouer; ne pas changer l’heure.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si « I are » apparaît, comparer I am / we are. Si « we » reste minuscule après le point, relire les débuts de phrases. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "initial",
+        "representation": "Message à une personne amie",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-002",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hello Val,\nWe has two bags. They is blue.\nFrom Mel",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si l’élève écrit « They have blue », demander ce qui est blue et fournir la structure They are blue. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hello Val,\nWe has two bags. They is blue.\nFrom Mel",
+        "reponse_attendue": "Hello Val,\nWe have two bags. They are blue.\nFrom Mel\n\nDeux explications attendues : (1) We has → We have : accord de have avec we. (2) They is → They are : they renvoie aux deux sacs.\nContrôle du sens : Toujours deux sacs bleus; la personne destinataire est Val.",
+        "criteres": [
+          "S : Toujours deux sacs bleus; la personne destinataire est Val.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si l’élève écrit « They have blue », demander ce qui est blue et fournir la structure They are blue. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "initial",
+        "representation": "Note pour des fournitures",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-003",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Rae,\nI can brings the cards. We can plays at noon.\nFrom Lou",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Après can, ne pas ajouter -s ni -ing : comparer can bring / can play. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Rae,\nI can brings the cards. We can plays at noon.\nFrom Lou",
+        "reponse_attendue": "Hi Rae,\nI can bring the cards. We can play at noon.\nFrom Lou\n\nDeux explications attendues : (1) can brings → can bring : après can, base du verbe. (2) can plays → can play : même règle appliquée à un autre verbe.\nContrôle du sens : Les cartes et noon restent présents.",
+        "criteres": [
+          "S : Les cartes et noon restent présents.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Après can, ne pas ajouter -s ni -ing : comparer can bring / can play. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "initial",
+        "representation": "Jeu de cartes",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-004",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Tess,\nThe red bag are here. i put it on the chair.\nFrom Finn",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si « putted » apparaît, rappeler que put ne change pas ici; fixer uniquement les erreurs visées. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Tess,\nThe red bag are here. i put it on the chair.\nFrom Finn",
+        "reponse_attendue": "Hi Tess,\nThe red bag is here. I put it on the chair.\nFrom Finn\n\nDeux explications attendues : (1) bag are → bag is : bag est singulier. (2) i → I : le pronom anglais I prend toujours une majuscule.\nContrôle du sens : Le sac reste rouge et sur la chaise; put est déjà correct.",
+        "criteres": [
+          "S : Le sac reste rouge et sur la chaise; put est déjà correct.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si « putted » apparaît, rappeler que put ne change pas ici; fixer uniquement les erreurs visées. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "intermediaire",
+        "representation": "Sac rouge à récupérer",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-005",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi May,\nI likes apples. We meets at the park at 3.\nFrom Chen",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : La terminaison -s ne s’ajoute pas à tous les sujets : examiner I et we. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi May,\nI likes apples. We meets at the park at 3.\nFrom Chen",
+        "reponse_attendue": "Hi May,\nI like apples. We meet at the park at 3.\nFrom Chen\n\nDeux explications attendues : (1) I likes → I like : le sujet I prend like. (2) We meets → We meet : avec we, on emploie meet.\nContrôle du sens : Aimer les pommes et se rencontrer au parc à 3 h sont des faits inchangés.",
+        "criteres": [
+          "S : Aimer les pommes et se rencontrer au parc à 3 h sont des faits inchangés.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : La terminaison -s ne s’ajoute pas à tous les sujets : examiner I et we. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "intermediaire",
+        "representation": "Goûter et rendez-vous",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-006",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Lee,\nThe dog are happy. i see it in the yard.\nFrom Quinn",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si l’élève change le chien pour plusieurs chiens, rappeler l’invariant de sens. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Lee,\nThe dog are happy. i see it in the yard.\nFrom Quinn",
+        "reponse_attendue": "Hi Lee,\nThe dog is happy. I see it in the yard.\nFrom Quinn\n\nDeux explications attendues : (1) dog are → dog is : dog est singulier. (2) i → I : I est toujours une majuscule.\nContrôle du sens : Le chien reste heureux et dans la cour.",
+        "criteres": [
+          "S : Le chien reste heureux et dans la cour.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si l’élève change le chien pour plusieurs chiens, rappeler l’invariant de sens. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "intermediaire",
+        "representation": "Note au sujet d’un chien",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-007",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Dear Pat,\nThe pencils is for our group. We can uses them today.\nFrom Dan",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Vérifier le s du nom pluriel avant de choisir are; ne pas confondre pencils et une seule pencil. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Dear Pat,\nThe pencils is for our group. We can uses them today.\nFrom Dan",
+        "reponse_attendue": "Dear Pat,\nThe pencils are for our group. We can use them today.\nFrom Dan\n\nDeux explications attendues : (1) pencils is → pencils are : sujet pluriel. (2) can uses → can use : après can, verbe de base.\nContrôle du sens : Les crayons appartiennent au groupe et peuvent être utilisés aujourd’hui.",
+        "criteres": [
+          "S : Les crayons appartiennent au groupe et peuvent être utilisés aujourd’hui.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Vérifier le s du nom pluriel avant de choisir are; ne pas confondre pencils et une seule pencil. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "intermediaire",
+        "representation": "Matériel du groupe",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-008",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Dad,\nI has my lunch. I am goes to school now.\nLove, Jo",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Ne pas transformer en « I can go » : cela exprime la possibilité, non le déplacement en cours. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Dad,\nI has my lunch. I am goes to school now.\nLove, Jo",
+        "reponse_attendue": "Hi Dad,\nI have my lunch. I am going to school now.\nLove, Jo\n\nDeux explications attendues : (1) I has → I have : have avec I. (2) am goes → am going : action en cours exprimée par am + forme en -ing.\nContrôle du sens : Le repas est pris et le départ pour l’école se déroule maintenant.",
+        "criteres": [
+          "S : Le repas est pris et le départ pour l’école se déroule maintenant.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Ne pas transformer en « I can go » : cela exprime la possibilité, non le déplacement en cours. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "intermediaire",
+        "representation": "Note familiale",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-009",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Hi Nia,\nOur game start at 4 on Friday. You can brings a ball.\nFrom Kai",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si la date change, reprendre la carte des faits. Si la justification ne précise pas start/starts, demander un avant/après sans indiquer la bonne forme. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Hi Nia,\nOur game start at 4 on Friday. You can brings a ball.\nFrom Kai",
+        "reponse_attendue": "Hi Nia,\nOur game starts at 4 on Friday. You can bring a ball.\nFrom Kai\n\nDeux explications attendues : (1) Our game start → Our game starts : le sujet singulier game prend starts au présent simple. (2) can brings → can bring : can se construit avec la base du verbe.\nContrôle du sens : Conserver Nia, Friday, 4 et la possibilité d’apporter un ballon.",
+        "criteres": [
+          "S : Conserver Nia, Friday, 4 et la possibilité d’apporter un ballon.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si la date change, reprendre la carte des faits. Si la justification ne précise pas start/starts, demander un avant/après sans indiquer la bonne forme. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "transfert",
+        "representation": "Preuve A : invitation entre pairs, séance 1",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-als-011-q-010",
+      "course_ref": "qc-pri-als-011",
+      "objective_ref": "qc-pri-als-011/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+      "stimulus": "Dear Librarian,\nI has the book. I can returns it on Tuesday.\nThank you, Liam",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Après une première tentative : Si « can return » est trouvé sans raison, demander une explication du fonctionnement de can sans afficher d’autre modèle. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-als-011/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:42afa2361a357750112758edc70739464ed666af9415e4a6b4edf530bc95c04d",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-als-011-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-als-011-ev-01",
+        "mode": "fixe",
+        "consigne": "Lis ce message fictif. Recopie-le en anglais en améliorant les formes qui nuisent à sa clarté, sans changer les informations. Explique DEUX changements différents (avant → après et pourquoi); tes raisons peuvent être en français.",
+        "stimulus": "Dear Librarian,\nI has the book. I can returns it on Tuesday.\nThank you, Liam",
+        "reponse_attendue": "Dear Librarian,\nI have the book. I can return it on Tuesday.\nThank you, Liam\n\nDeux explications attendues : (1) I has → I have : avec I, have. (2) can returns → can return : le verbe après can reste à la base.\nContrôle du sens : Conserver destinataire Librarian, le livre, mardi et l’intention de retour.",
+        "criteres": [
+          "S : Conserver destinataire Librarian, le livre, mardi et l’intention de retour.",
+          "M/T : corriger les deux formes ciblées listées dans la réponse attendue; conserver une version finale compréhensible en anglais.",
+          "P : expliquer deux modifications distinctes avec avant, après et raison pertinente; réponses justificatives possibles en français.",
+          "A : pour les preuves q-009 et q-010, documenter l’absence d’indice sur les solutions et conserver la trace."
+        ],
+        "feedback": "Après une première tentative : Si « can return » est trouvé sans raison, demander une explication du fonctionnement de can sans afficher d’autre modèle. Vérifie ensuite que les deux raisons sont différentes et que le message garde son intention.",
+        "difficulte": "transfert",
+        "representation": "Preuve B : message formel à la bibliothèque, séance distincte",
+        "variabilite_permise": "Ponctuation et mise en page équivalentes, contraction idiomatique ou reformulation qui conserve exactement les faits et corrige les formes cibles; validation humaine. Aucune substitution automatique du stimulus, du destinataire, des faits ou du corrigé.",
+        "source": "production_originale; sources/REFERENCES_CONTENU.md",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

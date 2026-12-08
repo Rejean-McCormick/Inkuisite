@@ -1,0 +1,485 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:inkui:schema:exam-private:1.0",
+  "title": "Inkui exam-private 1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "inkui.exam-private/1.0"
+    },
+    "exam_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+    },
+    "exam_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "bank_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "blueprint": {
+      "type": "object",
+      "properties": {
+        "format": {
+          "const": "inkui.blueprint/1.0"
+        },
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "seed": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "enum": [
+            "demo",
+            "teaching"
+          ]
+        },
+        "feedback_policy": {
+          "enum": [
+            "immediate",
+            "on_release"
+          ]
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "objective_ref": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+              },
+              "count": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 1000
+              }
+            },
+            "required": [
+              "objective_ref",
+              "count"
+            ],
+            "additionalProperties": true
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "format",
+        "id",
+        "title",
+        "seed",
+        "scope",
+        "feedback_policy",
+        "sections"
+      ],
+      "additionalProperties": true
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+          },
+          "course_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+          },
+          "objective_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+          },
+          "kind": {
+            "enum": [
+              "single_choice",
+              "multiple_choice",
+              "numeric",
+              "exact_text",
+              "rubric"
+            ]
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "approved"
+            ]
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stimulus": {
+            "type": "string"
+          },
+          "points": {
+            "oneOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string",
+                "pattern": "^[+-]?(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)(?:[eE][+-]?[0-9]+)?$"
+              }
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "workspace_file",
+                    "authored_example",
+                    "kristal_projection",
+                    "template"
+                  ]
+                },
+                "ref": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "content_hash": {
+                  "type": "string",
+                  "pattern": "^sha256:[0-9a-f]{64}$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "kind",
+                "ref",
+                "content_hash",
+                "locator"
+              ],
+              "additionalProperties": true
+            },
+            "minItems": 1
+          },
+          "feedback": {
+            "type": "object",
+            "properties": {
+              "correct": {
+                "type": "string",
+                "minLength": 1
+              },
+              "incorrect": {
+                "type": "string",
+                "minLength": 1
+              },
+              "next_step": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "correct",
+              "incorrect",
+              "next_step"
+            ],
+            "additionalProperties": true
+          },
+          "scoring": {
+            "type": "object"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+                },
+                "text": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "id",
+                "text"
+              ],
+              "additionalProperties": true
+            },
+            "minItems": 2
+          },
+          "approval": {
+            "type": "object",
+            "properties": {
+              "reviewer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reviewed_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "scope": {
+                "enum": [
+                  "demo",
+                  "teaching"
+                ]
+              },
+              "content_digest": {
+                "type": "string",
+                "pattern": "^sha256:[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "reviewer",
+              "reason",
+              "reviewed_at",
+              "scope",
+              "content_digest"
+            ],
+            "additionalProperties": true
+          }
+        },
+        "required": [
+          "id",
+          "course_ref",
+          "objective_ref",
+          "kind",
+          "status",
+          "prompt",
+          "points",
+          "sources",
+          "feedback",
+          "scoring"
+        ],
+        "additionalProperties": true,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "const": "approved"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "approval"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "single_choice",
+                    "multiple_choice"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "scoring": {
+                  "type": "object",
+                  "properties": {
+                    "method": {
+                      "const": "all_or_nothing"
+                    },
+                    "correct_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "method",
+                    "correct_ids"
+                  ],
+                  "additionalProperties": true
+                }
+              },
+              "required": [
+                "options"
+              ]
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "numeric"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "scoring": {
+                  "type": "object",
+                  "properties": {
+                    "expected": {
+                      "oneOf": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^[+-]?(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)(?:[eE][+-]?[0-9]+)?$"
+                        }
+                      ]
+                    },
+                    "tolerance": {
+                      "oneOf": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "string",
+                          "pattern": "^[+-]?(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)(?:[eE][+-]?[0-9]+)?$"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "expected",
+                    "tolerance"
+                  ],
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "exact_text"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "scoring": {
+                  "type": "object",
+                  "properties": {
+                    "accepted": {
+                      "type": "array",
+                      "items": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "minItems": 1
+                    },
+                    "case_sensitive": {
+                      "type": "boolean"
+                    },
+                    "collapse_whitespace": {
+                      "type": "boolean"
+                    }
+                  },
+                  "required": [
+                    "accepted",
+                    "case_sensitive",
+                    "collapse_whitespace"
+                  ],
+                  "additionalProperties": true
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "rubric"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "scoring": {
+                  "type": "object",
+                  "properties": {
+                    "criteria": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string",
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+                          },
+                          "description": {
+                            "type": "string",
+                            "minLength": 1
+                          },
+                          "max_points": {
+                            "oneOf": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "string",
+                                "pattern": "^[+-]?(?:[0-9]+(?:[.,][0-9]*)?|[.,][0-9]+)(?:[eE][+-]?[0-9]+)?$"
+                              }
+                            ]
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "description",
+                          "max_points"
+                        ],
+                        "additionalProperties": true
+                      },
+                      "minItems": 1
+                    }
+                  },
+                  "required": [
+                    "criteria"
+                  ],
+                  "additionalProperties": true
+                }
+              }
+            }
+          }
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "format",
+    "exam_id",
+    "exam_digest",
+    "bank_digest",
+    "blueprint",
+    "items"
+  ],
+  "additionalProperties": true
+}

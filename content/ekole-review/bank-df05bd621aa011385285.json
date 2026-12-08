@@ -1,0 +1,643 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-mu-006-import",
+  "title": "Import à qualifier · qc-pri-mu-006",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-mu-006",
+    "family_id": "qc-pri-mu-006-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-mu-006-q-001",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais entendre ou représente les trois séquences. Identifie celle qui répète S1 à l’identique et celle qui varie S1; indique le battement qui change.",
+      "stimulus": "Séquences jouées ou lues : S1 = X . X . ; S2 = X . X . ; S3 = X . X X. Une case = une pulsation; X = une attaque; . = silence.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si S3 paraît complètement nouvelle, compare les temps 1 et 3 de S1/S3; si S2 paraît différente, refais quatre battements identiques."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-001",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Fais entendre ou représente les trois séquences. Identifie celle qui répète S1 à l’identique et celle qui varie S1; indique le battement qui change.",
+        "stimulus": "Séquences jouées ou lues : S1 = X . X . ; S2 = X . X . ; S3 = X . X X. Une case = une pulsation; X = une attaque; . = silence.",
+        "reponse_attendue": "S2 répète S1 : frappes aux temps 1 et 3. S3 est une variation : temps 1 et 3 conservés, frappe supplémentaire au temps 4. Preuve par écoute et pointage, pas par préférence.",
+        "criteres": [
+          "Repère correctement S2 comme reprise et S3 comme variation.",
+          "Identifie les attaques communes 1 et 3 et l’ajout au temps 4.",
+          "Peut démontrer à un rythme confortable ou sur des cases accessibles."
+        ],
+        "feedback": "Si S3 paraît complètement nouvelle, compare les temps 1 et 3 de S1/S3; si S2 paraît différente, refais quatre battements identiques.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Distinguer reprise et variation",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Stimulus fixe; changement d’instrument, de voix et de tempo confortable permis seulement si les positions d’attaques sont maintenues.",
+        "role": "entrainement",
+        "forme_attendue": "comparaison"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-002",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Invente un motif A de quatre pulsations contenant au moins deux attaques. Joue-le deux fois ou fais-le déclencher puis documente les positions des sons et silences.",
+      "stimulus": "Intention : annoncer la présence d’un petit oiseau imaginaire sans faire de son fort. Quatre temps disponibles.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si chaque reprise change, fige la première grille et rejoue selon elle. Si la trace diffère, suit les quatre cases en jouant."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-002",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Invente un motif A de quatre pulsations contenant au moins deux attaques. Joue-le deux fois ou fais-le déclencher puis documente les positions des sons et silences.",
+        "stimulus": "Intention : annoncer la présence d’un petit oiseau imaginaire sans faire de son fort. Quatre temps disponibles.",
+        "reponse_attendue": "Production libre contrôlée : exemple A = X . X . puis A identique; plan 1:X, 2:., 3:X, 4:. Une autre cellule de quatre temps avec au moins deux attaques, rejouée de façon reconnaissable, est valide.",
+        "criteres": [
+          "Quatre pulsations repérables à débit confortable.",
+          "Au moins deux attaques prévues et plan concordant.",
+          "Deux présentations de A comparables et motif repérable."
+        ],
+        "feedback": "Si chaque reprise change, fige la première grille et rejoue selon elle. Si la trace diffère, suit les quatre cases en jouant.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Créer un motif court reconnaissable",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Choix libre des attaques (au moins deux), du timbre doux et du médium; positions fixées par l’élève et non par un générateur.",
+        "role": "entrainement",
+        "forme_attendue": "A–A"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-003",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Produis A puis A’ en gardant les attaques des temps 1 et 3 et en changeant seulement la case 4; montre une similitude et une différence.",
+      "stimulus": "A donné = X . X . sur quatre pulsations; intention : le second appel doit sembler légèrement plus actif.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève enlève le temps 3, rappeler la contrainte de conservation; s’il joue au temps 2, relire la seule case 4 à modifier."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-003",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Produis A puis A’ en gardant les attaques des temps 1 et 3 et en changeant seulement la case 4; montre une similitude et une différence.",
+        "stimulus": "A donné = X . X . sur quatre pulsations; intention : le second appel doit sembler légèrement plus actif.",
+        "reponse_attendue": "Réponse cible : A’ = X . X X. A’ conserve les sons 1 et 3, remplace le silence du temps 4 par une attaque et augmente la densité de deux à trois sons.",
+        "criteres": [
+          "A et A’ comptent exactement quatre pulsations chacun.",
+          "Attaques 1 et 3 conservées; case 4 devient X et case 2 reste silencieuse.",
+          "Explique l’effet d’ajout d’un son sans juger le goût."
+        ],
+        "feedback": "Si l’élève enlève le temps 3, rappeler la contrainte de conservation; s’il joue au temps 2, relire la seule case 4 à modifier.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Inventer une variation limitée",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Motif et consigne fixés; sonorité, outil accessible et débit confortables libres. Aucun autre changement de position admis dans cet item.",
+        "role": "entrainement",
+        "forme_attendue": "A–A’"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-004",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Conçois B sur quatre pulsations pour le distinguer nettement de A; assemble et fais entendre A | A’ | B; écris ou dicte un indice de contraste et un indice de reprise.",
+      "stimulus": "A = X X . X et A’ = X X . . déjà préparés; intention : une machine imaginaire s’arrête soudainement.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si B ressemble à A, demande de repérer la première attaque et change son emplacement ou le timbre; si A’ semble B, compare les attaques 1–2 conservées."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-004",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Conçois B sur quatre pulsations pour le distinguer nettement de A; assemble et fais entendre A | A’ | B; écris ou dicte un indice de contraste et un indice de reprise.",
+        "stimulus": "A = X X . X et A’ = X X . . déjà préparés; intention : une machine imaginaire s’arrête soudainement.",
+        "reponse_attendue": "Exemple valide : B = . . X X au son doux très différent; A/A’ partagent leurs attaques des temps 1 et 2; B commence par deux silences et attaque sur 3 et 4. D’autres B distincts et justifiés sont admis.",
+        "criteres": [
+          "A et A’ préservés et correctement reliés par un indice commun.",
+          "B diffère de A par une distribution de sons et/ou un timbre identifiable.",
+          "Trois segments de quatre pulsations et une trace conforme.",
+          "Lien entre fin contrastée et intention expliqué."
+        ],
+        "feedback": "Si B ressemble à A, demande de repérer la première attaque et change son emplacement ou le timbre; si A’ semble B, compare les attaques 1–2 conservées.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Ajouter un passage de contraste",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "A/A’ et scénario fixes; B inventé, mais doit comporter au moins un indice de contraste perceptible et une documentation; médium libre.",
+        "role": "entrainement",
+        "forme_attendue": "A–A’–B"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-005",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compose trois segments de quatre pulsations; A’ rappelle clairement A avec un changement, tandis que B doit faire contraste. Joue ou déclenche les 12 pulsations et fournis un plan.",
+      "stimulus": "Intention : retrouver une place de repos après un court détour fictif. Forme imposée : A | B | A’.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’auditeur ne reconnaît pas A’ après B, garde deux repères de A; si B ne s’entend pas distinctement, change une répartition rythmique."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-005",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Compose trois segments de quatre pulsations; A’ rappelle clairement A avec un changement, tandis que B doit faire contraste. Joue ou déclenche les 12 pulsations et fournis un plan.",
+        "stimulus": "Intention : retrouver une place de repos après un court détour fictif. Forme imposée : A | B | A’.",
+        "reponse_attendue": "Exemple parmi d’autres : A = X . X . en claquement doux; B = . X . X sur une autre source; A’ = X . X X dans le timbre de A. Le retour aux temps 1 et 3 est reconnaissable, le détour change la distribution des attaques.",
+        "criteres": [
+          "Forme A–B–A’ repérable et fin indiquée.",
+          "A’ rappelle A et change au moins un trait identifié.",
+          "B présente un contraste démontrable.",
+          "Plan des douze cases et prestation concordants."
+        ],
+        "feedback": "Si l’auditeur ne reconnaît pas A’ après B, garde deux repères de A; si B ne s’entend pas distinctement, change une répartition rythmique.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Composer une forme de retour",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Intention et forme fixes; timbres, motifs et transformations originaux libres; 3 × 4 pulsations obligatoires.",
+        "role": "entrainement",
+        "forme_attendue": "A–B–A’"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-006",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Montre où le plan et le son ne concordent pas; choisis soit de rejouer B tel qu’écrit, soit de corriger la partition et le contraste, puis documente la réparation.",
+      "stimulus": "Une pièce fictive annoncée comme A | A’ | B est décrite ainsi : A = X . X . ; A’ = X . X X ; B = . X . X. L’exécutant joue cependant B comme X . X . .",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève réécrit seulement la lettre B, comparer chaque pulsation; si B reste identique à A, retravailler une différence audible."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-006",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Montre où le plan et le son ne concordent pas; choisis soit de rejouer B tel qu’écrit, soit de corriger la partition et le contraste, puis documente la réparation.",
+        "stimulus": "Une pièce fictive annoncée comme A | A’ | B est décrite ainsi : A = X . X . ; A’ = X . X X ; B = . X . X. L’exécutant joue cependant B comme X . X . .",
+        "reponse_attendue": "Désaccord sur B : attendu . X . X (sons 2 et 4), exécuté X . X . (sons 1 et 3). Solution 1 : rejouer B sur 2 et 4. Solution 2 : concevoir un nouveau B contrasté et corriger les quatre cases correspondantes. Indiquer la section réparée et écouter de nouveau.",
+        "criteres": [
+          "Identifie B comme section non concordante.",
+          "Compare au moins les attaques de temps 1/2 et 3/4.",
+          "Réparation rend trace et prestation concordantes, avec B distinct.",
+          "Décrit une vérification par écoute ou pointage."
+        ],
+        "feedback": "Si l’élève réécrit seulement la lettre B, comparer chaque pulsation; si B reste identique à A, retravailler une différence audible.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Réécouter et réparer la trace",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Stimulus fixé; seules deux stratégies de réparation admissibles : conformité au plan ou réécriture cohérente d’un B contrasté.",
+        "role": "entrainement",
+        "forme_attendue": "reparation"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-007",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Choisis 12 cases A | A’ | B et la source sonore de chaque section. Transmets ton plan à une personne ou à un logiciel pour qu’il produise la pièce; vérifie la correspondance et explique une retouche.",
+      "stimulus": "Intention : un panneau lumineux imaginaire clignote deux fois, change légèrement, puis passe au repos. Une autre personne peut jouer les sons, sous tes directives.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’assistant choisit à la place de l’élève, reprendre les décisions une par une avec l’élève; si la source fatigue, privilégier les sons numériques doux."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-007",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Choisis 12 cases A | A’ | B et la source sonore de chaque section. Transmets ton plan à une personne ou à un logiciel pour qu’il produise la pièce; vérifie la correspondance et explique une retouche.",
+        "stimulus": "Intention : un panneau lumineux imaginaire clignote deux fois, change légèrement, puis passe au repos. Une autre personne peut jouer les sons, sous tes directives.",
+        "reponse_attendue": "Exemple : A = X . X . avec sonnette numérique douce; A’ = X . X X même source; B = . . X . au timbre feutré; l’élève décide des attaques, repère une discordance éventuelle et conserve/corrige explicitement. Prestation assistée valide si les décisions demeurent les siennes.",
+        "criteres": [
+          "Plan de trois sections et choix de production créés par l’élève.",
+          "Motif, variation et contraste audibles ou rejouables.",
+          "L’exécutant suit les décisions de l’élève sans inventer les notes.",
+          "Retour d’écoute et décision documentés."
+        ],
+        "feedback": "Si l’assistant choisit à la place de l’élève, reprendre les décisions une par une avec l’élève; si la source fatigue, privilégier les sons numériques doux.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Composer pour une interprétation assistée",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Médium et facilitateur au choix; l’intervenant ne prend pas de décisions de composition. Scenario et intention fixes.",
+        "role": "entrainement",
+        "forme_attendue": "A–A’–B"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-008",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rends ou fais rendre la même structure dans une autre modalité (syllabes douces, séquenceur accessible ou dispositif). Garde les positions temporelles des attaques, puis explique ce qui change et ce qui reste.",
+      "stimulus": "Pièce instrumentale originale : A = X . . X ; A’ = X X . X ; B = . X X . ; segments de quatre pulsations. Intention : passage d’une lumière douce à une lumière vive imaginaire.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une attaque disparaît lors du changement de médium, comparer les cases une à une; ne pas exiger une hauteur chantée particulière."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-008",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Rends ou fais rendre la même structure dans une autre modalité (syllabes douces, séquenceur accessible ou dispositif). Garde les positions temporelles des attaques, puis explique ce qui change et ce qui reste.",
+        "stimulus": "Pièce instrumentale originale : A = X . . X ; A’ = X X . X ; B = . X X . ; segments de quatre pulsations. Intention : passage d’une lumière douce à une lumière vive imaginaire.",
+        "reponse_attendue": "Attaques inchangées : A 1/4, A’ 1/2/4, B 2/3; plan A | A’ | B conservé. Une voix sur « la » ou un clavier virtuel sont recevables; le timbre ou le médium change mais pas les attaques. Explication : structure conservée, couleur sonore transformée.",
+        "criteres": [
+          "Chaque segment conserve les mêmes positions d’attaque et quatre battements.",
+          "Identifie le médium modifié et une constante musicale.",
+          "Restitue une forme reconnaissable et trace exacte.",
+          "Production accessible sans force vocale ni performance esthétique."
+        ],
+        "feedback": "Si une attaque disparaît lors du changement de médium, comparer les cases une à une; ne pas exiger une hauteur chantée particulière.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "Transformer une pièce instrumentale en version vocale ou numérique",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Positions des attaques et scénario verrouillés; médium sonore accessible et tempo confortable variables.",
+        "role": "entrainement",
+        "forme_attendue": "transposition"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-009",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans modèle ni suggestion de sons, compose et rends un signal original de 12 pulsations pour cette ouverture. Fais reconnaître A, une variation A’ et B contrasté; fournis ton plan temporel et explique un choix qui sert l’intention. Réécoute puis note un maintien ou un ajustement.",
+      "stimulus": "Contexte inédit de maîtrise A : une exposition d’objets inventés ouvre; le signal doit commencer discrètement, s’enrichir, puis annoncer l’ouverture. Trois segments de quatre pulsations en forme A | A’ | B.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la forme n’est pas repérable, décrire la section non reconnue sans donner de motif correct; après correction, proposer une autre situation inédite et refaire une preuve autonome."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-009",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Sans modèle ni suggestion de sons, compose et rends un signal original de 12 pulsations pour cette ouverture. Fais reconnaître A, une variation A’ et B contrasté; fournis ton plan temporel et explique un choix qui sert l’intention. Réécoute puis note un maintien ou un ajustement.",
+        "stimulus": "Contexte inédit de maîtrise A : une exposition d’objets inventés ouvre; le signal doit commencer discrètement, s’enrichir, puis annoncer l’ouverture. Trois segments de quatre pulsations en forme A | A’ | B.",
+        "reponse_attendue": "Aucune suite d’attaques unique. Preuve recevable : production ou rendu dirigé par l’élève de A | A’ | B (4 temps chacun), motif A réidentifiable dans A’, changement explicité, B contrasté, début/fin perceptibles, plan concordant, justification d’un lien entre scène et son, vérification finale. Exemple illustratif NON à fournir en épreuve : A = X . . X ; A’ = X . X X ; B = . X X . d’une autre source sonore.",
+        "criteres": [
+          "Rythme / temps : l’auditeur peut suivre 4 pulsations par section à un débit confortable; les silences et attaques correspondent au plan (sans notation de vitesse, justesse vocale ou motricité).",
+          "Organisation : trois sections repérables dans un ordre annoncé, avec retour/fin identifiable.",
+          "Motif : une cellule A est reconnaissable; A’ conserve un indice et présente un changement; B contraste par un indice sonore démontré.",
+          "Intention et écoute : l’élève relie au moins un choix musical au scénario, réécoute ou rejoue, et maintient ou ajuste une décision explicitement.",
+          "Documentation : trace temporelle A/A’/B lisible, concordante avec les sons, et justification donnée oralement, par écrit ou en pictogrammes.",
+          "Autonomie : aucun choix sonore ni indice de solution fourni pendant cette preuve; seul accès matériel, consigne neutre et adaptation préalablement autorisée."
+        ],
+        "feedback": "Si la forme n’est pas repérable, décrire la section non reconnue sans donner de motif correct; après correction, proposer une autre situation inédite et refaire une preuve autonome.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "PREUVE A — Ouverture d’une exposition imaginaire",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Scénario, intention, 3 × 4 pulsations, forme A–A’–B et critères fixes. Variations : médium, attaques, silences, registre confortable, timbre, modalité de documentation. Sans bande sonore tierce; pas de modèles fournis au candidat.",
+        "role": "preuve_maitrise_A",
+        "forme_attendue": "A–A’–B"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-mu-006-q-010",
+      "course_ref": "qc-pri-mu-006",
+      "objective_ref": "qc-pri-mu-006/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "À un autre moment que la preuve A, compose seul une nouvelle pièce de 12 pulsations : A calme, B marquant le mouvement, puis A’ reconnaissable comme retour modifié de A. Joue ou fais déclencher ta pièce, remets le plan A | B | A’ et commente le retour, le contraste et une vérification à l’écoute.",
+      "stimulus": "Contexte inédit de maîtrise B : dans un jeu imaginaire, l’action passe du calme au mouvement et retrouve ensuite un écho transformé du calme initial. Trois segments de quatre pulsations en forme A | B | A’.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la dernière partie ne ressemble pas à A, relever l’absence d’un indice commun; remédier hors épreuve et proposer une nouvelle preuve sans répéter exactement la même tâche."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-mu-006/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:d571d1dc69839b7717fa6bd05fecc5c623d45f01f3f0926693cde61927ee5f77",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-mu-006-q-010",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "À un autre moment que la preuve A, compose seul une nouvelle pièce de 12 pulsations : A calme, B marquant le mouvement, puis A’ reconnaissable comme retour modifié de A. Joue ou fais déclencher ta pièce, remets le plan A | B | A’ et commente le retour, le contraste et une vérification à l’écoute.",
+        "stimulus": "Contexte inédit de maîtrise B : dans un jeu imaginaire, l’action passe du calme au mouvement et retrouve ensuite un écho transformé du calme initial. Trois segments de quatre pulsations en forme A | B | A’.",
+        "reponse_attendue": "Aucune suite de sons unique. Preuve recevable : pièce A | B | A’ (4 temps par section), A’ conserve un trait audible de A tout en le transformant, B est distinct, déroulement et fin repérables, justification du passage calme/mouvement et trace fidèle, avec décision de révision ou de maintien. Exemple illustratif NON à donner en épreuve : A = X . X . au son feutré; B = X X X X sur un autre timbre doux; A’ = X . X X comme retour transformé.",
+        "criteres": [
+          "Rythme / temps : l’auditeur peut suivre 4 pulsations par section à un débit confortable; les silences et attaques correspondent au plan (sans notation de vitesse, justesse vocale ou motricité).",
+          "Organisation : trois sections repérables dans un ordre annoncé, avec retour/fin identifiable.",
+          "Motif : une cellule A est reconnaissable; A’ conserve un indice et présente un changement; B contraste par un indice sonore démontré.",
+          "Intention et écoute : l’élève relie au moins un choix musical au scénario, réécoute ou rejoue, et maintient ou ajuste une décision explicitement.",
+          "Documentation : trace temporelle A/A’/B lisible, concordante avec les sons, et justification donnée oralement, par écrit ou en pictogrammes.",
+          "Autonomie : deuxième tâche distincte, consignes seules, sans choix sonore, amorce ou correction dictés; facilitation technique neutre permise."
+        ],
+        "feedback": "Si la dernière partie ne ressemble pas à A, relever l’absence d’un indice commun; remédier hors épreuve et proposer une nouvelle preuve sans répéter exactement la même tâche.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-mu-006-ev-01",
+        "critere_id": "crit-1",
+        "titre": "PREUVE B — Transition calme vers mouvement",
+        "representation": "prestation_ou_rendu_sonore_et_trace_symbolique_ou_orale",
+        "limites_variation": "Scénario, ordre A–B–A’, longueur, intention et grille fixes. Variations : choix des sons, débit confortable, timbre et aide d’exécution non créative. Aucun extrait tiers, aucune nouvelle amorce musicale fournie.",
+        "role": "preuve_maitrise_B",
+        "forme_attendue": "A–B–A’"
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

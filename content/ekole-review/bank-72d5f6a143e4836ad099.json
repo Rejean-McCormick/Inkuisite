@@ -1,0 +1,634 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-fr-019-import",
+  "title": "Import à qualifier · qc-pri-fr-019",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-fr-019",
+    "family_id": "qc-pri-fr-019-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-fr-019-q-001",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rétablis deux phrases complètes et explique la majuscule de la seconde.",
+      "stimulus": "le chat dort dans le panier il pleut dehors",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si tu places une virgule entre les affirmations, compare les deux groupes sujet-verbe : pourquoi former deux phrases ici?"
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Rétablis deux phrases complètes et explique la majuscule de la seconde.",
+        "stimulus": "le chat dort dans le panier il pleut dehors",
+        "reponse_attendue": "Le chat dort dans le panier. Il pleut dehors.",
+        "justification_attendue": "Deux affirmations autonomes : point après « panier » et « dehors », majuscules « Le » et « Il » aux débuts de phrases.",
+        "criteres": [
+          "Deux affirmations séparées par un point.",
+          "Majuscules placées à chaque début de phrase.",
+          "Explication précise de la première frontière."
+        ],
+        "feedback": "Si tu places une virgule entre les affirmations, compare les deux groupes sujet-verbe : pourquoi former deux phrases ici?",
+        "difficulte": "initial",
+        "representation": "Texte de deux phrases sans ponctuation → correction et raison",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-002",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ponctue une question directe suivie de sa réponse. Justifie le signe de la première phrase.",
+      "stimulus": "où est mon cahier il est sur la table",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La présence d’une demande de réponse justifie « ? »; le point de la réponse est distinct."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Ponctue une question directe suivie de sa réponse. Justifie le signe de la première phrase.",
+        "stimulus": "où est mon cahier il est sur la table",
+        "reponse_attendue": "Où est mon cahier? Il est sur la table.",
+        "justification_attendue": "« Où est mon cahier » interroge directement : ? et majuscule. « Il est sur la table » informe : point et majuscule.",
+        "criteres": [
+          "Question marquée par ? après « cahier ».",
+          "Réponse distincte terminée par un point.",
+          "Deux majuscules initiales et justification fonctionnelle."
+        ],
+        "feedback": "La présence d’une demande de réponse justifie « ? »; le point de la réponse est distinct.",
+        "difficulte": "initial",
+        "representation": "Question-réponse sans signes → texte final justifié",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-003",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ajoute les signes nécessaires à une énumération simple et explique la position de la virgule.",
+      "stimulus": "nous avons du papier des ciseaux et de la colle",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "La virgule sépare ici des groupes énumérés, non des respirations; repère les trois objets."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Ajoute les signes nécessaires à une énumération simple et explique la position de la virgule.",
+        "stimulus": "nous avons du papier des ciseaux et de la colle",
+        "reponse_attendue": "Nous avons du papier, des ciseaux et de la colle.",
+        "justification_attendue": "Trois objets : « papier », « ciseaux », « colle ». La virgule sépare les deux premiers éléments; « et » relie les deux derniers sans virgule ordinaire devant lui; majuscule et point encadrent la phrase.",
+        "criteres": [
+          "Virgule après « papier ».",
+          "Pas de virgule arbitraire avant « et ».",
+          "Majuscule et point finaux cohérents; explication des trois éléments."
+        ],
+        "feedback": "La virgule sépare ici des groupes énumérés, non des respirations; repère les trois objets.",
+        "difficulte": "initial",
+        "representation": "Énumération unique à trois éléments",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-004",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Le premier mot est un avertissement autonome et énergique. Ponctue l’avertissement, puis les deux constats; explique le signe expressif.",
+      "stimulus": "attention le ballon arrive les élèves se rangent",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Avec le contexte d’alerte autonome annoncé, « Attention! » est traité comme une phrase exclamative; ne mets pas « !. »."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Le premier mot est un avertissement autonome et énergique. Ponctue l’avertissement, puis les deux constats; explique le signe expressif.",
+        "stimulus": "attention le ballon arrive les élèves se rangent",
+        "reponse_attendue": "Attention! Le ballon arrive. Les élèves se rangent.",
+        "justification_attendue": "Dans cette consigne, « Attention » est une exclamation-avertissement autonome → !. Les deux affirmations complètes suivent, chacune majusculée et terminée par un point.",
+        "criteres": [
+          "! placé après l’alerte autonome « Attention ».",
+          "Deux affirmations séparées et majusculées.",
+          "Justification de la valeur expressive et absence de point après !."
+        ],
+        "feedback": "Avec le contexte d’alerte autonome annoncé, « Attention! » est traité comme une phrase exclamative; ne mets pas « !. ».",
+        "difficulte": "initial",
+        "representation": "Alerte expressive et deux déclarations",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-005",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sépare les deux phrases et ponctue correctement les trois objets de la liste. Motive deux décisions.",
+      "stimulus": "ma sœur prend des crayons des feuilles et des gommes elle prépare une affiche",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Il y a deux unités distinctes, mais une seule liste. Commence par repérer le verbe de chaque phrase."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Sépare les deux phrases et ponctue correctement les trois objets de la liste. Motive deux décisions.",
+        "stimulus": "ma sœur prend des crayons des feuilles et des gommes elle prépare une affiche",
+        "reponse_attendue": "Ma sœur prend des crayons, des feuilles et des gommes. Elle prépare une affiche.",
+        "justification_attendue": "La liste contient « crayons », « feuilles », « gommes »; virgule entre les deux premiers éléments et « et » devant le dernier. « Elle prépare une affiche » est une deuxième déclaration autonome introduite par point/majuscule.",
+        "criteres": [
+          "Virgule de la liste sans virgule normale avant « et ».",
+          "Point après « gommes », majuscule « Elle ».",
+          "Deux justifications reliées à la syntaxe/au sens."
+        ],
+        "feedback": "Il y a deux unités distinctes, mais une seule liste. Commence par repérer le verbe de chaque phrase.",
+        "difficulte": "intermediaire",
+        "representation": "Deux phrases dont l’une contient une énumération",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-006",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Ce texte présente deux personnages et leurs paroles, chacune sur une ligne réservée. Réécris le dialogue avec deux-points, tirets de répliques et signes finaux; justifie.",
+      "stimulus": "mila demande\noù est le plan\nnoé répond\nil est dans mon sac",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Repère les deux verbes de parole, puis les débuts des répliques; le tiret n’est pas un signe de fin de phrase."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Ce texte présente deux personnages et leurs paroles, chacune sur une ligne réservée. Réécris le dialogue avec deux-points, tirets de répliques et signes finaux; justifie.",
+        "stimulus": "mila demande\noù est le plan\nnoé répond\nil est dans mon sac",
+        "reponse_attendue": "Mila demande :\n— Où est le plan?\nNoé répond :\n— Il est dans mon sac.",
+        "justification_attendue": "Après chaque verbe de parole, deux-points. Le tiret introduit chaque réplique sur sa ligne; « Où » pose la question directement (?), tandis que « Il est... » affirme (.). Les noms propres et répliques commencent par majuscules.",
+        "criteres": [
+          "Deux-points après « demande » et « répond ».",
+          "Tirets ouvrant chacune des deux répliques sur leurs lignes.",
+          "Question ?, réponse ., majuscules, et explication de qui parle."
+        ],
+        "feedback": "Repère les deux verbes de parole, puis les débuts des répliques; le tiret n’est pas un signe de fin de phrase.",
+        "difficulte": "intermediaire",
+        "representation": "Dialogue en quatre lignes; correction écrite",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-007",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Rends visible la seule réplique du responsable et la phrase narrative qui suit. Justifie les marques de parole.",
+      "stimulus": "le responsable dit\nentrez doucement\nla visite commence",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Un ordre calme peut se terminer par un point; ne rends pas l’exclamation obligatoire."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Rends visible la seule réplique du responsable et la phrase narrative qui suit. Justifie les marques de parole.",
+        "stimulus": "le responsable dit\nentrez doucement\nla visite commence",
+        "reponse_attendue": "Le responsable dit :\n— Entrez doucement.\nLa visite commence.",
+        "justification_attendue": "« Le responsable dit » annonce la parole et reçoit deux-points; une réplique commence par un tiret. « Entrez doucement » est une consigne calme que le contexte permet de terminer par un point; la narration suivante commence par une majuscule et se termine par un point.",
+        "criteres": [
+          "Deux-points après « dit » et tiret au début de la réplique.",
+          "Deux phrases autonomes au point, majuscules.",
+          "Explication de l’annonce de parole et du changement réplique/narration."
+        ],
+        "feedback": "Un ordre calme peut se terminer par un point; ne rends pas l’exclamation obligatoire.",
+        "difficulte": "intermediaire",
+        "representation": "Parole unique introduite puis narration",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-008",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Distingue l’interrogation indirecte de la question directement posée. Ponctue et explique la différence.",
+      "stimulus": "je me demande où se trouve le théâtre où se trouve le musée",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "« Où » ne suffit pas à décider d’un ? : regarde si la question est directement formulée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "Distingue l’interrogation indirecte de la question directement posée. Ponctue et explique la différence.",
+        "stimulus": "je me demande où se trouve le théâtre où se trouve le musée",
+        "reponse_attendue": "Je me demande où se trouve le théâtre. Où se trouve le musée?",
+        "justification_attendue": "« Je me demande où se trouve le théâtre » est une affirmation à interrogation indirecte, terminée par un point. « Où se trouve le musée? » constitue une interrogation directe, avec ?. Chaque phrase commence par une majuscule.",
+        "criteres": [
+          "Point après l’interrogation indirecte.",
+          "? à la fin de la question directe.",
+          "Deux majuscules et explication des fonctions distinctes du mot « où »."
+        ],
+        "feedback": "« Où » ne suffit pas à décider d’un ? : regarde si la question est directement formulée.",
+        "difficulte": "intermediaire",
+        "representation": "Comparaison de la question indirecte et directe",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": false
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-009",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME A — Sans aide de ponctuation, transforme le passage informatif du kiosque en phrases lisibles; conserve chaque mot et justifie au moins deux placements précis dont un signe final et la virgule.",
+      "stimulus": "la classe prépare un kiosque nous avons des affiches des crayons et du ruban où est notre table la responsable montre un coin libre",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’énumération est difficile à voir, lors de la remédiation repère les trois éléments; si la question manque, cherche la demande directe. Une preuve guidée n’établit pas la maîtrise."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME A — Sans aide de ponctuation, transforme le passage informatif du kiosque en phrases lisibles; conserve chaque mot et justifie au moins deux placements précis dont un signe final et la virgule.",
+        "stimulus": "la classe prépare un kiosque nous avons des affiches des crayons et du ruban où est notre table la responsable montre un coin libre",
+        "reponse_attendue": "La classe prépare un kiosque. Nous avons des affiches, des crayons et du ruban. Où est notre table? La responsable montre un coin libre.",
+        "justification_attendue": "Quatre phrases : affirmation sur le kiosque (point), affirmation avec énumération de trois éléments (virgule entre affiches et crayons, pas avant et), question directe commençant par « Où » (?), puis constat de la responsable (point). Chaque phrase commence par une majuscule. Deux justifications indépendantes sont exigées.",
+        "criteres": [
+          "Quatre phrases cohérentes, ponctuation forte et majuscules de début correctes.",
+          "Virgule d’énumération placée après « affiches » et aucune insertion arbitraire.",
+          "Question directe correctement marquée par ? après « table ».",
+          "Au moins deux justifications précises portant sur signe final ET virgule/majuscule; aucune aide de contenu."
+        ],
+        "feedback": "Si l’énumération est difficile à voir, lors de la remédiation repère les trois éléments; si la question manque, cherche la demande directe. Une preuve guidée n’établit pas la maîtrise.",
+        "difficulte": "transfert",
+        "representation": "Passage informatif inédit sans signes; production + justification",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": true
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-fr-019-q-010",
+      "course_ref": "qc-pri-fr-019",
+      "objective_ref": "qc-pri-fr-019/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME B — Reconstitue ce passage de dialogue théâtral à partir des lignes sans signes. Conserve les mots et l’ordre; explique au moins deux choix dont les débuts de répliques et un signe final.",
+      "stimulus": "samia annonce\nle théâtre commence dans cinq minutes\nolivier demande\noù sont les billets\nsamia répond\nils sont sur le comptoir",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Repère d’abord les verbes qui annoncent une parole, puis la ligne de la réplique; ne change ni les mots ni la personne qui parle."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-fr-019/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:c8c041cc6430eb7efc6f67d72d8709d0a65876b866710978c7f387deb5178877",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-fr-019-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-fr-019-ev-01",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME B — Reconstitue ce passage de dialogue théâtral à partir des lignes sans signes. Conserve les mots et l’ordre; explique au moins deux choix dont les débuts de répliques et un signe final.",
+        "stimulus": "samia annonce\nle théâtre commence dans cinq minutes\nolivier demande\noù sont les billets\nsamia répond\nils sont sur le comptoir",
+        "reponse_attendue": "Samia annonce :\n— Le théâtre commence dans cinq minutes.\nOlivier demande :\n— Où sont les billets?\nSamia répond :\n— Ils sont sur le comptoir.",
+        "justification_attendue": "Trois annonces de paroles : deux-points après « annonce », « demande », « répond ». Trois répliques, chacune sur une nouvelle ligne avec tiret et majuscule. Le spectacle commence (affirmation, .), « Où sont les billets » est une question directe (?), et la réponse finale est une affirmation (.). « Samia » et « Olivier » sont des noms propres.",
+        "criteres": [
+          "Trois prises de parole signalées par deux-points et tirets à chaque réplique.",
+          "Fin correcte des deux affirmations et de la question directe.",
+          "Majuscules initiales et noms de personnages correctement rétablis.",
+          "Au moins deux justifications sur la délimitation des répliques et le choix d’un signe final, en autonomie."
+        ],
+        "feedback": "Repère d’abord les verbes qui annoncent une parole, puis la ligne de la réplique; ne change ni les mots ni la personne qui parle.",
+        "difficulte": "transfert",
+        "representation": "Dialogue théâtral inédit sans signes; production + justification",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Aucune variation automatique des mots, de leur ordre, des questions ou du découpage. Accepter seulement une variation typographique équivalente documentée et révisée humainement, sans changer la structure de sens ni la justification.",
+        "securite_accessibilite": "Texte original fictif sans données sensibles. Grande police, affichage ou lecture de consigne, clavier, étiquettes de signes ou scribe neutre permis; la ponctuation et les justifications sont décidées par l’élève, sans aide de contenu.",
+        "preuve_maitrise": true
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

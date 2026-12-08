@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:inkui:schema:blueprint:1.0",
+  "title": "Inkui blueprint 1.0",
+  "type": "object",
+  "properties": {
+    "format": {
+      "const": "inkui.blueprint/1.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "seed": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "enum": [
+        "demo",
+        "teaching"
+      ]
+    },
+    "feedback_policy": {
+      "enum": [
+        "immediate",
+        "on_release"
+      ]
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "objective_ref": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:/-]{0,199}$"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 1000
+          }
+        },
+        "required": [
+          "objective_ref",
+          "count"
+        ],
+        "additionalProperties": true
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "format",
+    "id",
+    "title",
+    "seed",
+    "scope",
+    "feedback_policy",
+    "sections"
+  ],
+  "additionalProperties": true
+}

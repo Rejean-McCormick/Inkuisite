@@ -1,0 +1,895 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ccq-002-import",
+  "title": "Import à qualifier · qc-pri-ccq-002",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ccq-002",
+    "family_id": "qc-pri-ccq-002-ev-01",
+    "objectif_id": "obj-1",
+    "critere_id": "crit-1",
+    "note_correction": "Les réponses attendues sont des exemples, non des positions imposées. Un évaluateur humain applique une grille à une production documentée; aucune évaluation automatique de croyances ni de personnalité."
+  },
+  "items": [
+    {
+      "id": "qc-pri-ccq-002-q-001",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare la consultation chacun à son tour et la lecture ensemble. Quelle organisation proposerais-tu? Donne un fait et une raison.",
+      "stimulus": "À un atelier d’origami fictif, Inès et Robin partagent une seule feuille de consignes. Inès a besoin de consulter l’étape 2; Robin lit l’étape 5. La fin de l’atelier est dans dix minutes.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-001",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare la consultation chacun à son tour et la lecture ensemble. Quelle organisation proposerais-tu? Donne un fait et une raison.",
+        "stimulus": "À un atelier d’origami fictif, Inès et Robin partagent une seule feuille de consignes. Inès a besoin de consulter l’étape 2; Robin lit l’étape 5. La fin de l’atelier est dans dix minutes.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Lire ensemble pourrait accélérer la coordination mais ne convient pas toujours si les personnes sont rendues à des étapes différentes; se passer la feuille donne de l’autonomie mais crée une attente. Proposer de recopier brièvement les consignes utiles sur une feuille avec l’accord du groupe, puis de se passer la feuille en précisant la durée. Le besoin de consulter deux étapes différentes justifie la coordination. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "initial",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-002",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare « trier sans discussion » et « écouter chaque méthode avant d’agir ». Propose une décision et qui devra faire quoi.",
+      "stimulus": "Une équipe fictive doit classer douze cartes de jeu. Nora souhaite expliquer sa méthode; Éli propose de les trier immédiatement par couleur. Une autre personne veut voir d’abord toutes les catégories.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-002",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare « trier sans discussion » et « écouter chaque méthode avant d’agir ». Propose une décision et qui devra faire quoi.",
+        "stimulus": "Une équipe fictive doit classer douze cartes de jeu. Nora souhaite expliquer sa méthode; Éli propose de les trier immédiatement par couleur. Une autre personne veut voir d’abord toutes les catégories.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Trier tout de suite peut être rapide mais oublier une catégorie; écouter les propositions prend un court moment et peut éviter un nouveau tri. Proposer une minute pour comparer les catégories, puis confier un lot à chaque personne et vérifier ensemble que les douze cartes sont classées. Le récit mentionne des méthodes différentes. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "initial",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-003",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare deux emplacements envisagés; justifie une façon de décider et une règle pour laisser le passage libre.",
+      "stimulus": "Dans une salle imaginaire, un groupe prépare un coin de jeux avec un tapis commun. Deux personnages veulent l’installer près des fenêtres; deux autres signalent que le passage doit rester libre.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-003",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare deux emplacements envisagés; justifie une façon de décider et une règle pour laisser le passage libre.",
+        "stimulus": "Dans une salle imaginaire, un groupe prépare un coin de jeux avec un tapis commun. Deux personnages veulent l’installer près des fenêtres; deux autres signalent que le passage doit rester libre.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Près des fenêtres, l’éclairage peut être agréable mais gêner le passage; dans un autre espace, on doit vérifier la place. Proposer de mesurer le passage avant de fixer le tapis, d’assigner la vérification à deux membres et de revoir le choix après un test. Les inquiétudes sur le passage fondent la règle. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "initial",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-004",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare la règle « tous la même tâche » et une répartition discutée des rôles. Quelle règle proposer pour vérifier la participation?",
+      "stimulus": "Une équipe fictive prépare un spectacle de marionnettes. Zoé souhaite manipuler une marionnette; Malik aime construire le décor; Iris veut écrire les répliques. On annonce pourtant une règle : tout le monde doit faire la même tâche.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-004",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare la règle « tous la même tâche » et une répartition discutée des rôles. Quelle règle proposer pour vérifier la participation?",
+        "stimulus": "Une équipe fictive prépare un spectacle de marionnettes. Zoé souhaite manipuler une marionnette; Malik aime construire le décor; Iris veut écrire les répliques. On annonce pourtant une règle : tout le monde doit faire la même tâche.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : La tâche identique peut faciliter une consigne unique mais néglige les différentes contributions. Une répartition discutée permet de couvrir décor, texte et manipulation; proposer des rôles choisis avec possibilité d’en essayer un autre, puis un point d’équipe pour voir si chaque tâche avance. Les préférences indiquées justifient la proposition. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "initial",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-005",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare « une seule personne fait toute l’observation » et « répartir observation, fiche et vérification ». Propose une règle d’équipe et une raison.",
+      "stimulus": "Dans un club scientifique imaginaire, trois membres se partagent un microscope-jouet. Lila souhaite noter les observations; Noé propose de préparer les fiches; Jade veut vérifier les images. La séance dure 20 minutes.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-005",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare « une seule personne fait toute l’observation » et « répartir observation, fiche et vérification ». Propose une règle d’équipe et une raison.",
+        "stimulus": "Dans un club scientifique imaginaire, trois membres se partagent un microscope-jouet. Lila souhaite noter les observations; Noé propose de préparer les fiches; Jade veut vérifier les images. La séance dure 20 minutes.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Une seule personne peut garder un rythme continu mais les autres risquent d’attendre; répartir les tâches peut aider à compléter les fiches tout en demandant une coordination. Proposer une rotation après chaque fiche et annoncer les tâches; le temps limité et les trois contributions justifient l’essai. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "intermediaire",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-006",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare le maintien de cette règle et l’examen des deux propositions. Propose une procédure qui permette de décider sans obliger tout le monde à parler.",
+      "stimulus": "Un comité fictif doit choisir la musique d’un court montage. Une proposition est envoyée sur papier; une autre est expliquée à voix haute. Une règle provisoire dit que seules les idées orales seront examinées.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-006",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare le maintien de cette règle et l’examen des deux propositions. Propose une procédure qui permette de décider sans obliger tout le monde à parler.",
+        "stimulus": "Un comité fictif doit choisir la musique d’un court montage. Une proposition est envoyée sur papier; une autre est expliquée à voix haute. Une règle provisoire dit que seules les idées orales seront examinées.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Maintenir la règle simplifie le tour oral mais écarte l’idée écrite; réunir les deux propositions permet de comparer le choix sur les critères du montage. Proposer de lire les suggestions, de vérifier durée et adéquation, puis de prendre la décision commune. La présentation sur papier est un fait du récit, non une lacune de la personne. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "intermediaire",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-007",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare deux façons de se répartir le travail dans cette fiction; propose une règle et justifie-la à partir de deux rôles mentionnés.",
+      "stimulus": "Dans un studio fictif, trois personnes fabriquent des marque-pages. Il n’y a qu’une règle graduée. Éva souhaite tracer, Raphaël découper et Sam vérifier les mesures. La règle affichée interdit l’échange de tâches.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-007",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Compare deux façons de se répartir le travail dans cette fiction; propose une règle et justifie-la à partir de deux rôles mentionnés.",
+        "stimulus": "Dans un studio fictif, trois personnes fabriquent des marque-pages. Il n’y a qu’une règle graduée. Éva souhaite tracer, Raphaël découper et Sam vérifier les mesures. La règle affichée interdit l’échange de tâches.",
+        "reponse_attendue": "Exemple de réponse admissible pour la variante sélectionnée B (non exclusif) : Interdire tout échange simplifie la répartition mais peut empêcher de vérifier une mesure; autoriser une passation annoncée permet à chacun de contribuer. Proposer un temps de traçage, puis un contrôle des mesures avant découpage; une règle graduée unique justifie la passation. Une autre proposition argumentée est recevable selon les mêmes critères.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "intermediaire",
+        "representation": "vignette fictive à variantes approuvées",
+        "seed": 3307,
+        "parametres": {
+          "variables": {
+            "scenario_index": [
+              0,
+              1
+            ]
+          },
+          "domaine": {
+            "scenario_index": "entier 0 ou 1; valeurs hors domaine interdites"
+          },
+          "contraintes": [
+            "Chaque vignette est fictive et comporte plusieurs rôles, une ressource ou règle partagée et un désaccord non attribué à une identité.",
+            "Même quatre critères et même tâche pour A et B.",
+            "Aucun énoncé ne demande expérience personnelle, croyance ou information intime."
+          ],
+          "algorithme": "Sélection déterministe : scenario_index = seed % len(variants) avec len(variants)=2, dans l’ordre A puis B. Le stimulus et l’exemple de réponse sont copiés de la même variante; aucune modification automatique.",
+          "verification_exemples": {
+            "seed_test_A": 3308,
+            "index_A": 0,
+            "seed_test_B": 3307,
+            "index_B": 1
+          },
+          "scenario_index_affiche": 1,
+          "code_affiche": "B",
+          "variants": [
+            {
+              "code": "A",
+              "stimulus": "Au kiosque fictif de collations, trois personnes préparent des sacs vides. Une seule agrafeuse est disponible. Alex propose de remplir, Charlie de fermer et Mei de vérifier les étiquettes. Une règle exige que chaque personne fasse tout le processus séparément.",
+              "reponse_exemple": "Faire chaque sac individuellement offre une tâche complète mais immobilise parfois l’agrafeuse; répartir remplissage, fermeture et vérification peut accélérer le processus, mais demande d’organiser le passage des sacs. Proposer des rôles concertés et une vérification après trois sacs; l’agrafeuse unique rend cette coordination utile."
+            },
+            {
+              "code": "B",
+              "stimulus": "Dans un studio fictif, trois personnes fabriquent des marque-pages. Il n’y a qu’une règle graduée. Éva souhaite tracer, Raphaël découper et Sam vérifier les mesures. La règle affichée interdit l’échange de tâches.",
+              "reponse_exemple": "Interdire tout échange simplifie la répartition mais peut empêcher de vérifier une mesure; autoriser une passation annoncée permet à chacun de contribuer. Proposer un temps de traçage, puis un contrôle des mesures avant découpage; une règle graduée unique justifie la passation."
+            }
+          ]
+        },
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Seulement l’une des deux vignettes intégralement rédigées A/B de parametres.variants; aucun ajout de personnages ou de faits par génération libre; même tâche et même grille.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-008",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare une organisation centrée sur un seul rôle et une organisation coordonnée. Énonce un avantage et une limite, puis une responsabilité pour chaque personnage et une raison.",
+      "stimulus": "Une troupe de théâtre imaginaire dispose d’un seul projecteur. Une personne veut tester l’éclairage d’abord; une autre veut répéter le texte; la troisième doit vérifier la place des accessoires. La représentation débute plus tard.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-008",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Compare une organisation centrée sur un seul rôle et une organisation coordonnée. Énonce un avantage et une limite, puis une responsabilité pour chaque personnage et une raison.",
+        "stimulus": "Une troupe de théâtre imaginaire dispose d’un seul projecteur. Une personne veut tester l’éclairage d’abord; une autre veut répéter le texte; la troisième doit vérifier la place des accessoires. La représentation débute plus tard.",
+        "reponse_attendue": "Exemple de réponse admissible pour la variante sélectionnée A (non exclusif) : Tester d’abord le projecteur protège du problème d’éclairage mais retarde la répétition; faire des essais coordonnés permet d’avancer le texte pendant que les accessoires sont vérifiés. Proposer un ordre de tests puis une vérification commune; le projecteur unique explique les responsabilités. Une autre proposition argumentée est recevable selon les mêmes critères.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "intermediaire",
+        "representation": "vignette fictive à variantes approuvées",
+        "seed": 3308,
+        "parametres": {
+          "variables": {
+            "scenario_index": [
+              0,
+              1
+            ]
+          },
+          "domaine": {
+            "scenario_index": "entier 0 ou 1; valeurs hors domaine interdites"
+          },
+          "contraintes": [
+            "Chaque vignette est fictive et comporte plusieurs rôles, une ressource ou règle partagée et un désaccord non attribué à une identité.",
+            "Même quatre critères et même tâche pour A et B.",
+            "Aucun énoncé ne demande expérience personnelle, croyance ou information intime."
+          ],
+          "algorithme": "Sélection déterministe : scenario_index = seed % len(variants) avec len(variants)=2, dans l’ordre A puis B. Le stimulus et l’exemple de réponse sont copiés de la même variante; aucune modification automatique.",
+          "verification_exemples": {
+            "seed_test_A": 3308,
+            "index_A": 0,
+            "seed_test_B": 3309,
+            "index_B": 1
+          },
+          "scenario_index_affiche": 0,
+          "code_affiche": "A",
+          "variants": [
+            {
+              "code": "A",
+              "stimulus": "Une troupe de théâtre imaginaire dispose d’un seul projecteur. Une personne veut tester l’éclairage d’abord; une autre veut répéter le texte; la troisième doit vérifier la place des accessoires. La représentation débute plus tard.",
+              "reponse_exemple": "Tester d’abord le projecteur protège du problème d’éclairage mais retarde la répétition; faire des essais coordonnés permet d’avancer le texte pendant que les accessoires sont vérifiés. Proposer un ordre de tests puis une vérification commune; le projecteur unique explique les responsabilités."
+            },
+            {
+              "code": "B",
+              "stimulus": "Une équipe fictive de balado a un seul micro. Une personne veut lire l’introduction; une autre enregistrer les questions; la troisième souhaite vérifier le son. Il reste un quart d’heure.",
+              "reponse_exemple": "Enregistrer d’un coup peut être rapide mais empêche de vérifier la qualité; partager le temps entre test du micro et lectures peut éviter de tout recommencer. Proposer un essai court suivi de tours d’enregistrement et d’une vérification du son; le micro unique et le temps justifient l’organisation."
+            }
+          ]
+        },
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Seulement l’une des deux vignettes intégralement rédigées A/B de parametres.variants; aucun ajout de personnages ou de faits par génération libre; même tâche et même grille.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-009",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare l’application stricte de l’affiche et une réorganisation des outils ou des tâches. Propose une règle révisable et justifie les effets pour plusieurs personnages.",
+      "stimulus": "Lors d’une journée imaginaire de nettoyage d’un local associatif, cinq bénévoles fictifs arrivent avec deux balais. Une affiche dit : « les premiers arrivés gardent un balai toute la journée ». Une personne arrive plus tard et demande comment contribuer.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-009",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Compare l’application stricte de l’affiche et une réorganisation des outils ou des tâches. Propose une règle révisable et justifie les effets pour plusieurs personnages.",
+        "stimulus": "Lors d’une journée imaginaire de nettoyage d’un local associatif, cinq bénévoles fictifs arrivent avec deux balais. Une affiche dit : « les premiers arrivés gardent un balai toute la journée ». Une personne arrive plus tard et demande comment contribuer.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Garder le balai procure de la continuité aux premiers arrivés mais n’indique pas de rôle pour la dernière personne; organiser des tours ou des tâches complémentaires peut favoriser la contribution. Proposer de vérifier quelles tâches n’exigent pas de balai, puis d’ajuster les tours; les deux balais et l’arrivée tardive justifient la discussion. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "transfert",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-010",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare une décision rapide sans consultation et une consultation organisée. Propose une procédure respectueuse des modes de participation et argumente.",
+      "stimulus": "Dans une classe imaginaire, quatre personnages organisent un coin exposition. Deux veulent voter immédiatement sur les dessins; une personne propose de lire les légendes avant le choix; une autre préfère déposer un avis écrit.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-010",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Compare une décision rapide sans consultation et une consultation organisée. Propose une procédure respectueuse des modes de participation et argumente.",
+        "stimulus": "Dans une classe imaginaire, quatre personnages organisent un coin exposition. Deux veulent voter immédiatement sur les dessins; une personne propose de lire les légendes avant le choix; une autre préfère déposer un avis écrit.",
+        "reponse_attendue": "Exemple de réponse admissible pour la variante sélectionnée A (non exclusif) : Voter tout de suite économise du temps mais ignore les légendes et l’avis écrit; recueillir les éléments avant le vote demande un moment mais rend le choix informé. Proposer une minute pour lire ou écouter les titres, recueillir les avis dans deux modalités, puis voter ou parvenir à un accord; les suggestions du récit expliquent la procédure. Une autre proposition argumentée est recevable selon les mêmes critères.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "transfert",
+        "representation": "vignette fictive à variantes approuvées",
+        "seed": 3310,
+        "parametres": {
+          "variables": {
+            "scenario_index": [
+              0,
+              1
+            ]
+          },
+          "domaine": {
+            "scenario_index": "entier 0 ou 1; valeurs hors domaine interdites"
+          },
+          "contraintes": [
+            "Chaque vignette est fictive et comporte plusieurs rôles, une ressource ou règle partagée et un désaccord non attribué à une identité.",
+            "Même quatre critères et même tâche pour A et B.",
+            "Aucun énoncé ne demande expérience personnelle, croyance ou information intime."
+          ],
+          "algorithme": "Sélection déterministe : scenario_index = seed % len(variants) avec len(variants)=2, dans l’ordre A puis B. Le stimulus et l’exemple de réponse sont copiés de la même variante; aucune modification automatique.",
+          "verification_exemples": {
+            "seed_test_A": 3310,
+            "index_A": 0,
+            "seed_test_B": 3311,
+            "index_B": 1
+          },
+          "scenario_index_affiche": 0,
+          "code_affiche": "A",
+          "variants": [
+            {
+              "code": "A",
+              "stimulus": "Dans une classe imaginaire, quatre personnages organisent un coin exposition. Deux veulent voter immédiatement sur les dessins; une personne propose de lire les légendes avant le choix; une autre préfère déposer un avis écrit.",
+              "reponse_exemple": "Voter tout de suite économise du temps mais ignore les légendes et l’avis écrit; recueillir les éléments avant le vote demande un moment mais rend le choix informé. Proposer une minute pour lire ou écouter les titres, recueillir les avis dans deux modalités, puis voter ou parvenir à un accord; les suggestions du récit expliquent la procédure."
+            },
+            {
+              "code": "B",
+              "stimulus": "Dans une équipe imaginaire de quiz, quatre personnages veulent choisir les thèmes. Deux proposent de prendre seulement leurs propres idées; une personne souhaite discuter des difficultés; une autre transmet une idée écrite.",
+              "reponse_exemple": "Choisir sans discussion permet de commencer vite mais néglige l’idée écrite et la difficulté des thèmes; comparer les propositions et vérifier la difficulté prend du temps mais inclut davantage de choix. Proposer un tableau des thèmes, un échange bref ou un avis écrit, puis une décision dont chacun connaît la règle."
+            }
+          ]
+        },
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Seulement l’une des deux vignettes intégralement rédigées A/B de parametres.variants; aucun ajout de personnages ou de faits par génération libre; même tâche et même grille.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-011",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans amorce ni solution proposée : compare au moins deux façons d’organiser les rôles et l’accès au matériel; propose des responsabilités, une règle révisable et justifie par les faits. Précise ce que l’équipe vérifiera après un premier essai.",
+      "stimulus": "PREUVE AUTONOME 1 — Atelier de construction fictif, jamais joué en classe : Sana, Émile, Dalia et Tom construisent un pont miniature de papier. Il reste un seul mètre ruban et une fiche des dimensions à respecter. Sana veut mesurer les supports, Émile souhaite coller, Dalia propose de tester la stabilité et Tom demande à consulter la fiche avant l’assemblage. Une règle provisoire donne la fiche et le mètre ruban à Sana jusqu’à la fin. Le pont doit être présenté dans 30 minutes.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-011",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "fixe",
+        "consigne": "Sans amorce ni solution proposée : compare au moins deux façons d’organiser les rôles et l’accès au matériel; propose des responsabilités, une règle révisable et justifie par les faits. Précise ce que l’équipe vérifiera après un premier essai.",
+        "stimulus": "PREUVE AUTONOME 1 — Atelier de construction fictif, jamais joué en classe : Sana, Émile, Dalia et Tom construisent un pont miniature de papier. Il reste un seul mètre ruban et une fiche des dimensions à respecter. Sana veut mesurer les supports, Émile souhaite coller, Dalia propose de tester la stabilité et Tom demande à consulter la fiche avant l’assemblage. Une règle provisoire donne la fiche et le mètre ruban à Sana jusqu’à la fin. Le pont doit être présenté dans 30 minutes.",
+        "reponse_attendue": "Exemple de réponse admissible (non exclusif) : Laisser la fiche et le mètre ruban à Sana donne un repère stable mais empêche Tom de consulter la fiche et ralentit possiblement le contrôle; organiser un court tour des outils ou une consultation collective permet le test de Dalia et le collage d’Émile. Proposer une courte lecture commune de la fiche, un moment de mesure puis de test, avec point d’ajustement après dix minutes; les demandes de Tom et Dalia et le temps de 30 minutes justifient ce choix. Une autre décision est recevable si elle répond aux critères et ne contredit pas les faits.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "transfert",
+        "representation": "vignette textuelle",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Modalité orale, écrite ou schéma annoté; aucune variation automatique de ce stimulus.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif.",
+        "manifestation_maitrise": "preuve_autonome_1",
+        "aides_permises": "Lecture à voix haute ou schéma de rôles sans exemples de réponses, temps supplémentaire, dictée; aucun indice de raisonnement."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ccq-002-q-012",
+      "course_ref": "qc-pri-ccq-002",
+      "objective_ref": "qc-pri-ccq-002/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Sans indice : compare deux façons de décider et répartir les responsabilités dans ce parc fictif. Propose une règle réaliste, donne des raisons tirées du récit et indique comment ajuster la décision si elle ne fonctionne pas.",
+      "stimulus": "PREUVE AUTONOME 2 — Parc municipal entièrement fictif : un comité de quatre personnages doit préparer un petit sentier pour une journée de visite. Le groupe a deux panneaux temporaires, une affiche des consignes et trois tâches : repérer l’emplacement, vérifier l’accès au chemin et installer les panneaux. Léa veut placer tout de suite les panneaux; Miko demande d’examiner l’accès; Jo propose de lire les consignes; Alex veut faire le tour du sentier. Il reste 25 minutes. Une règle provisoire confie les panneaux à Léa sans consultation.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ccq-002/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:21a825bc9607c7cf702888ff777f8fb330fc35fd2c4c6c0765fd0cf293f306be",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ccq-002-q-012",
+        "objectif_id": "obj-1",
+        "critere_id": "crit-1",
+        "family_id": "qc-pri-ccq-002-ev-01",
+        "mode": "scenario_controle",
+        "consigne": "Sans indice : compare deux façons de décider et répartir les responsabilités dans ce parc fictif. Propose une règle réaliste, donne des raisons tirées du récit et indique comment ajuster la décision si elle ne fonctionne pas.",
+        "stimulus": "PREUVE AUTONOME 2 — Parc municipal entièrement fictif : un comité de quatre personnages doit préparer un petit sentier pour une journée de visite. Le groupe a deux panneaux temporaires, une affiche des consignes et trois tâches : repérer l’emplacement, vérifier l’accès au chemin et installer les panneaux. Léa veut placer tout de suite les panneaux; Miko demande d’examiner l’accès; Jo propose de lire les consignes; Alex veut faire le tour du sentier. Il reste 25 minutes. Une règle provisoire confie les panneaux à Léa sans consultation.",
+        "reponse_attendue": "Exemple de réponse admissible pour la variante sélectionnée A (non exclusif) : Donner tous les panneaux à Léa accélère peut-être la pose, mais l’accès et les consignes ne sont pas encore vérifiés; se concerter sur les tâches demande du temps mais permet de décider de l’emplacement avec les données disponibles. Proposer que Miko et Alex vérifient l’accès, Jo lise les consignes et Léa prépare les panneaux, puis que le groupe décide et révise après un essai; les tâches et le délai justifient cette organisation. Une autre proposition argumentée est recevable selon les mêmes critères.",
+        "criteres": [
+          "Distingue au moins un fait explicitement donné et une interprétation éventuelle sans attribuer d’intention comme fait.",
+          "Compare deux réponses ou façons de répartir les responsabilités, en indiquant pour chacune au moins un effet possible sur les personnes concernées.",
+          "Formule une proposition praticable précisant responsabilité(s), règle de coordination et attention au respect des personnes.",
+          "Justifie la proposition par les faits du récit; expose une adaptation ou un moyen de vérifier les effets sans jugement des identités."
+        ],
+        "feedback": "Si l’argument manque, nomme un fait précis; si une personne est oubliée, compare l’effet de chaque option pour elle; si la règle est vague, précise qui fait quoi et comment la revoir. Aucune opinion privée ni identité n’est notée.",
+        "difficulte": "transfert",
+        "representation": "vignette fictive à variantes approuvées",
+        "seed": 3312,
+        "parametres": {
+          "variables": {
+            "scenario_index": [
+              0,
+              1
+            ]
+          },
+          "domaine": {
+            "scenario_index": "entier 0 ou 1; valeurs hors domaine interdites"
+          },
+          "contraintes": [
+            "Chaque vignette est fictive et comporte plusieurs rôles, une ressource ou règle partagée et un désaccord non attribué à une identité.",
+            "Même quatre critères et même tâche pour A et B.",
+            "Aucun énoncé ne demande expérience personnelle, croyance ou information intime."
+          ],
+          "algorithme": "Sélection déterministe : scenario_index = seed % len(variants) avec len(variants)=2, dans l’ordre A puis B. Le stimulus et l’exemple de réponse sont copiés de la même variante; aucune modification automatique.",
+          "verification_exemples": {
+            "seed_test_A": 3312,
+            "index_A": 0,
+            "seed_test_B": 3313,
+            "index_B": 1
+          },
+          "scenario_index_affiche": 0,
+          "code_affiche": "A",
+          "variants": [
+            {
+              "code": "A",
+              "stimulus": "PREUVE AUTONOME 2 — Parc municipal entièrement fictif : un comité de quatre personnages doit préparer un petit sentier pour une journée de visite. Le groupe a deux panneaux temporaires, une affiche des consignes et trois tâches : repérer l’emplacement, vérifier l’accès au chemin et installer les panneaux. Léa veut placer tout de suite les panneaux; Miko demande d’examiner l’accès; Jo propose de lire les consignes; Alex veut faire le tour du sentier. Il reste 25 minutes. Une règle provisoire confie les panneaux à Léa sans consultation.",
+              "reponse_exemple": "Donner tous les panneaux à Léa accélère peut-être la pose, mais l’accès et les consignes ne sont pas encore vérifiés; se concerter sur les tâches demande du temps mais permet de décider de l’emplacement avec les données disponibles. Proposer que Miko et Alex vérifient l’accès, Jo lise les consignes et Léa prépare les panneaux, puis que le groupe décide et révise après un essai; les tâches et le délai justifient cette organisation."
+            },
+            {
+              "code": "B",
+              "stimulus": "PREUVE AUTONOME 2 — Place publique entièrement fictive : quatre personnages préparent une exposition sur un espace vert. Ils ont une carte du lieu, trois affiches légères et deux tâches urgentes : vérifier que le passage est libre et installer un coin d’information. Aïda veut poser tout de suite les affiches; Milan veut lire la carte; Tess demande de vérifier l’accès; Yan propose d’accueillir les visiteurs. Il reste 25 minutes. Une règle provisoire permet seulement à Aïda de choisir les emplacements.",
+              "reponse_exemple": "Laisser Aïda décider seule peut simplifier l’installation mais ignore les vérifications de circulation; répartir carte, accès, accueil et pose demande de se coordonner mais fournit plus d’informations. Proposer que Milan et Tess vérifient l’espace, Yan prépare l’accueil et Aïda pose ensuite les affiches selon l’emplacement convenu; le temps et l’accès mentionnés justifient ce choix, avec vérification après installation."
+            }
+          ]
+        },
+        "validation_status": "a_revoir",
+        "variabilite_permise": "Seulement l’une des deux vignettes intégralement rédigées A/B de parametres.variants; aucun ajout de personnages ou de faits par génération libre; même tâche et même grille.",
+        "limites_correction": "Ne pas évaluer les croyances, traits supposés, identité, histoire personnelle ou choix moral privé. Évaluer seulement la comparaison et la justification sur cas fictif.",
+        "manifestation_maitrise": "preuve_autonome_2",
+        "aides_permises": "Lecture à voix haute et modes de réponse accessibles sans suggestion de solution; temps additionnel; aucune amorce cognitive."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}

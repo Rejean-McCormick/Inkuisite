@@ -1,0 +1,224 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "inkui-demo",
+  "title": "Démonstration · calculer et expliquer",
+  "items": [
+    {
+      "id": "demo-q1",
+      "course_ref": "demo-math",
+      "objective_ref": "demo-math/calcul-et-explication",
+      "kind": "single_choice",
+      "prompt": "Trois boîtes contiennent quatre crayons chacune. Combien y a-t-il de crayons ?",
+      "stimulus": "",
+      "status": "approved",
+      "points": 1,
+      "scoring": {
+        "method": "all_or_nothing",
+        "correct_ids": [
+          "b"
+        ]
+      },
+      "sources": [
+        {
+          "kind": "authored_example",
+          "ref": "examples/demo-source.json",
+          "content_hash": "sha256:0b202468db0309491be84eefb90900be8479fd4b59dae5f36a54b3bdc21828f3",
+          "locator": "/facts"
+        }
+      ],
+      "feedback": {
+        "correct": "Trois groupes de quatre donnent douze crayons.",
+        "incorrect": "Trois groupes de quatre donnent douze crayons.",
+        "next_step": "Vérifie ta réponse avec une représentation ou un exemple."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "7 crayons"
+        },
+        {
+          "id": "b",
+          "text": "12 crayons"
+        },
+        {
+          "id": "c",
+          "text": "9 crayons"
+        }
+      ],
+      "approval": {
+        "reviewer": "Inkui · fixture technique",
+        "reason": "Exemple synthétique vérifié pour les tests du logiciel; usage de démonstration uniquement.",
+        "scope": "demo",
+        "reviewed_at": "2026-10-09T20:00:00+00:00",
+        "content_digest": "sha256:20913d514d06d977dd7a7c22198ea4b3cbd60ef5455536ae15ce812ebf4825a1"
+      }
+    },
+    {
+      "id": "demo-q2",
+      "course_ref": "demo-math",
+      "objective_ref": "demo-math/calcul-et-explication",
+      "kind": "multiple_choice",
+      "prompt": "Sélectionne tous les nombres pairs.",
+      "stimulus": "",
+      "status": "approved",
+      "points": 1,
+      "scoring": {
+        "method": "all_or_nothing",
+        "correct_ids": [
+          "a",
+          "b"
+        ]
+      },
+      "sources": [
+        {
+          "kind": "authored_example",
+          "ref": "examples/demo-source.json",
+          "content_hash": "sha256:0b202468db0309491be84eefb90900be8479fd4b59dae5f36a54b3bdc21828f3",
+          "locator": "/facts"
+        }
+      ],
+      "feedback": {
+        "correct": "2 et 4 sont divisibles par 2 sans reste. 5 ne l’est pas.",
+        "incorrect": "2 et 4 sont divisibles par 2 sans reste. 5 ne l’est pas.",
+        "next_step": "Vérifie ta réponse avec une représentation ou un exemple."
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        }
+      ],
+      "approval": {
+        "reviewer": "Inkui · fixture technique",
+        "reason": "Exemple synthétique vérifié pour les tests du logiciel; usage de démonstration uniquement.",
+        "scope": "demo",
+        "reviewed_at": "2026-10-09T20:00:00+00:00",
+        "content_digest": "sha256:ffedf90d6cf1f99a8d7a80b27112e0e6fb0246a702fd4b4e01713b35d594b4dd"
+      }
+    },
+    {
+      "id": "demo-q3",
+      "course_ref": "demo-math",
+      "objective_ref": "demo-math/calcul-et-explication",
+      "kind": "numeric",
+      "prompt": "Calcule 12 ÷ 3.",
+      "stimulus": "",
+      "status": "approved",
+      "points": 1,
+      "scoring": {
+        "expected": "4",
+        "tolerance": "0"
+      },
+      "sources": [
+        {
+          "kind": "authored_example",
+          "ref": "examples/demo-source.json",
+          "content_hash": "sha256:0b202468db0309491be84eefb90900be8479fd4b59dae5f36a54b3bdc21828f3",
+          "locator": "/facts"
+        }
+      ],
+      "feedback": {
+        "correct": "12 partagé en 3 parts égales donne 4 par part.",
+        "incorrect": "12 partagé en 3 parts égales donne 4 par part.",
+        "next_step": "Vérifie ta réponse avec une représentation ou un exemple."
+      },
+      "approval": {
+        "reviewer": "Inkui · fixture technique",
+        "reason": "Exemple synthétique vérifié pour les tests du logiciel; usage de démonstration uniquement.",
+        "scope": "demo",
+        "reviewed_at": "2026-10-09T20:00:00+00:00",
+        "content_digest": "sha256:9ea6eb16efbd61cdf43684080c6cfb078ca82e7395151f60e052e024abc38374"
+      }
+    },
+    {
+      "id": "demo-q4",
+      "course_ref": "demo-math",
+      "objective_ref": "demo-math/calcul-et-explication",
+      "kind": "exact_text",
+      "prompt": "Comment nomme-t-on un polygone à trois côtés ?",
+      "stimulus": "",
+      "status": "approved",
+      "points": 1,
+      "scoring": {
+        "accepted": [
+          "triangle",
+          "un triangle"
+        ],
+        "case_sensitive": false,
+        "collapse_whitespace": true
+      },
+      "sources": [
+        {
+          "kind": "authored_example",
+          "ref": "examples/demo-source.json",
+          "content_hash": "sha256:0b202468db0309491be84eefb90900be8479fd4b59dae5f36a54b3bdc21828f3",
+          "locator": "/facts"
+        }
+      ],
+      "feedback": {
+        "correct": "Un polygone à trois côtés est un triangle.",
+        "incorrect": "Un polygone à trois côtés est un triangle.",
+        "next_step": "Vérifie ta réponse avec une représentation ou un exemple."
+      },
+      "approval": {
+        "reviewer": "Inkui · fixture technique",
+        "reason": "Exemple synthétique vérifié pour les tests du logiciel; usage de démonstration uniquement.",
+        "scope": "demo",
+        "reviewed_at": "2026-10-09T20:00:00+00:00",
+        "content_digest": "sha256:ee5ab791667c6c20137d8f5093233fb98344935e84739adf49fbc6456a183516"
+      }
+    },
+    {
+      "id": "demo-q5",
+      "course_ref": "demo-math",
+      "objective_ref": "demo-math/calcul-et-explication",
+      "kind": "rubric",
+      "prompt": "Explique comment vérifier que 3 × 4 = 12.",
+      "stimulus": "",
+      "status": "approved",
+      "points": 2,
+      "scoring": {
+        "criteria": [
+          {
+            "id": "representation",
+            "description": "La production représente explicitement trois groupes de quatre.",
+            "max_points": 1
+          },
+          {
+            "id": "verification",
+            "description": "La production vérifie le total par 4 + 4 + 4 = 12 ou un comptage explicite.",
+            "max_points": 1
+          }
+        ]
+      },
+      "sources": [
+        {
+          "kind": "authored_example",
+          "ref": "examples/demo-source.json",
+          "content_hash": "sha256:0b202468db0309491be84eefb90900be8479fd4b59dae5f36a54b3bdc21828f3",
+          "locator": "/facts"
+        }
+      ],
+      "feedback": {
+        "correct": "La justification demande une lecture humaine.",
+        "incorrect": "La justification demande une lecture humaine.",
+        "next_step": "Vérifie ta réponse avec une représentation ou un exemple."
+      },
+      "approval": {
+        "reviewer": "Inkui · fixture technique",
+        "reason": "Exemple synthétique vérifié pour les tests du logiciel; usage de démonstration uniquement.",
+        "scope": "demo",
+        "reviewed_at": "2026-10-09T20:00:00+00:00",
+        "content_digest": "sha256:7c2171efc1ee96c2387fcf0e9c74bbcc5ba5ceb672a28c9a47382bca323f1c4a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,753 @@
+{
+  "format": "inkui.bank/1.0",
+  "id": "qc-pri-ad-009-import",
+  "title": "Import à qualifier · qc-pri-ad-009",
+  "upstream_bank": {
+    "format": "qc.learning-item-bank/1.0",
+    "kristal_id": "qc-pri-ad-009",
+    "family_id": "qc-pri-ad-009-ev-01"
+  },
+  "items": [
+    {
+      "id": "qc-pri-ad-009-q-001",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Remets les cinq étiquettes dans un ordre plausible de réalisation; explique comment savoir si une révision a été réellement faite.",
+      "stimulus": "Dans une scène fictive de cloche, les cartes mélangées sont : A « je rejoue avec une pause »; B « je veux marquer l’entrée »; C « je montre la version retenue »; D « je constate que l’entrée est floue »; E « j’essaie sans pause ».",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si A est placé avant D, comparer ce qui a été constaté et ce qui a été effectivement rejoué; ne pas juger la rapidité du classement."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/0"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-001",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Remets les cinq étiquettes dans un ordre plausible de réalisation; explique comment savoir si une révision a été réellement faite.",
+        "stimulus": "Dans une scène fictive de cloche, les cartes mélangées sont : A « je rejoue avec une pause »; B « je veux marquer l’entrée »; C « je montre la version retenue »; D « je constate que l’entrée est floue »; E « j’essaie sans pause ».",
+        "reponse_attendue": "Ordre attendu B → E → D → A → C. A indique une révision jouée (deuxième essai), non une simple intention; C est présentation. Une justification équivalente est acceptée si l’ordre conserve intention, premier essai, observation, révision essayée, présentation.",
+        "criteres": [
+          "Place intention avant essai, essai avant observation, observation avant modification essayée, présentation après second essai.",
+          "Explique pourquoi A prouve une révision réalisée, et non annoncée."
+        ],
+        "feedback": "Si A est placé avant D, comparer ce qui a été constaté et ce qui a été effectivement rejoué; ne pas juger la rapidité du classement.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "cartes_etapes",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-002",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Compare les deux essais joués ou présentés comme images; nomme précisément un changement et l’effet recherché.",
+      "stimulus": "Scène « le dragon de papier cherche son chapeau » : V1, une silhouette cherche sans jamais regarder le chapeau; V2, elle s’immobilise, regarde le chapeau, puis se déplace vers lui. Les deux versions sont réellement montrées.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse dit seulement « c’est mieux », demander quelle action supplémentaire est visible en V2 et ce qu’elle rend compréhensible."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/1"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-002",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Compare les deux essais joués ou présentés comme images; nomme précisément un changement et l’effet recherché.",
+        "stimulus": "Scène « le dragon de papier cherche son chapeau » : V1, une silhouette cherche sans jamais regarder le chapeau; V2, elle s’immobilise, regarde le chapeau, puis se déplace vers lui. Les deux versions sont réellement montrées.",
+        "reponse_attendue": "Modification : arrêt et orientation vers le chapeau avant le déplacement. Effet possible : rendre repérable le moment où le personnage voit l’objet. Ne pas attribuer un sentiment personnel à l’élève.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché."
+        ],
+        "feedback": "Si la réponse dit seulement « c’est mieux », demander quelle action supplémentaire est visible en V2 et ce qu’elle rend compréhensible.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "observation_courte",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-003",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Transforme la phrase de retour suivante en observation d’une action dramatique, puis propose une question neutre pour guider l’analyse.",
+      "stimulus": "Un adulte dit : « Tu es trop timide dans la scène. » Dans l’essai, les deux silhouettes restent toujours au même endroit et on ne distingue pas celle qui prend la parole.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la reformulation conserve « timide », souligner la différence entre rôle fictif et élève; demander quel geste ou placement est vérifiable."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/2"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-003",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Transforme la phrase de retour suivante en observation d’une action dramatique, puis propose une question neutre pour guider l’analyse.",
+        "stimulus": "Un adulte dit : « Tu es trop timide dans la scène. » Dans l’essai, les deux silhouettes restent toujours au même endroit et on ne distingue pas celle qui prend la parole.",
+        "reponse_attendue": "Formulation possible : « Je n’ai pas distingué quel personnage parlait parce que les silhouettes ne changeaient pas de place. Quel indice pourrais-tu montrer pour rendre le tour visible? » Aucune inférence sur une personnalité.",
+        "criteres": [
+          "Écarte tout jugement sur timidité, caractère, talent ou vie privée.",
+          "Appuie le retour sur un indice de jeu observable.",
+          "Pose une question laissant l’élève choisir le changement."
+        ],
+        "feedback": "Si la reformulation conserve « timide », souligner la différence entre rôle fictif et élève; demander quel geste ou placement est vérifiable.",
+        "difficulte": "initial",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "critique_observable",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-004",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "À partir de ce récit d’un essai puis d’un essai révisé, explique une action de coopération qui a été réellement essayée et ce qu’elle change.",
+      "stimulus": "Deux personnages fictifs annoncent l’ouverture d’un marché. Essai 1 : les deux annoncent en même temps. Observation : le public ne distingue pas les messages. Essai 2 : le premier personnage fait une pause après le lieu; l’autre commence ensuite et donne l’heure.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si « on était d’accord » n’a aucun exemple, demander « Quand l’autre pouvait-il commencer? » et revenir au tour perceptible."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/3"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-004",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "À partir de ce récit d’un essai puis d’un essai révisé, explique une action de coopération qui a été réellement essayée et ce qu’elle change.",
+        "stimulus": "Deux personnages fictifs annoncent l’ouverture d’un marché. Essai 1 : les deux annoncent en même temps. Observation : le public ne distingue pas les messages. Essai 2 : le premier personnage fait une pause après le lieu; l’autre commence ensuite et donne l’heure.",
+        "reponse_attendue": "Action coopérative : attendre le signal ou la pause pour prendre la parole; changement effectif de la simultanéité vers l’alternance; effet visé : permettre de suivre les informations. Version solo avec deux marionnettes : parler de coordination de rôles, ne pas inventer un partenaire.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "Décrit la coopération quand un partenaire existe, ou la coordination des deux rôles si la scène est solo."
+        ],
+        "feedback": "Si « on était d’accord » n’a aucun exemple, demander « Quand l’autre pouvait-il commencer? » et revenir au tour perceptible.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "coordination_des_roles",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-005",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Fais une courte scène avec un objet fictif qui arrive derrière une porte de papier. Essaie une version, repère un indice peu clair, essaie vraiment une modification et présente les deux. Décris le changement.",
+      "stimulus": "Matériel : une feuille-porte et un objet personnage, sur table. Aucun son, contact, captation ni partenaire imposé. Durée libre courte; un témoin peut noter les deux actions en mots neutres.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si seul le second essai apparaît, redemander une comparaison documentée; si l’adulte a donné l’ajustement, reprendre une variante autonome plus tard."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/4"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-005",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Fais une courte scène avec un objet fictif qui arrive derrière une porte de papier. Essaie une version, repère un indice peu clair, essaie vraiment une modification et présente les deux. Décris le changement.",
+        "stimulus": "Matériel : une feuille-porte et un objet personnage, sur table. Aucun son, contact, captation ni partenaire imposé. Durée libre courte; un témoin peut noter les deux actions en mots neutres.",
+        "reponse_attendue": "Réponse ouverte critériée : deux essais observables (ou deux versions de scène effectivement mises en action), un détail modifié précisément identifié (pause, placement, trajet, rythme), un lien avec l’intention « rendre l’arrivée perceptible ». Aucune forme de jeu particulière exigée.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "L’enseignant ou une trace datée atteste l’essai 1 et l’essai 2; une simple promesse ne suffit pas."
+        ],
+        "feedback": "Si seul le second essai apparaît, redemander une comparaison documentée; si l’adulte a donné l’ajustement, reprendre une variante autonome plus tard.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "deux_essais_et_trace",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-006",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Invente avec une silhouette un personnage fictif qui hésite avant d’entrer dans un château. Joue V1 puis V2 avec ton propre ajustement; explique un effet du changement sans parler de tes émotions privées.",
+      "stimulus": "Un château est un dessin sur feuille; une silhouette de papier suffit. Un rôle réel, une posture corporelle précise et une divulgation personnelle sont interdits comme exigences.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève écrit « je suis anxieux », inviter sans insister à parler de ce que fait la silhouette; autoriser une réponse par dessin ou dictée."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/5"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-006",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Invente avec une silhouette un personnage fictif qui hésite avant d’entrer dans un château. Joue V1 puis V2 avec ton propre ajustement; explique un effet du changement sans parler de tes émotions privées.",
+        "stimulus": "Un château est un dessin sur feuille; une silhouette de papier suffit. Un rôle réel, une posture corporelle précise et une divulgation personnelle sont interdits comme exigences.",
+        "reponse_attendue": "Production acceptable : comparer un passage continu (V1) à une brève immobilisation, un détour ou un signe choisi en V2; l’élève explique comment l’action fait comprendre l’hésitation **du personnage**, puis nomme l’essai et la révision réellement tentée.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "Évite toute conclusion sur le caractère de l’élève."
+        ],
+        "feedback": "Si l’élève écrit « je suis anxieux », inviter sans insister à parler de ce que fait la silhouette; autoriser une réponse par dessin ou dictée.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "marionnette_et_analyse",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-007",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Lis la fiche d’un essai. Ajoute une modification possible, puis joue-la réellement avec deux objets et complète « avant, après, effet recherché ».",
+      "stimulus": "Fiche : intention « montrer qu’un messager remet une carte »; essai 1 « les deux personnages bougent simultanément »; retour « je ne vois pas le moment de remise ». Matériel : deux objets et une carte imaginaire.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si le tableau annonce un geste absent de la scène, comparer les traces et demander de réellement essayer le geste."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/6"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-007",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Lis la fiche d’un essai. Ajoute une modification possible, puis joue-la réellement avec deux objets et complète « avant, après, effet recherché ».",
+        "stimulus": "Fiche : intention « montrer qu’un messager remet une carte »; essai 1 « les deux personnages bougent simultanément »; retour « je ne vois pas le moment de remise ». Matériel : deux objets et une carte imaginaire.",
+        "reponse_attendue": "Aucune modification unique prescrite. Exemple acceptable : V2, objet A s’arrête; objet B se rapproche puis la carte change de mains; l’analyse signale que le moment de remise devient identifiable. L’évaluateur valide uniquement les gestes réellement faits et leur lien avec l’intention.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "Identifie le retour neutre et l’ajustement effectivement joué, sans recopier une révision fictive."
+        ],
+        "feedback": "Si le tableau annonce un geste absent de la scène, comparer les traces et demander de réellement essayer le geste.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "tableau_avant_apres",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-008",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Deux essais sont disponibles pour une scène : décris lequel rend le signal de départ plus perceptible et justifie ton observation sans juger les interprètes.",
+      "stimulus": "Essai A : le personnage quitte la table sans signal. Essai B : une silhouette lève un fanion, marque une pause, puis le personnage quitte la table. Intention : que le public comprenne que le départ suit un signal.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève répond simplement « B est plus joli », demander de nommer le fanion, la pause et l’ordre des mouvements."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/7"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-008",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Deux essais sont disponibles pour une scène : décris lequel rend le signal de départ plus perceptible et justifie ton observation sans juger les interprètes.",
+        "stimulus": "Essai A : le personnage quitte la table sans signal. Essai B : une silhouette lève un fanion, marque une pause, puis le personnage quitte la table. Intention : que le public comprenne que le départ suit un signal.",
+        "reponse_attendue": "Dans cette situation fixée, B rend explicitement la succession « fanion → pause → départ » visible, tandis que A ne présente aucun signal. Une élève peut proposer un autre signal jouable; il faut expliquer en quoi l’indice perceptible montrerait le départ, sans imposer un goût esthétique.",
+        "criteres": [
+          "Nomme l’intention dramatique.",
+          "Compare précisément les deux actions observables.",
+          "Explique la relation entre le signal et le départ sans jugement de personnalité."
+        ],
+        "feedback": "Si l’élève répond simplement « B est plus joli », demander de nommer le fanion, la pause et l’ordre des mouvements.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "comparaison_d_effets",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-009",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME A. Crée une micro-scène de 20 à 50 secondes : à l’accueil d’une bibliothèque imaginaire, un visiteur cherche un livre fictif et une personne l’oriente vers une étagère. Avec une autre personne volontaire ou deux silhouettes jouées seul·e, présente un essai 1; recueille une observation descriptive non prescriptive; choisis sans aide une modification; joue l’essai 2; présente les étapes de ta démarche et un exemple précis de l’ajustement réellement réalisé et de son effet recherché. Fournis une fiche avant/après ou un constat du témoin, sans enregistrement obligatoire.",
+      "stimulus": "Situation A fixée : accueil d’une bibliothèque fictive, visiteur, personne qui oriente, livre imaginaire et étagère imaginaire. Deux versions effectivement jouées. Interdiction de demander une vraie expérience, une émotion privée, un accent spécifique, un costume ou le contact physique.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si une étape ou la trace de la seconde version manque, dire quel élément n’est pas documenté; faire une remédiation sur cet élément puis recueillir une nouvelle preuve. Ne jamais fournir la modification à adopter pendant cette preuve."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/8"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-009",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME A. Crée une micro-scène de 20 à 50 secondes : à l’accueil d’une bibliothèque imaginaire, un visiteur cherche un livre fictif et une personne l’oriente vers une étagère. Avec une autre personne volontaire ou deux silhouettes jouées seul·e, présente un essai 1; recueille une observation descriptive non prescriptive; choisis sans aide une modification; joue l’essai 2; présente les étapes de ta démarche et un exemple précis de l’ajustement réellement réalisé et de son effet recherché. Fournis une fiche avant/après ou un constat du témoin, sans enregistrement obligatoire.",
+        "stimulus": "Situation A fixée : accueil d’une bibliothèque fictive, visiteur, personne qui oriente, livre imaginaire et étagère imaginaire. Deux versions effectivement jouées. Interdiction de demander une vraie expérience, une émotion privée, un accent spécifique, un costume ou le contact physique.",
+        "reponse_attendue": "Production ouverte : une scène A jouée en deux essais; carnet ou constat neutre V1/V2; analyse incluant intention, observation factuelle, changement réellement essayé et effet recherché. Exemple NON obligatoire : dans V1 l’orientation n’est pas perceptible; dans V2 l’accueil pointe une étagère avec une pause avant le déplacement. Coopération réelle documentée si duo; en solo, coordination de deux silhouettes. Seul le processus analysé est coté, pas la qualité esthétique.",
+        "criteres": [
+          "M1 — Étapes : identifie intention, essai 1, observation/retour, révision essayée, présentation dans sa propre démarche.",
+          "M2 — Avant/après : montre une modification précise et réellement jouée dans la seconde version, appuyée par une trace ou constat neutre.",
+          "M3 — Justification : relie cette modification à un effet perceptible recherché dans la scène, sans jugement esthétique ni personnel.",
+          "M4 — Autonomie : choisit et explique lui-même son ajustement, sans aide de fond; modalité accessible et rôle fictif respectés."
+        ],
+        "feedback": "Si une étape ou la trace de la seconde version manque, dire quel élément n’est pas documenté; faire une remédiation sur cet élément puis recueillir une nouvelle preuve. Ne jamais fournir la modification à adopter pendant cette preuve.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "scene_dialoguee_ou_silhouettes",
+        "usage": "maitrise_A",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique.",
+        "preuve_maitrise": "A: scène dialoguée ou silhouettes — contexte bibliothèque; indépendante de B; 4 dimensions M1–M4, chacune au niveau 2 sans aide de fond."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-010",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "PREUVE AUTONOME B, À UN AUTRE MOMENT QUE A. Sur table, représente avec deux ou trois papiers un personnage-objet qui doit franchir une rivière entièrement imaginaire à l’aide d’un petit pont de papier. Fais un premier essai de 20 à 50 secondes ou son équivalent en trois images jouées; observe un détail; choisis seul·e un ajustement; représente une deuxième version réellement essayée. Montre les versions ou le constat d’un témoin et analyse ta démarche, en expliquant un changement et son effet recherché. Tu peux faire une scène sans paroles; aucun visage ni vidéo n’est nécessaire.",
+      "stimulus": "Situation B fixée : tableau d’objets sur table, rivière dessinée, pont de papier, personnage-objet. Pas de rôle de visiteur ni d’échange d’accueil; aucune eau réelle, lame, colle chaude ou saut. Coopération non obligatoire; un témoin peut noter sans suggérer de correction.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si l’élève réutilise une explication toute faite de A ou n’a pas essayé le changement, demander la trace propre à B; revenir à une micro-remédiation puis refaire une nouvelle preuve indépendante sans choix suggéré."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/9"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-010",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "PREUVE AUTONOME B, À UN AUTRE MOMENT QUE A. Sur table, représente avec deux ou trois papiers un personnage-objet qui doit franchir une rivière entièrement imaginaire à l’aide d’un petit pont de papier. Fais un premier essai de 20 à 50 secondes ou son équivalent en trois images jouées; observe un détail; choisis seul·e un ajustement; représente une deuxième version réellement essayée. Montre les versions ou le constat d’un témoin et analyse ta démarche, en expliquant un changement et son effet recherché. Tu peux faire une scène sans paroles; aucun visage ni vidéo n’est nécessaire.",
+        "stimulus": "Situation B fixée : tableau d’objets sur table, rivière dessinée, pont de papier, personnage-objet. Pas de rôle de visiteur ni d’échange d’accueil; aucune eau réelle, lame, colle chaude ou saut. Coopération non obligatoire; un témoin peut noter sans suggérer de correction.",
+        "reponse_attendue": "Production ouverte : intention scénique, V1, observation, modification choisie et réellement testée en V2, mini-présentation et lien justifié entre changement et effet visible. Exemple NON obligatoire : rapprocher le pont du personnage en V2 pour rendre le trajet compréhensible. Toute solution scénique sûre et argumentée est recevable; l’analyse de sa démarche, non la beauté du décor, constitue la preuve.",
+        "criteres": [
+          "M1 — Étapes : identifie intention, essai 1, observation/retour, révision essayée, présentation dans sa propre démarche.",
+          "M2 — Avant/après : montre une modification précise et réellement jouée dans la seconde version, appuyée par une trace ou constat neutre.",
+          "M3 — Justification : relie cette modification à un effet perceptible recherché dans la scène, sans jugement esthétique ni personnel.",
+          "M4 — Autonomie : choisit et explique lui-même son ajustement, sans aide de fond; modalité accessible et rôle fictif respectés."
+        ],
+        "feedback": "Si l’élève réutilise une explication toute faite de A ou n’a pas essayé le changement, demander la trace propre à B; revenir à une micro-remédiation puis refaire une nouvelle preuve indépendante sans choix suggéré.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "theatre_objets_tabletop",
+        "usage": "maitrise_B",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique.",
+        "preuve_maitrise": "B: théâtre d’objets — contexte rivière/pont; distinct de A; 4 dimensions M1–M4, chacune au niveau 2 sans aide de fond."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-011",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Relève deux éléments absents de l’analyse suivante et réécris-la avec des faits observables et une modification essayée.",
+      "stimulus": "Résumé fictif : « La scène de la cloche était plate; je suis meilleur maintenant. J’avais envie de changer le geste. » Registre de répétition disponible : V1, la cloche imaginaire sonnait durant l’entrée; V2 a été jouée avec un son après l’entrée, puis une pause.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si la réponse ne nomme pas la position du son entre V1 et V2, demander un détail vérifiable plutôt qu’un adjectif."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/10"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-011",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Relève deux éléments absents de l’analyse suivante et réécris-la avec des faits observables et une modification essayée.",
+        "stimulus": "Résumé fictif : « La scène de la cloche était plate; je suis meilleur maintenant. J’avais envie de changer le geste. » Registre de répétition disponible : V1, la cloche imaginaire sonnait durant l’entrée; V2 a été jouée avec un son après l’entrée, puis une pause.",
+        "reponse_attendue": "Réécriture possible : « Je voulais signaler la fin de l’entrée. Au premier essai, le son arrivait pendant l’entrée. Après observation, j’ai essayé le son après l’entrée et une pause; cette succession indique plus clairement la fin. » Deux manques identifiés : jugement de personne et manque de trace d’un changement effectivement réalisé dans le résumé initial.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "Écarte une formule autoévaluative sur la personne."
+        ],
+        "feedback": "Si la réponse ne nomme pas la position du son entre V1 et V2, demander un détail vérifiable plutôt qu’un adjectif.",
+        "difficulte": "intermediaire",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "analyse_ecrite_d_une_trace",
+        "usage": "formative",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    },
+    {
+      "id": "qc-pri-ad-009-q-012",
+      "course_ref": "qc-pri-ad-009",
+      "objective_ref": "qc-pri-ad-009/obj-1",
+      "kind": "rubric",
+      "status": "draft",
+      "points": 1,
+      "prompt": "Plusieurs jours après l’enseignement, invente une action de 10 à 20 secondes : une porte de château imaginaire s’ouvre au passage d’une silhouette. Réalise deux essais avec une modification de ton choix et présente les étapes de ta démarche sans fiche complétée ni modèle.",
+      "stimulus": "Scène inédite de rappel, porte dessinée, silhouette sur table; un témoin peut consigner les deux essais. Un seul rôle suffit, aucune mise en danger ou enregistrement requis.",
+      "scoring": {
+        "criteria": [
+          {
+            "id": "review-required",
+            "description": "Barème à définir à partir des critères et conditions originaux conservés dans upstream_item.",
+            "max_points": 1
+          }
+        ]
+      },
+      "feedback": {
+        "correct": "Résultat à établir après observation.",
+        "incorrect": "Résultat à établir après observation.",
+        "next_step": "Si les étapes sont simplement récitées sans deuxième essai, revenir à deux gestes contrastés puis proposer un nouvel essai différé."
+      },
+      "sources": [
+        {
+          "kind": "workspace_file",
+          "ref": "ekole-workspace:Ekole_Pack_v10_GitHub_Moodle_202/kristals/qc-pri-ad-009/evaluation/BANQUE_ITEMS.json",
+          "content_hash": "sha256:325d1850faf8e602a8fe7118a70670a30af512fe6815c891b97414a6ca53124e",
+          "locator": "/items/11"
+        }
+      ],
+      "upstream_item": {
+        "item_id": "qc-pri-ad-009-q-012",
+        "objectif_id": "obj-1",
+        "mode": "fixe",
+        "consigne": "Plusieurs jours après l’enseignement, invente une action de 10 à 20 secondes : une porte de château imaginaire s’ouvre au passage d’une silhouette. Réalise deux essais avec une modification de ton choix et présente les étapes de ta démarche sans fiche complétée ni modèle.",
+        "stimulus": "Scène inédite de rappel, porte dessinée, silhouette sur table; un témoin peut consigner les deux essais. Un seul rôle suffit, aucune mise en danger ou enregistrement requis.",
+        "reponse_attendue": "Production critériée : intention énoncée, essai 1 observé, retour/observation descriptif, essai 2 effectivement changé, analyse de la modification et de l’effet voulu. Exemple non imposé : différer l’ouverture jusqu’à un signe de la silhouette.",
+        "criteres": [
+          "Identifie une intention de jeu distincte de la personnalité de l’élève.",
+          "Décrit un essai et un fait visible ou audible.",
+          "Relie une modification réellement essayée à son effet recherché.",
+          "Autonomie sans aide sur l’idée d’ajustement; une aide pour écrire ou entendre la consigne ne diminue pas l’exigence."
+        ],
+        "feedback": "Si les étapes sont simplement récitées sans deuxième essai, revenir à deux gestes contrastés puis proposer un nouvel essai différé.",
+        "difficulte": "transfert",
+        "seed": null,
+        "parametres": null,
+        "validation_status": "a_revoir",
+        "family_id": "qc-pri-ad-009-ev-01",
+        "critere_id": "crit-1",
+        "type_evaluation": "observation_ou_production",
+        "representation": "mini_scene_et_narration",
+        "usage": "rappel_differe",
+        "variabilite_permise": "Stimulus et critères fixes. Expression orale, dictée fidèle, écrite, picturale ou par objets possible, sans fournir le choix artistique."
+      },
+      "import_notes": [
+        "Aucune validation pédagogique ajoutée.",
+        "Barème provisoire non utilisable avant revue.",
+        "Les variantes, critères et contraintes originaux doivent être examinés avant approbation."
+      ]
+    }
+  ]
+}
