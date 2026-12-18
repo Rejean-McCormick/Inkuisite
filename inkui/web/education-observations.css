@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body.koa-facet{margin:0;min-height:100vh}
+.koa-facet main{max-width:900px;margin:auto;padding:var(--koa-space5)}
+.koa-facet h1{font-size:var(--koa-facet-display);line-height:1.2}
+.koa-facet h2{font-size:var(--koa-facet-section)}
+.koa-facet label{display:block;margin:var(--koa-space3) 0;font-weight:600}
+.koa-facet textarea,.koa-facet input:not([type=file]){display:block;width:100%;border:1px solid var(--koa-control-line);background:var(--koa-surface);color:var(--koa-text);font:inherit;padding:var(--koa-space3);border-radius:var(--koa-facet-control-radius)}
+.koa-facet textarea{resize:vertical}
+.koa-facet input[type=file]{max-width:100%;font:inherit;color:var(--koa-text)}
+.koa-facet :focus-visible{outline:2px solid var(--koa-focus);outline-offset:3px}
+.koa-facet a{color:var(--koa-focus)}
+.koa-facet [hidden]{display:none!important}
+.koa-facet .observation{padding:var(--koa-space3) 0;border-top:1px solid var(--koa-line);white-space:pre-wrap;overflow-wrap:anywhere}
+.koa-facet #education-status,.koa-facet #obs-status{color:var(--koa-muted)}
+@media(max-width:520px){.koa-facet main{padding:var(--koa-space3)}.koa-facet .facet-surface{padding:var(--koa-space4)}}

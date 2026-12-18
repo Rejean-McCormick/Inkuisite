@@ -11,7 +11,12 @@ from .storage import Store
 ROOT = Path(__file__).resolve().parents[1]
 STATIC = {"/": ("index.html", "text/html; charset=utf-8"),
           "/app.js": ("app.js", "text/javascript; charset=utf-8"),
-          "/style.css": ("style.css", "text/css; charset=utf-8")}
+          "/style.css": ("style.css", "text/css; charset=utf-8"),
+          "/education-observations.html": ("education-observations.html", "text/html; charset=utf-8"),
+          "/education-observations.js": ("education-observations.js", "text/javascript; charset=utf-8"),
+          "/education-observations.css": ("education-observations.css", "text/css; charset=utf-8"),
+          "/facet-tokens.css": ("facet-tokens.css", "text/css; charset=utf-8"),
+          "/facet-shared.css": ("facet-shared.css", "text/css; charset=utf-8")}
 
 
 def create_server(bank, blueprint, db_path, port=8871):
